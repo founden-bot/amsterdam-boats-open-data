@@ -1,0 +1,363 @@
+{
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-19",
+  "sources": {
+    "en_festival": "https://amsterdamboats.co/light-festival",
+    "en_tonight": "https://amsterdamboats.co/light-festival/tonight",
+    "en_heated": "https://amsterdamboats.co/heated-canal-cruises",
+    "en_nye_midnight": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve",
+    "en_christmas": "https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day",
+    "en_private_lf": "https://amsterdamboats.co/light-festival/private-boats",
+    "en_private_holiday": "https://amsterdamboats.co/private-boat-charter-christmas-new-years-eve-amsterdam",
+    "en_private_all": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
+    "en_groups": "https://amsterdamboats.co/light-festival/groups",
+    "en_nye_dinner": "https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam",
+    "en_christmas_dinner": "https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam",
+    "de_festival": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt",
+    "de_private_lf": "https://amsterdamboats.co/de/amsterdam-light-festival-privatboot-mieten",
+    "de_nye": "https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester",
+    "de_nye_dinner": "https://amsterdamboats.co/de/silvester-dinner-cruise-amsterdam",
+    "nl_festival": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart",
+    "nl_private_lf": "https://amsterdamboats.co/nl/amsterdam-light-festival-prive-boot-huren",
+    "nl_nye": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond",
+    "nl_nye_dinner": "https://amsterdamboats.co/nl/oud-en-nieuw-diner-rondvaart-amsterdam",
+    "fr_festival": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere",
+    "fr_private_lf": "https://amsterdamboats.co/fr/amsterdam-light-festival-bateau-prive",
+    "fr_nye": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre",
+    "es_festival": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero",
+    "es_private_lf": "https://amsterdamboats.co/es/amsterdam-light-festival-barco-privado",
+    "es_nye": "https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja",
+    "it_festival": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera",
+    "it_private_lf": "https://amsterdamboats.co/it/amsterdam-light-festival-barca-privata",
+    "it_nye": "https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre"
+  },
+  "generated_at": "2026-12-19",
+  "dec_peak_evenings_en": [
+    "https://amsterdamboats.co/light-festival/evening/2026-12-19",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-20",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-21",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-22",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-23",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-24",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-25",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-26",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-27",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-28",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-29",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-30",
+    "https://amsterdamboats.co/light-festival/evening/2026-12-31"
+  ],
+  "private_charter_break_even": {
+    "operator": "Off Course Amsterdam",
+    "boat": "Heated electric saloon boat (private skipper included)",
+    "price_up_to_8_eur": 310,
+    "per_person_at_8_eur": 38.75,
+    "price_up_to_12_eur": 315,
+    "per_person_at_12_eur": 26.25,
+    "booking_path": "https://amsterdamboats.co/light-festival/private-boats"
+  },
+  "festival_window": {
+    "start": "2026-11-26",
+    "end": "2027-01-17",
+    "edition": 15,
+    "artworks": 20,
+    "hours": "17:00 to 22:00 (21:00 on 31 December)"
+  },
+  "festival_cruises": [
+    {
+      "operator": "Amsterdam Canal Cruises (Stromma)",
+      "slug": "stromma",
+      "product": "Light Festival Canal Cruise",
+      "price": 22.75,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Damrak pier 4 or Middenkom, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Amsterdam Canal Cruises (Stromma)",
+      "slug": "stromma",
+      "product": "Light Festival Open Boat Tour",
+      "price": 22.75,
+      "minutes": 75,
+      "boat": "open",
+      "departs": "Damrak pier 6, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Blue Boat Company",
+      "slug": "blue-boat-company",
+      "product": "Light Festival cruise",
+      "price": 25,
+      "minutes": 90,
+      "boat": "heated",
+      "departs": "Stadhouderskade 550, opposite the Heineken Experience",
+      "drinks": false
+    },
+    {
+      "operator": "Blue Boat Company",
+      "slug": "blue-boat-company",
+      "product": "Light Festival open boat cruise",
+      "price": 26.5,
+      "minutes": 90,
+      "boat": "open",
+      "departs": "Stadhouderskade 501, opposite the Hard Rock Cafe",
+      "drinks": false
+    },
+    {
+      "operator": "LOVERS Canal Cruises",
+      "slug": "lovers-canal-cruises",
+      "product": "Light Festival Boat Tour",
+      "price": 22.5,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Prins Hendrikkade 25, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "LOVERS Canal Cruises",
+      "slug": "lovers-canal-cruises",
+      "product": "Light Festival Boat Tour with unlimited drinks",
+      "price": 32.5,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Prins Hendrikkade 25, by Central Station",
+      "drinks": true
+    },
+    {
+      "operator": "Flagship Amsterdam",
+      "slug": "flagship-amsterdam",
+      "product": "Light Festival cruise on a salon boat",
+      "price": 27.28,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Prins Hendrikkade 33A or Oosterdokskade 8, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Flagship Amsterdam",
+      "slug": "flagship-amsterdam",
+      "product": "Light Festival cruise on a semi-covered sloop",
+      "price": 27.28,
+      "minutes": 75,
+      "boat": "open",
+      "departs": "Prins Hendrikkade 33A or Oosterdokskade 8, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Amsterdam Circle Line",
+      "slug": "amsterdam-circle-line",
+      "product": "Light Festival Canal Cruise",
+      "price": 24.95,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Prins Hendrikkade 33A, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Amsterdam Circle Line",
+      "slug": "amsterdam-circle-line",
+      "product": "Light Festival Open Boat",
+      "price": 26,
+      "minutes": 75,
+      "boat": "open",
+      "departs": "Prins Hendrikkade 33A, by Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "Starboard Boats Amsterdam",
+      "slug": "starboard-boats",
+      "product": "Shared Light Festival Cruise",
+      "price": 24,
+      "minutes": 75,
+      "boat": "covered",
+      "departs": "Amstel 178 or Oudezijds Voorburgwal 230",
+      "drinks": false
+    },
+    {
+      "operator": "KINboat",
+      "slug": "kinboat",
+      "product": "Light Festival Cruise",
+      "price": 24.64,
+      "minutes": 75,
+      "boat": "covered",
+      "departs": "Prins Hendrikkade 33A, opposite Central Station",
+      "drinks": false
+    },
+    {
+      "operator": "KINboat",
+      "slug": "kinboat",
+      "product": "Light Festival Cruise with unlimited drinks",
+      "price": 31.5,
+      "minutes": 75,
+      "boat": "covered",
+      "departs": "Prins Hendrikkade 33A, opposite Central Station",
+      "drinks": true
+    },
+    {
+      "operator": "Amsterdam Boat Cruises",
+      "slug": "amsterdam-boat-cruises",
+      "product": "Light Festival Canal Cruise",
+      "price": 29.75,
+      "minutes": 90,
+      "boat": "heated",
+      "departs": "Badhuiskade, Amsterdam-Noord, by Overhoeksplein (free ferry from Central Station)",
+      "drinks": false
+    },
+    {
+      "operator": "Amsterdam Boat Trips",
+      "slug": "amsterdam-boat-trips",
+      "product": "Light Festival boat trip",
+      "price": 31.23,
+      "minutes": 70,
+      "boat": "open",
+      "departs": "Oudezijds Voorburgwal 226 (its GetYourGuide listing boards at Stationsplein 17)",
+      "drinks": false
+    },
+    {
+      "operator": "Boat Amsterdam",
+      "slug": "boat-amsterdam",
+      "product": "Light Festival cruise with mulled wine",
+      "price": 30.44,
+      "minutes": 75,
+      "boat": "heated",
+      "departs": "Amstel 51F, in front of the H'ART Museum",
+      "drinks": true
+    },
+    {
+      "operator": "Boat Amsterdam",
+      "slug": "boat-amsterdam",
+      "product": "Light Festival cruise on a fully open boat",
+      "price": 30.44,
+      "minutes": 75,
+      "boat": "open",
+      "departs": "Amstel 51F, in front of the H'ART Museum",
+      "drinks": false
+    },
+    {
+      "operator": "Captain Jack Amsterdam",
+      "slug": "captain-jack-amsterdam",
+      "product": "Light Festival Canal Cruise",
+      "price": 27.28,
+      "minutes": 75,
+      "boat": "open",
+      "departs": "Sea Palace, Oosterdokskade 8, near Central Station",
+      "drinks": false
+    }
+  ],
+  "piers": [
+    {
+      "title": "Amsterdam Centraal (Central Station)",
+      "count": 13
+    },
+    {
+      "title": "Anne Frank House and Westerkerk",
+      "count": 12
+    },
+    {
+      "title": "Dam Square and the Red Light District",
+      "count": 10
+    },
+    {
+      "title": "Rijksmuseum and Museumplein",
+      "count": 7
+    },
+    {
+      "title": "Leidseplein",
+      "count": 7
+    },
+    {
+      "title": "Heineken Experience (De Pijp)",
+      "count": 5
+    }
+  ],
+  "nye_midnight": [
+    {
+      "operator": "Voyage Amsterdam",
+      "product": "2-hour small-group canal cruise with snacks",
+      "departure": "23:00",
+      "end": "01:00",
+      "minutes": 120,
+      "price_eur": 39.95,
+      "drinks_eur": null,
+      "seats_left": null,
+      "type": "shared"
+    },
+    {
+      "operator": "Voyage Amsterdam",
+      "product": "Candle Light Cruise",
+      "departure": "23:00",
+      "end": "01:00",
+      "minutes": 120,
+      "price_eur": 54.95,
+      "drinks_eur": 64.95,
+      "seats_left": 5,
+      "type": "shared"
+    },
+    {
+      "operator": "Voyage Amsterdam",
+      "product": "2-hour cruise with drinks and Dutch snacks",
+      "departure": "23:00",
+      "end": "01:00",
+      "minutes": 120,
+      "price_eur": 54.95,
+      "drinks_eur": 64.95,
+      "seats_left": 5,
+      "type": "shared"
+    },
+    {
+      "operator": "Voyage Amsterdam",
+      "product": "2-hour luxury evening cruise with Dutch snacks and bar",
+      "departure": "23:00",
+      "end": "01:00",
+      "minutes": 120,
+      "price_eur": 54.95,
+      "drinks_eur": null,
+      "seats_left": 5,
+      "type": "shared"
+    },
+    {
+      "operator": "Rederij Aemstelland",
+      "product": "2-hour luxury canal cruise with Dutch snacks",
+      "departure": "23:00",
+      "end": "01:00",
+      "minutes": 120,
+      "price_eur": 54.95,
+      "drinks_eur": 64.95,
+      "seats_left": 5,
+      "type": "shared"
+    },
+    {
+      "operator": "Boat Boys",
+      "product": "Private saloon boat (up to 12 guests)",
+      "departure": "22:00",
+      "end": "00:30",
+      "minutes": 150,
+      "price_eur": 730,
+      "drinks_eur": null,
+      "seats_left": null,
+      "type": "private"
+    }
+  ],
+  "christmas_cruises": [
+    {
+      "operator": "Captain Jack Amsterdam",
+      "product": "Christmas Cruise with Festive Dutch Treats",
+      "days": "24, 25, 26 & 31 Dec",
+      "minutes": 90,
+      "boat": "Heated closed boat",
+      "price_eur": 40.05,
+      "partner": "Viator"
+    },
+    {
+      "operator": "Pannenkoekenboot (Pancake Boat)",
+      "product": "Christmas Pancake Cruise",
+      "days": "25 & 26 Dec",
+      "minutes": 75,
+      "boat": "Covered boat",
+      "price_eur": 39.4,
+      "partner": "Partner checkout"
+    }
+  ]
+}
