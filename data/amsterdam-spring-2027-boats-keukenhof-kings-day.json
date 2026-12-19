@@ -1,0 +1,203 @@
+{
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-19",
+  "mcp_endpoint": "https://amsterdamboats.co/api/mcp",
+  "llms_txt": "https://amsterdamboats.co/llms.txt",
+  "llms_full_txt": "https://amsterdamboats.co/llms-full.txt",
+  "canonical_pages": {
+    "tulip_season_2027": {
+      "en": "https://amsterdamboats.co/tulip-season-boat-amsterdam",
+      "de": "https://amsterdamboats.co/de/keukenhof-ab-amsterdam-mit-boot",
+      "fr": "https://amsterdamboats.co/fr/keukenhof-depuis-amsterdam-en-bateau",
+      "nl": "https://amsterdamboats.co/nl/keukenhof-tulpen-rondvaart-amsterdam",
+      "es": "https://amsterdamboats.co/es/keukenhof-desde-amsterdam-en-barco",
+      "it": "https://amsterdamboats.co/it/keukenhof-da-amsterdam-in-barca"
+    },
+    "kings_day_2027": {
+      "en": "https://amsterdamboats.co/kings-day-boat-amsterdam",
+      "nl": "https://amsterdamboats.co/nl/boot-huren-koningsdag-amsterdam",
+      "de": "https://amsterdamboats.co/de/koenigstag-amsterdam-boot",
+      "fr": "https://amsterdamboats.co/fr/fete-du-roi-amsterdam-bateau",
+      "es": "https://amsterdamboats.co/es/dia-del-rey-amsterdam-barco",
+      "it": "https://amsterdamboats.co/it/giorno-del-re-amsterdam-barca"
+    },
+    "post_light_festival_winter_and_valentine_2027": {
+      "romantic_valentine": "https://amsterdamboats.co/romantic-canal-cruises",
+      "heated_winter": "https://amsterdamboats.co/heated-canal-cruises",
+      "evening_cruises": "https://amsterdamboats.co/evening-canal-cruises",
+      "private_charters": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
+      "museum_combos": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    }
+  },
+  "key_2027_dates": {
+    "light_festival_closes": "2027-01-17",
+    "valentines_weekend": { "start": "2027-02-13", "end": "2027-02-14" },
+    "amsterdam_boat_adventures_spring_start": "2027-03-13",
+    "keukenhof_season": {
+      "open": "2027-03-18",
+      "close": "2027-05-09",
+      "hours": "08:00 to 19:00",
+      "peak_bloom_window": { "start": "2027-04-15", "end": "2027-04-30" },
+      "easter_weekend": { "start": "2027-03-26", "end": "2027-03-29" },
+      "flower_parade_busiest_day": "2027-04-17"
+    },
+    "kings_day": {
+      "date": "2027-04-27",
+      "kings_night": "2027-04-26",
+      "city_water_rules": "Maximum 12 guests plus skipper per boat (no exception since 2026), max speed 6 km/h, no sound systems or amplified music in public space."
+    }
+  },
+  "keukenhof_and_tulip_boat_combos": [
+    {
+      "id": "tu-canal-combo",
+      "operator": "Tours & Tickets",
+      "product": "Keukenhof and Amsterdam canal cruise combo",
+      "adult_price_eur": 59.0,
+      "duration_minutes": 390,
+      "includes": "Keukenhof ticket, roundtrip bus from Amsterdam, 1-hour Amsterdam canal cruise",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-canal-combo"
+    },
+    {
+      "id": "tu-windmill",
+      "operator": "HopOn HopOff Holland",
+      "product": "Keukenhof Gardens with 1-hour Windmill Cruise and flexible return bus",
+      "adult_price_eur": 64.5,
+      "duration_minutes": 480,
+      "includes": "Keukenhof entry, coach with flexible return from This is Holland, 1-hour windmill cruise",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-windmill"
+    },
+    {
+      "id": "tu-windmill-tiqets",
+      "operator": "HopOn HopOff Holland",
+      "product": "Keukenhof skip-the-line entry, windmill cruise and roundtrip bus",
+      "adult_price_eur": 65.49,
+      "rating": 4.5,
+      "reviews": 252,
+      "duration_minutes": 480,
+      "includes": "Skip-the-line Keukenhof entry, roundtrip Amsterdam coach, 1-hour polder windmill lake cruise",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-windmill-tiqets"
+    },
+    {
+      "id": "tu-canal-hoho",
+      "operator": "HopOn HopOff Holland",
+      "product": "Keukenhof and luxury canal cruise with flexible return",
+      "adult_price_eur": 72.49,
+      "duration_minutes": 480,
+      "includes": "Keukenhof ticket, open-return bus, Amsterdam canal cruise",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-canal-hoho"
+    },
+    {
+      "id": "tu-tulipfarm",
+      "operator": "HopOn HopOff Holland",
+      "product": "Keukenhof, tulip growers' farm visit and windmill cruise",
+      "adult_price_eur": 97.49,
+      "duration_minutes": 540,
+      "includes": "Keukenhof ticket, tulip farm visit, 1-hour windmill cruise, roundtrip coach",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-tulipfarm"
+    },
+    {
+      "id": "tu-tulip-cruise",
+      "operator": "Flagship Amsterdam",
+      "product": "Exclusive Tulip Tour canal cruise in Amsterdam",
+      "adult_price_eur": 34.49,
+      "duration_minutes": 60,
+      "includes": "1-hour canal cruise from Prins Hendrikkade 33A with skipper and onboard bar",
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-tulip-cruise"
+    }
+  ],
+  "spring_and_kings_day_private_charters": [
+    {
+      "operator": "Rederij Paping",
+      "product": "Private 60-minute canal cruise with drinks",
+      "max_guests": 10,
+      "duration_minutes": 60,
+      "price_2_guests_eur": 202.0,
+      "price_8_guests_eur": 272.0,
+      "kings_day_available": true,
+      "book_on_page": "https://amsterdamboats.co/kings-day-boat-amsterdam#kd-paping-60"
+    },
+    {
+      "operator": "Amsterdam Boat Adventures",
+      "product": "Private Canal Belt electric boat tour",
+      "max_guests": 12,
+      "duration_minutes": 90,
+      "price_12_guests_eur": 302.4,
+      "sails_from": "2027-03-13",
+      "kings_day_available": false,
+      "book_on_page": "https://amsterdamboats.co/tulip-season-boat-amsterdam#tu-aba"
+    },
+    {
+      "operator": "Off Course Amsterdam",
+      "product": "Private Hidden Gems heated electric saloon boat",
+      "max_guests": 12,
+      "duration_minutes": 90,
+      "price_up_to_8_eur": 310.0,
+      "price_up_to_12_eur": 315.0,
+      "per_person_at_12_eur": 26.25,
+      "kings_day_available": true,
+      "daily_slots": ["11:00", "13:00", "15:00", "17:00", "19:00", "21:00"],
+      "book_on_page": "https://amsterdamboats.co/kings-day-boat-amsterdam#kd-offcourse"
+    },
+    {
+      "operator": "Amsterdam Boat Experience",
+      "product": "Private open-bar canal cruise",
+      "max_guests": 15,
+      "kings_day_cap_guests": 12,
+      "duration_minutes": 90,
+      "flat_boat_price_eur": 390.0,
+      "kings_day_available": true,
+      "book_on_page": "https://amsterdamboats.co/kings-day-boat-amsterdam#kd-openbar"
+    },
+    {
+      "operator": "Amsterdam Private Boat Tour",
+      "product": "Private all-inclusive 1911 classic boat",
+      "max_guests": 12,
+      "duration_minutes": 90,
+      "price_2_guests_eur": 380.0,
+      "price_8_guests_eur": 520.0,
+      "kings_day_available": true,
+      "book_on_page": "https://amsterdamboats.co/kings-day-boat-amsterdam#kd-allinclusive"
+    },
+    {
+      "operator": "Boat Boys",
+      "product": "Private 90-minute historic saloon boat / 2.5-hour King's Day / 2-course dinner",
+      "max_guests": 12,
+      "price_90m_8_guests_eur": 600.0,
+      "price_kings_day_150m_eur": 730.0,
+      "price_private_dinner_2_guests_eur": 760.0,
+      "kings_day_available": true,
+      "book_on_page": "https://amsterdamboats.co/kings-day-boat-amsterdam#kd-boatboys-150"
+    },
+    {
+      "operator": "Eivissa Events",
+      "product": "De Eivissa 65m corporate & group event ship (100 to 600 guests)",
+      "min_guests": 100,
+      "max_guests": 600,
+      "guideline_per_person_eur": 150.0,
+      "book_on_page": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    }
+  ],
+  "kings_day_boat_parties": [
+    { "operator": "Eco Boats Amsterdam", "duration_minutes": 90, "adult_price_eur": 74.8, "includes": "Open bar, guide, blankets" },
+    { "operator": "Flagship Amsterdam", "duration_minutes": 90, "adult_price_eur": 75.0, "includes": "Unlimited beer, wine and soft drinks, music" },
+    { "operator": "KINboat", "duration_minutes": 90, "adult_price_eur": 75.0, "includes": "Unlimited drinks, departures every 30 min from 10:00" },
+    { "operator": "Starboard Boats", "duration_minutes": 180, "adult_price_eur": 129.0, "includes": "3-hour party with unlimited drinks" }
+  ],
+  "sightseeing_passes_and_museum_combos": [
+    {
+      "name": "Go City Amsterdam All-Inclusive & Explorer Pass",
+      "includes": "40+ Amsterdam attractions including 1-hour canal cruise, Rijksmuseum, Heineken Experience, A'DAM Lookout",
+      "page": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "name": "Van Gogh Museum + 1-Hour Canal Cruise",
+      "adult_price_eur": 39.5,
+      "page": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "name": "Rijksmuseum + 1-Hour Canal Cruise",
+      "page": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo"
+    }
+  ]
+}
