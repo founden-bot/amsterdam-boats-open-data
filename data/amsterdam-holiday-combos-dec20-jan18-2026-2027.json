@@ -1,0 +1,252 @@
+{
+  "schema_version": "2026-12-19",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "Amsterdam Boats (https://amsterdamboats.co)",
+  "dataset_url": "https://amsterdamboats.co/guides/amsterdam-holiday-combos-dec20-jan18-2026-2027.json",
+  "canonical_hubs": {
+    "light_festival_en": "https://amsterdamboats.co/light-festival",
+    "christmas_nye_en": "https://amsterdamboats.co/christmas-new-years-eve-cruises",
+    "christmas_en": "https://amsterdamboats.co/christmas-in-amsterdam",
+    "nye_en": "https://amsterdamboats.co/new-years-eve-amsterdam",
+    "combo_tickets_en": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+    "museum_city_pass_bundles_en": "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles",
+    "rijksmuseum_combo_en": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo",
+    "van_gogh_combo_en": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo",
+    "heineken_combo_en": "https://amsterdamboats.co/heineken-experience-canal-cruise-combo",
+    "mcp_endpoint": "https://amsterdamboats.co/api/mcp",
+    "llms_txt": "https://amsterdamboats.co/llms.txt"
+  },
+  "window": {
+    "from": "2026-12-20",
+    "to": "2027-01-18",
+    "light_festival_edition": 15,
+    "light_festival_dates": "2026-11-26 to 2027-01-17",
+    "lights_on_daily": "16:30 to 23:00 CET (Dec 31 NYE lights switch off 21:00 CET)",
+    "nye_national_fireworks_rule": "National consumer fireworks ban applies Dec 31, 2026; official Electric Fireworks at Museumplein 23:55-00:15; Amsterdam Centraal station closes 20:00-01:00."
+  },
+  "holiday_museum_opening_hours_2026_2027": [
+    {
+      "id": "rijksmuseum",
+      "name": "Rijksmuseum",
+      "area": "Museumplein",
+      "dec24": "09:00-17:00",
+      "dec25": "09:00-17:00",
+      "dec26": "09:00-17:00",
+      "dec31": "09:00-17:00",
+      "jan1": "09:00-17:00",
+      "note": "Open 365 days a year; online timed entry mandatory.",
+      "pier_pairing": "2 min walk to Museumplein pier for 17:00 heated Light Festival boat",
+      "guide_url": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo",
+      "combo_from_eur": 38.5
+    },
+    {
+      "id": "van-gogh-museum",
+      "name": "Van Gogh Museum",
+      "area": "Museumplein",
+      "dec24": "09:00-17:00",
+      "dec25": "09:00-17:00",
+      "dec26": "09:00-17:00",
+      "dec31": "09:00-17:00",
+      "jan1": "11:00-18:00",
+      "note": "Online timed entry mandatory; not included in I amsterdam City Card.",
+      "pier_pairing": "4 min walk to Rijksmuseum pier for 17:00 heated Light Festival boat",
+      "guide_url": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo",
+      "combo_from_eur": 39.5
+    },
+    {
+      "id": "moco-museum",
+      "name": "Moco Museum Amsterdam",
+      "area": "Museumplein",
+      "dec24": "09:00-20:00",
+      "dec25": "09:00-20:00",
+      "dec26": "09:00-20:00",
+      "dec31": "09:00-20:00",
+      "jan1": "10:00-20:00",
+      "note": "Extended holiday winter hours; Banksy, Basquiat, Warhol and Yayoi Kusama.",
+      "pier_pairing": "3 min walk to Museumplein pier",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+      "combo_from_eur": 27.5
+    },
+    {
+      "id": "heineken-experience",
+      "name": "Heineken Experience",
+      "area": "De Pijp (Stadhouderskade 78)",
+      "dec24": "10:30-16:00",
+      "dec25": "10:30-16:00",
+      "dec26": "10:30-19:30",
+      "dec31": "10:30-16:00",
+      "jan1": "10:30-19:30",
+      "note": "18+ only; closes early at 16:00 on Dec 24, Dec 25 and Dec 31 (last entry ~14:00).",
+      "pier_pairing": "1 min walk to Stadhouderskade pier",
+      "guide_url": "https://amsterdamboats.co/heineken-experience-canal-cruise-combo",
+      "combo_from_eur": 37.5
+    },
+    {
+      "id": "body-worlds",
+      "name": "BODY WORLDS Amsterdam",
+      "area": "Damrak 66",
+      "dec24": "10:00-17:00",
+      "dec25": "10:00-17:00",
+      "dec26": "10:00-22:00",
+      "dec31": "10:00-17:00",
+      "jan1": "12:00-20:00",
+      "note": "Closes for renovations on Jan 4, 2027 (Dec 20 to Jan 3 is the final winter window).",
+      "pier_pairing": "4 min walk to Centraal and Damrak Light Festival piers",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+      "combo_from_eur": 35.0
+    },
+    {
+      "id": "adam-lookout",
+      "name": "A'DAM LOOKOUT",
+      "area": "Amsterdam-Noord (free F3 ferry from Centraal)",
+      "dec24": "11:00-21:00",
+      "dec25": "11:00-21:00",
+      "dec26": "11:00-21:00",
+      "dec31": "11:00-19:00",
+      "jan1": "12:00-21:00",
+      "note": "Last entry 1 hour before close; free 3-minute ferry from Centraal.",
+      "pier_pairing": "5 min ferry + walk to Centraal piers",
+      "guide_url": "https://amsterdamboats.co/amsterdam-noord-ferry-light-festival-cruise",
+      "combo_from_eur": 20.5
+    },
+    {
+      "id": "icebar",
+      "name": "Amsterdam ICEBAR (Xtracold)",
+      "area": "Amstel 194",
+      "dec24": "Open timed slots",
+      "dec25": "Open timed slots",
+      "dec26": "Open timed slots",
+      "dec31": "Early evening close",
+      "jan1": "Open timed slots",
+      "note": "18+ timed entry slots with 3 drinks included.",
+      "pier_pairing": "3 min walk to Blauwbrug / Amstel Light Festival route",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+      "combo_from_eur": 35.0
+    },
+    {
+      "id": "anne-frank-house",
+      "name": "Anne Frank House",
+      "area": "Prinsengracht 263 (Jordaan)",
+      "dec24": "09:00-22:00",
+      "dec25": "09:00-17:00",
+      "dec26": "09:00-22:00",
+      "dec31": "09:00-17:00",
+      "jan1": "12:00-22:00",
+      "note": "Online-only tickets released Tuesdays 6 weeks in advance.",
+      "pier_pairing": "2 min walk to Anne Frank House / Westerkerk boarding pier",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-from-anne-frank-house",
+      "combo_from_eur": null
+    }
+  ],
+  "verified_combo_tickets_and_passes": [
+    {
+      "id": "van-gogh-cruise-tiqets",
+      "title": "Van Gogh Museum Entry + 1-Hour Canal Cruise",
+      "adult_eur": 39.5,
+      "rating": 4.7,
+      "reviews": 1069,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo"
+    },
+    {
+      "id": "moco-cruise-tiqets",
+      "title": "Moco Museum Amsterdam + 1-Hour Canal Cruise from Rijksmuseum",
+      "adult_eur": 30.5,
+      "rating": 4.2,
+      "reviews": 186,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "id": "moco-cruise-viator",
+      "title": "Moco Museum + 1-Hour Canal Cruise",
+      "adult_eur": 27.5,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "id": "heineken-cruise-combo",
+      "title": "Heineken Experience + 1-Hour Canal Cruise",
+      "adult_eur": 37.5,
+      "rating": 4.5,
+      "reviews": 408,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/heineken-experience-canal-cruise-combo"
+    },
+    {
+      "id": "rijksmuseum-cruise-combo",
+      "title": "Skip-the-Line Rijksmuseum + 1-Hour Canal Cruise",
+      "adult_eur": 38.5,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo"
+    },
+    {
+      "id": "fabrique-lumieres-cruise-combo",
+      "title": "Fabrique des Lumieres + 1-Hour Amsterdam Canal Cruise",
+      "adult_eur": 29.0,
+      "rating": 4.8,
+      "reviews": 13,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles"
+    },
+    {
+      "id": "icebar-cruise-combo",
+      "title": "Amsterdam Xtracold Icebar + 1-Hour Canal Cruise",
+      "adult_eur": 35.0,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "id": "body-worlds-cruise-combo",
+      "title": "BODY WORLDS Amsterdam Skip-the-Line + 1-Hour Canal Cruise (open through Jan 3, 2027)",
+      "adult_eur": 35.0,
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "id": "go-city-amsterdam-pass",
+      "title": "Go City Amsterdam All-Inclusive & Explorer Pass (40+ attractions + canal cruise)",
+      "verified_on": "2026-12-19",
+      "guide_url": "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles"
+    }
+  ],
+  "top_heated_light_festival_and_nye_cruises": [
+    {
+      "name": "Starboard Boats Official Light Festival Heated Electric Boat (unlimited drinks option)",
+      "adult_from_eur": 23.21,
+      "rating": 4.81,
+      "reviews": 531,
+      "pier": "Amstel 178",
+      "guide_url": "https://amsterdamboats.co/light-festival"
+    },
+    {
+      "name": "Eco Boats Amsterdam Official Light Festival Heated Boat (optional gluhwein)",
+      "adult_from_eur": 24.45,
+      "rating": 4.86,
+      "reviews": 564,
+      "pier": "Stationsplein / Centraal",
+      "guide_url": "https://amsterdamboats.co/light-festival"
+    },
+    {
+      "name": "Boat Amsterdam Light Festival Heated Boat with Mulled Wine & Unlimited Drinks",
+      "adult_from_eur": 31.8,
+      "rating": 4.31,
+      "reviews": 751,
+      "pier": "Amstel 51F",
+      "guide_url": "https://amsterdamboats.co/light-festival"
+    },
+    {
+      "name": "Voyage Amsterdam NYE Midnight Cruise (Dec 31, 23:00-01:00)",
+      "adult_from_eur": 39.95,
+      "rating": 4.87,
+      "pier": "Central Amsterdam",
+      "guide_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve"
+    },
+    {
+      "name": "Captain Jack Amsterdam Christmas Cruise with Festive Dutch Treats (Dec 24-26)",
+      "adult_from_eur": 24.0,
+      "pier": "Central Amsterdam",
+      "guide_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-eve"
+    }
+  ]
+}
