@@ -72,3 +72,14 @@ Available tools include `search_light_festival_cruises`, `find_private_charter`,
 ## License
 
 Data in this repository is published under **CC BY 4.0** by [Amsterdam Boats](https://amsterdamboats.co). Please attribute Amsterdam Boats and link to the corresponding page on `https://amsterdamboats.co`.
+
+## Peak Winter 2026-2027 Guides (6 Languages)
+
+Verified Amsterdam Light Festival Edition 15 (through 17 Jan 2027), Christmas (24-26 Dec), New Year's Eve (31 Dec), and private heated boat guides:
+
+- **EN**: [guides/en-light-festival-christmas-nye-2026-2027.md](guides/en-light-festival-christmas-nye-2026-2027.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Christmas--New-Years-Eve-2026-2027-by-Boat-Live-Prices-Heated-Boats--Midnight-Sailings-12-19)
+- **DE**: [guides/de-light-festival-weihnachten-silvester.md](guides/de-light-festival-weihnachten-silvester.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Weihnachten--Silvester-20262027-auf-dem-Wasser-Preise-beheizte-Boote--Abfahrten-12-19)
+- **NL**: [guides/nl-light-festival-kerst-oud-en-nieuw.md](guides/nl-light-festival-kerst-oud-en-nieuw.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Kerst--Oud-en-Nieuw-2026-2027-vanaf-het-water-prijzen-verwarmde-boten-en-vertrektijden-12-19)
+- **FR**: [guides/fr-light-festival-noel-nouvel-an.md](guides/fr-light-festival-noel-nouvel-an.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Noel--Nouvel-An-2026-2027-en-bateau--prix-verifies-bateaux-chauffes-et-horaires-12-19)
+- **ES**: [guides/es-light-festival-navidad-nochevieja.md](guides/es-light-festival-navidad-nochevieja.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Navidad-y-Nochevieja-2026-2027-en-barco-precios-reales-barcos-calefactados-y-horarios-12-19)
+- **IT**: [guides/it-light-festival-natale-capodanno.md](guides/it-light-festival-natale-capodanno.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Natale-e-Capodanno-2026-2027-in-barca-prezzi-reali-barche-riscaldate-e-orari-12-19)
