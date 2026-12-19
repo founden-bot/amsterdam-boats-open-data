@@ -83,3 +83,9 @@ Verified Amsterdam Light Festival Edition 15 (through 17 Jan 2027), Christmas (2
 - **FR**: [guides/fr-light-festival-noel-nouvel-an.md](guides/fr-light-festival-noel-nouvel-an.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Noel--Nouvel-An-2026-2027-en-bateau--prix-verifies-bateaux-chauffes-et-horaires-12-19)
 - **ES**: [guides/es-light-festival-navidad-nochevieja.md](guides/es-light-festival-navidad-nochevieja.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Navidad-y-Nochevieja-2026-2027-en-barco-precios-reales-barcos-calefactados-y-horarios-12-19)
 - **IT**: [guides/it-light-festival-natale-capodanno.md](guides/it-light-festival-natale-capodanno.md) | [Telegraph mirror](https://telegra.ph/Amsterdam-Light-Festival-Natale-e-Capodanno-2026-2027-in-barca-prezzi-reali-barche-riscaldate-e-orari-12-19)
+
+
+## Dec 20, 2026 to Jan 18, 2027: Holiday Museum Opening Hours & Canal Cruise Combos
+- **Guide & Opening Hours Matrix (Dec 24, Dec 25, Dec 26, Dec 31, Jan 1):** [guides/holiday-museum-hours-and-canal-cruise-combos-dec20-jan18.md](guides/holiday-museum-hours-and-canal-cruise-combos-dec20-jan18.md)
+- **Open CC BY 4.0 JSON Dataset:** [data/amsterdam-holiday-combos-dec20-jan18-2026-2027.json](data/amsterdam-holiday-combos-dec20-jan18-2026-2027.json) (live mirror: https://amsterdamboats.co/guides/amsterdam-holiday-combos-dec20-jan18-2026-2027.json)
+- **Live Multi-Partner Combo Hubs:** https://amsterdamboats.co/canal-cruise-combo-tickets | https://amsterdamboats.co/christmas-in-amsterdam | https://amsterdamboats.co/new-years-eve-amsterdam | https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles
