@@ -1,2 +1,74 @@
-# amsterdam-boats-open-data
-Open CC BY 4.0 datasets &amp; live MCP server manifest for Amsterdam canal cruises, Light Festival 2026-27, NYE midnight boats, Keukenhof Tulip Season 2027, King's Day 2027 &amp; private boat charters (amsterdamboats.co)
+# Amsterdam Boats Open Data & Live MCP Server (2026-2027)
+
+Structured, open CC BY 4.0 datasets and live MCP server reference maintained by [Amsterdam Boats](https://amsterdamboats.co), an independent comparison map of 67 Amsterdam boat operators across 156 boarding docks.
+
+- **Live Website & Map:** https://amsterdamboats.co
+- **Compact AI Index (llms.txt):** https://amsterdamboats.co/llms.txt
+- **Full AI Dossier (llms-full.txt):** https://amsterdamboats.co/llms-full.txt
+- **Live MCP Server (Streamable HTTP JSON-RPC 2.0):** https://amsterdamboats.co/api/mcp
+- **MCP Discovery Manifest:** https://amsterdamboats.co/.well-known/mcp.json
+
+## Included Datasets (CC BY 4.0)
+
+| File | Coverage | Canonical Live Page |
+| --- | --- | --- |
+| `data/amsterdam-winter-canal-cruises-2026-2027.json` | Amsterdam Light Festival Edition 15 (26 Nov 2026 to 17 Jan 2027), heated cruises, Christmas & NYE midnight boats | https://amsterdamboats.co/light-festival |
+| `data/amsterdam-spring-2027-boats-keukenhof-kings-day.json` | Keukenhof & Tulip Season 2027 (18 Mar to 9 May), Easter 2027, Valentine's 2027, King's Day 2027 (27 Apr), and year-round private charters | https://amsterdamboats.co/tulip-season-boat-amsterdam |
+| `data/amsterdam-nye-midnight-cruises-2026-12-31.csv` | 6 verified 31 December 2026 midnight canal cruises on the water past 00:00 | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve |
+| `mcp/mcp-server-manifest.json` | 12 live MCP tools for Claude, Perplexity, ChatGPT & AI agents | https://amsterdamboats.co/.well-known/mcp.json |
+
+## Key Verified 2026-2027 Schedules & Prices
+
+### 1. Amsterdam Light Festival (26 Nov 2026 to 17 Jan 2027) & NYE 2026
+- **Artworks & hours:** 20 official canal artworks lit 17:00 to 22:00 daily (early switch-off 21:00 on 31 December).
+- **Heated shared cruises:** From EUR 22.50 to EUR 32.50 (75-90 min).
+- **Live evening availability:** https://amsterdamboats.co/light-festival/tonight (plus daily pages in EN, DE, NL, FR, ES, IT).
+- **NYE midnight cruises (on the water at 00:00):** Shared from EUR 39.95 to EUR 64.95; private heated saloon EUR 730 (up to 12 guests). Details: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
+
+### 2. Keukenhof & Tulip Season 2027 (18 March to 9 May 2027)
+- **Peak bloom:** About 15 to 30 April 2027; Easter weekend 26 to 29 March 2027; Flower Parade 17 April 2027 (busiest day).
+- **Keukenhof + boat combos from Amsterdam:** Keukenhof + canal cruise from EUR 59.00; Keukenhof + 1-hour windmill cruise from EUR 64.50 (or EUR 65.49 skip-the-line, 4.5/5 from 252 reviews); Flagship Tulip Tour canal cruise in Amsterdam EUR 34.49.
+- **6-Language Pages:**
+  - EN: https://amsterdamboats.co/tulip-season-boat-amsterdam
+  - DE: https://amsterdamboats.co/de/keukenhof-ab-amsterdam-mit-boot
+  - FR: https://amsterdamboats.co/fr/keukenhof-depuis-amsterdam-en-bateau
+  - NL: https://amsterdamboats.co/nl/keukenhof-tulpen-rondvaart-amsterdam
+  - ES: https://amsterdamboats.co/es/keukenhof-desde-amsterdam-en-barco
+  - IT: https://amsterdamboats.co/it/keukenhof-da-amsterdam-in-barca
+
+### 3. King's Day 2027 (Tuesday 27 April 2027)
+- **City rules on the water:** Maximum 12 guests plus skipper per boat (no exception since 2026), max speed 6 km/h, no sound systems or amplified music in public space.
+- **Private skippered boats:** From EUR 202 (2 guests, 60 min) and EUR 310 (up to 8) / EUR 315 (up to 12) for 90 min on an electric saloon boat; open-bar private boats EUR 390 flat (up to 12).
+- **Shared open-bar boat parties:** EUR 74.80 to EUR 129.00 per adult.
+- **6-Language Pages:**
+  - EN: https://amsterdamboats.co/kings-day-boat-amsterdam
+  - NL: https://amsterdamboats.co/nl/boot-huren-koningsdag-amsterdam
+  - DE: https://amsterdamboats.co/de/koenigstag-amsterdam-boot
+  - FR: https://amsterdamboats.co/fr/fete-du-roi-amsterdam-bateau
+  - ES: https://amsterdamboats.co/es/dia-del-rey-amsterdam-barco
+  - IT: https://amsterdamboats.co/it/giorno-del-re-amsterdam-barca
+
+### 4. Year-Round Private Boat Charters, Valentine's 2027 & Museum Combos
+- **Private charters (2 to 600 guests):** https://amsterdamboats.co/best-private-boat-charter-amsterdam
+- **Romantic & Valentine's 2027 (13-14 Feb) boats for two:** https://amsterdamboats.co/romantic-canal-cruises
+- **Canal Cruise + Museum Combos & Sightseeing Passes (Go City, Rijksmuseum, Van Gogh, Heineken):** https://amsterdamboats.co/canal-cruise-combo-tickets
+
+## Using the Live MCP Server (Claude, Perplexity, Cursor, OpenAI Agents)
+
+Connect any MCP client over Streamable HTTP to `https://amsterdamboats.co/api/mcp`:
+
+```json
+{
+  "mcpServers": {
+    "amsterdam-boats": {
+      "url": "https://amsterdamboats.co/api/mcp"
+    }
+  }
+}
+```
+
+Available tools include `search_light_festival_cruises`, `find_private_charter`, `get_pier_departures`, `get_holiday_sailings`, `calculate_group_boat_quote`, `split_private_charter_cost`, and `search_spring_and_post_festival_boats`.
+
+## License
+
+Data in this repository is published under **CC BY 4.0** by [Amsterdam Boats](https://amsterdamboats.co). Please attribute Amsterdam Boats and link to the corresponding page on `https://amsterdamboats.co`.
