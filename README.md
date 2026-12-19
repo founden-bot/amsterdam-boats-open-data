@@ -20,7 +20,7 @@ Structured, open CC BY 4.0 datasets and live MCP server reference maintained by 
 ## Key Verified 2026-2027 Schedules & Prices
 
 ### 1. Amsterdam Light Festival (26 Nov 2026 to 17 Jan 2027) & NYE 2026
-- **Artworks & hours:** 20 official canal artworks lit 17:00 to 22:00 daily (early switch-off 21:00 on 31 December).
+- **Artworks & hours:** 19 official canal artworks lit 16:30 to 23:00 daily (early switch-off 21:00 on 31 December).
 - **Heated shared cruises:** From EUR 22.50 to EUR 32.50 (75-90 min).
 - **Live evening availability:** https://amsterdamboats.co/light-festival/tonight (plus daily pages in EN, DE, NL, FR, ES, IT).
 - **NYE midnight cruises (on the water at 00:00):** Shared from EUR 39.95 to EUR 64.95; private heated saloon EUR 730 (up to 12 guests). Details: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
@@ -89,3 +89,10 @@ Verified Amsterdam Light Festival Edition 15 (through 17 Jan 2027), Christmas (2
 - **Guide & Opening Hours Matrix (Dec 24, Dec 25, Dec 26, Dec 31, Jan 1):** [guides/holiday-museum-hours-and-canal-cruise-combos-dec20-jan18.md](guides/holiday-museum-hours-and-canal-cruise-combos-dec20-jan18.md)
 - **Open CC BY 4.0 JSON Dataset:** [data/amsterdam-holiday-combos-dec20-jan18-2026-2027.json](data/amsterdam-holiday-combos-dec20-jan18-2026-2027.json) (live mirror: https://amsterdamboats.co/guides/amsterdam-holiday-combos-dec20-jan18-2026-2027.json)
 - **Live Multi-Partner Combo Hubs:** https://amsterdamboats.co/canal-cruise-combo-tickets | https://amsterdamboats.co/christmas-in-amsterdam | https://amsterdamboats.co/new-years-eve-amsterdam | https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles
+
+## Dec 20 to Jan 18 Peak Winter Decision Guides & Compact AI Briefs (Updated 2026-12-19)
+
+- [Heated Glass-Roof vs Boutique Heated vs Open Boat (Photography Glare, Toilets & Fares)](./guides/heated-vs-open-boats-light-festival-2026-2027.md) -> Live page: https://amsterdamboats.co/heated-canal-cruises
+- [New Year's Eve 2026-2027 Midnight Cruises & Official Dutch Fireworks Rules](./guides/amsterdam-nye-midnight-cruises-fireworks-rules-2026-2027.md) -> Live page: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
+- [Walk vs Sail Amsterdam Light Festival Edition 15 Route & Weather Decision](./guides/walk-vs-sail-amsterdam-light-festival-route-2026-2027.md) -> Live page: https://amsterdamboats.co/light-festival/route
+- Compact <6 KB live Markdown AI briefs (zero HTML bloat): [light-festival.md](https://amsterdamboats.co/ai/light-festival.md) | [heated-boats.md](https://amsterdamboats.co/ai/heated-boats.md) | [christmas-nye.md](https://amsterdamboats.co/ai/christmas-nye.md) | [tonight.md](https://amsterdamboats.co/ai/tonight.md)
