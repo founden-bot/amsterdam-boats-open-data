@@ -1,0 +1,37 @@
+{
+  "name": "amsterdamboats",
+  "version": "1.0.0",
+  "description": "Live Amsterdam Light Festival canal cruises, heated private salon-boat charters (2 to 600 guests), pier-by-pier departure schedules, Christmas/NYE midnight sailings, museum + transfer bundles, and Spring 2027 King's Day & Keukenhof boat combos.",
+  "protocolVersion": "2025-03-26",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://amsterdamboats.co/api/mcp"
+  },
+  "documentation": {
+    "llms_txt": "https://amsterdamboats.co/llms.txt",
+    "llms_full_txt": "https://amsterdamboats.co/llms-full.txt",
+    "matcher": "https://amsterdamboats.co/matcher",
+    "group_quote": "https://amsterdamboats.co/tools/group-quote",
+    "cruise_finder": "https://amsterdamboats.co/tools/cruise-finder",
+    "tonight_heated_finder": "https://amsterdamboats.co/tools/tonight-heated-boat-finder",
+    "combo_savings_calculator": "https://amsterdamboats.co/tools/combo-savings-calculator",
+    "private_charter_cost_splitter": "https://amsterdamboats.co/tools/private-charter-cost-splitter",
+    "tonight_weather_boat_picker": "https://amsterdamboats.co/tools/tonight-weather-boat-picker",
+    "kings_day_2027": "https://amsterdamboats.co/kings-day-boat-amsterdam",
+    "tulip_season_2027": "https://amsterdamboats.co/tulip-season-boat-amsterdam"
+  },
+  "tools": [
+    "search_light_festival_cruises",
+    "find_private_charter",
+    "get_pier_departures",
+    "get_holiday_sailings",
+    "get_cruise_museum_transfers_bundle",
+    "calculate_group_boat_quote",
+    "find_amsterdam_cruise",
+    "find_tonight_heated_boat",
+    "calculate_combo_savings",
+    "split_private_charter_cost",
+    "pick_tonight_weather_boat",
+    "search_spring_and_post_festival_boats"
+  ]
+}
