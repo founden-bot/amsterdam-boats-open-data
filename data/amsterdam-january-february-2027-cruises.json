@@ -1,0 +1,75 @@
+{
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "Amsterdam Boats",
+    "url": "https://amsterdamboats.co"
+  },
+  "title": "Amsterdam Canal Cruises in Late January & February 2027 (Post-Light-Festival, Valentine's Weekend & Winter School Breaks)",
+  "verified_on": "2026-12-20",
+  "window": {
+    "from": "2027-01-18",
+    "to": "2027-02-28",
+    "light_festival_closes": "2027-01-17",
+    "museumplein_ice_rink_closes": "2027-01-16"
+  },
+  "daylight_amsterdam": {
+    "2027-01-18": { "sunset": "17:04", "dark": "17:44" },
+    "2027-01-31": { "sunset": "17:27", "dark": "18:05" },
+    "2027-02-06": { "sunset": "17:36", "dark": "18:13" },
+    "2027-02-14": { "sunset": "17:51", "dark": "18:26" },
+    "2027-02-28": { "sunset": "18:17", "dark": "18:52" }
+  },
+  "key_dates_2027": [
+    { "dates": "2027-01-17", "event": "Amsterdam Light Festival Edition 15 closing night" },
+    { "dates": "2027-01-18 to 2027-01-31", "event": "Post-festival quiet winter season (regular fares from EUR 14.95)" },
+    { "dates": "2027-02-06", "event": "Chinese New Year 2027 (Year of the Fire Goat, Nieuwmarkt & Zeedijk)" },
+    { "dates": "2027-02-06 to 2027-02-09", "event": "German Carnival weekend (Rosenmontag 2027-02-08)" },
+    { "dates": "2027-02-12 to 2027-02-14", "event": "Valentine's Weekend (Valentine's Day is Sunday 2027-02-14)" },
+    { "dates": "2027-02-13 to 2027-02-21", "event": "Dutch Voorjaarsvakantie Regio Zuid & UK February Half-Term (15-19 Feb)" },
+    { "dates": "2027-02-20 to 2027-02-28", "event": "Dutch Voorjaarsvakantie Regio Noord & Midden" },
+    { "dates": "2027-02-06 to 2027-03-08", "event": "French Vacances d'hiver (Zone C 6-22 Feb, Zone A 13 Feb-1 Mar, Zone B 20 Feb-8 Mar)" }
+  ],
+  "hubs": {
+    "january": {
+      "en": "https://amsterdamboats.co/amsterdam-in-january",
+      "nl": "https://amsterdamboats.co/nl/amsterdam-in-januari",
+      "de": "https://amsterdamboats.co/de/amsterdam-im-januar"
+    },
+    "february": {
+      "en": "https://amsterdamboats.co/amsterdam-in-february",
+      "nl": "https://amsterdamboats.co/nl/amsterdam-in-februari",
+      "de": "https://amsterdamboats.co/de/amsterdam-im-februar",
+      "fr": "https://amsterdamboats.co/fr/amsterdam-en-fevrier",
+      "es": "https://amsterdamboats.co/es/amsterdam-en-febrero",
+      "it": "https://amsterdamboats.co/it/amsterdam-a-febbraio"
+    },
+    "valentines_day_2027": {
+      "en": "https://amsterdamboats.co/valentines-day-canal-cruise-amsterdam",
+      "nl": "https://amsterdamboats.co/nl/valentijnsdag-rondvaart-amsterdam",
+      "de": "https://amsterdamboats.co/de/valentinstag-grachtenfahrt-amsterdam",
+      "fr": "https://amsterdamboats.co/fr/saint-valentin-croisiere-amsterdam"
+    },
+    "ai_briefs": {
+      "january_february": "https://amsterdamboats.co/ai/january-february.md",
+      "valentines_day": "https://amsterdamboats.co/ai/valentines-day.md"
+    }
+  },
+  "verified_shared_heated_cruises": [
+    { "operator": "Flagship Amsterdam", "title": "Heated Luxury Salon Canal Cruise", "duration_min": 60, "adult_eur": 14.95, "winter_times": "10:30-21:15 (Sat/Sun 22:15)", "piers": ["Centraal", "Anne Frank", "Rijksmuseum"], "url": "https://amsterdamboats.co/boats/flagship-amsterdam" },
+    { "operator": "LOVERS Canal Cruises", "title": "Classic Glass-Roof Heated Canal Cruise", "duration_min": 60, "adult_eur": 16.0, "winter_times": "09:30-21:00", "piers": ["Centraal", "Anne Frank", "Rijksmuseum"], "url": "https://amsterdamboats.co/boats/lovers-canal-cruises" },
+    { "operator": "Amsterdam Circle Line", "title": "75-Min Heated Canal Cruise", "duration_min": 75, "adult_eur": 17.5, "winter_times": "11:00-18:00 (15 daily)", "piers": ["Anne Frank", "Centraal"], "url": "https://amsterdamboats.co/boats/amsterdam-circle-line" },
+    { "operator": "KINboat", "title": "Heated Saloon Cruise with Optional Unlimited Drinks", "duration_min": 60, "adult_eur": 18.5, "winter_times": "11:00-20:00 (37 daily)", "piers": ["Centraal", "Anne Frank", "Leidseplein"], "url": "https://amsterdamboats.co/boats/kinboat" },
+    { "operator": "Flagship Amsterdam", "title": "Heated Evening Canal Cruise", "duration_min": 60, "adult_eur": 18.95, "winter_times": "17:00-22:15 (up to 17 slots)", "piers": ["Centraal", "Anne Frank", "Rijksmuseum"], "url": "https://amsterdamboats.co/evening-canal-cruises" },
+    { "operator": "Blue Boat Company", "title": "75-Min Heated City Canal Cruise (Wheelchair Lift)", "duration_min": 75, "adult_eur": 19.5, "winter_times": "10:00-20:30", "piers": ["Leidseplein", "Heineken Experience"], "url": "https://amsterdamboats.co/boats/blue-boat-company" },
+    { "operator": "Boat Amsterdam", "title": "Heated Live-Guided & Evening Cruise", "duration_min": 60, "adult_eur": 22.0, "winter_times": "Evening 19:10-22:10", "piers": ["Amstel", "H'ART Museum"], "url": "https://amsterdamboats.co/boats/boat-amsterdam" },
+    { "operator": "Pure Boats", "title": "Small-Group Heated Winter Saloon with Drinks", "duration_min": 75, "adult_eur": 27.5, "winter_times": "Daytime & 19:00 evening", "piers": ["Keizersgracht 106"], "url": "https://amsterdamboats.co/boats/pure-boats" }
+  ],
+  "verified_private_heated_boats": [
+    { "operator": "Rederij Paping", "title": "Private 60-Min Covered Boat with Prosecco & Drinks", "duration_min": 60, "max_guests": 10, "for_two_eur": 202, "for_eight_eur": 272 },
+    { "operator": "Romantic Amsterdam Tour", "title": "Private Romantic Heated Boat for Two", "duration_min": 90, "max_guests": 2, "for_two_eur": 255, "for_eight_eur": null },
+    { "operator": "Off Course Amsterdam", "title": "Private Heated Electric Saloon (Hidden Gems)", "duration_min": 90, "max_guests": 12, "for_two_eur": 310, "for_eight_eur": 310 },
+    { "operator": "Amsterdam Private Boat Tour", "title": "All-Inclusive Private 1911 Historic Saloon Boat", "duration_min": 90, "max_guests": 12, "for_two_eur": 380, "for_eight_eur": 520 },
+    { "operator": "Amsterdam Boat Experience", "title": "Private Covered Boat with Unlimited Open Bar", "duration_min": 90, "max_guests": 15, "for_two_eur": 390, "for_eight_eur": 390 },
+    { "operator": "Boat Boys", "title": "Private Historic Saloon 2-Course Dinner Cruise", "duration_min": 120, "max_guests": 12, "for_two_eur": 760, "for_eight_eur": 1760 }
+  ]
+}
