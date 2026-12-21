@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Amsterdam Boats (https://amsterdamboats.co)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <author>
+      <name>Amsterdam Boats</name>
+      <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Boats</text></link>
+    </author>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <time>2026-12-21T22:01:15.635Z</time>
+  </metadata>
+  <wpt lat="52.37790" lon="4.89880">
+    <name>Steiger 1: Centraal Station: Prins Hendrikkade 25 tot 33A en Stationsplein</name>
+    <desc>17 festivalvaarten (7 verwarmde boot, 6 overdekte boot, 4 open boot), vanaf €22.50. Operators: LOVERS Canal Cruises, Amsterdam Canal Cruises (Stromma), KINboat, Amsterdam Circle Line, Flagship Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-1"><text>Steiger 1: Centraal Station: Prins Hendrikkade 25 tot 33A en Stationsplein</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37580" lon="4.90630">
+    <name>Steiger 2: Sea Palace, Oosterdokskade 8</name>
+    <desc>6 festivalvaarten (2 verwarmde boot, 4 open boot), vanaf €27.28. Operators: Flagship Amsterdam, Captain Jack Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-2"><text>Steiger 2: Sea Palace, Oosterdokskade 8</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36480" lon="4.90220">
+    <name>Steiger 3: Amstel 51F en Nieuwe Keizersgracht 1, bij het H&apos;ART Museum</name>
+    <desc>3 festivalvaarten (1 verwarmde boot, 2 open boot), vanaf €30.44. Operators: Boat Amsterdam, Amsterdam Boat Adventures. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-3"><text>Steiger 3: Amstel 51F en Nieuwe Keizersgracht 1, bij het H&apos;ART Museum</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37590" lon="4.89750">
+    <name>Steiger 4: Steigers aan het Damrak, bij Centraal Station</name>
+    <desc>2 festivalvaarten (1 verwarmde boot, 1 open boot), vanaf €22.75. Operators: Amsterdam Canal Cruises (Stromma). Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-4"><text>Steiger 4: Steigers aan het Damrak, bij Centraal Station</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37230" lon="4.89600">
+    <name>Steiger 5: Oudezijds Voorburgwal 226 to 230</name>
+    <desc>2 festivalvaarten (1 overdekte boot, 1 open boot), vanaf €24. Operators: Starboard Boats Amsterdam, Amsterdam Boat Trips. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-5"><text>Steiger 5: Oudezijds Voorburgwal 226 to 230</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36630" lon="4.89970">
+    <name>Steiger 6: Amstel 178 en Amstel 210</name>
+    <desc>2 festivalvaarten (1 verwarmde boot, 1 overdekte boot), vanaf €24. Operators: Starboard Boats Amsterdam, Pure Boats. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-6"><text>Steiger 6: Amstel 178 en Amstel 210</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36270" lon="4.88190">
+    <name>Steiger 7: Leidsekade 101 en Stadhouderskade 501, bij het Leidseplein</name>
+    <desc>2 festivalvaarten (1 verwarmde boot, 1 open boot), vanaf €26.50. Operators: Blue Boat Company, Fun Boat Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-7"><text>Steiger 7: Leidsekade 101 en Stadhouderskade 501, bij het Leidseplein</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37380" lon="4.91180">
+    <name>Steiger 8: NEMO Science Museum</name>
+    <desc>2 festivalvaarten (2 open boot), vanaf €27.28. Operators: Flagship Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-8"><text>Steiger 8: NEMO Science Museum</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37790" lon="4.88710">
+    <name>Steiger 9: Keizersgracht 106 en Prinsenstraat 5</name>
+    <desc>2 festivalvaarten (1 verwarmde boot, 1 open boot), vanaf €45. Operators: Those Dam Boat Guys, Pure Boats. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-9"><text>Steiger 9: Keizersgracht 106 en Prinsenstraat 5</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.35800" lon="4.89100">
+    <name>Steiger 10: Stadhouderskade 550, tegenover de Heineken Experience</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €25. Operators: Blue Boat Company. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-10"><text>Steiger 10: Stadhouderskade 550, tegenover de Heineken Experience</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.38380" lon="4.90320">
+    <name>Steiger 11: Badhuiskade, Overhoeks (Amsterdam-Noord, gratis pont vanaf Centraal Station)</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €29.75. Operators: Amsterdam Boat Cruises. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-11"><text>Steiger 11: Badhuiskade, Overhoeks (Amsterdam-Noord, gratis pont vanaf Centraal Station)</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37000" lon="4.89740">
+    <name>Steiger 12: Kloveniersburgwal 62</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €31.98. Operators: Smokeboat Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-12"><text>Steiger 12: Kloveniersburgwal 62</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36970" lon="4.88810">
+    <name>Steiger 13: Singel 359</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €33.76. Operators: Rederij de Nederlanden. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-13"><text>Steiger 13: Singel 359</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37150" lon="4.88320">
+    <name>Steiger 14: Prinsengracht 397</name>
+    <desc>1 festivalvaart (1 overdekte boot), vanaf €51.55. Operators: Captain Dave Amsterdam. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-14"><text>Steiger 14: Prinsengracht 397</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36760" lon="4.88480">
+    <name>Steiger 15: Keizersgracht 401</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €53. Operators: Rederij de Wester. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-15"><text>Steiger 15: Keizersgracht 401</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37480" lon="4.88500">
+    <name>Steiger 16: Keizersgracht 196</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €58.03. Operators: Sebi Boat Tours. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-16"><text>Steiger 16: Keizersgracht 196</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.40290" lon="4.88560">
+    <name>Steiger 17: Loetje aan &apos;t IJ, Werfkade 14 (Amsterdam-Noord)</name>
+    <desc>1 festivalvaart (1 verwarmde boot), vanaf €78.98. Operators: Smidtje Luxury Cruises. Beschikbare plaatsen &amp; vertrektijden vanavond: https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-17"><text>Steiger 17: Loetje aan &apos;t IJ, Werfkade 14 (Amsterdam-Noord)</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36760" lon="4.90130">
+    <name>Routepunt: Amstel 1 / Waterlooplein (aanbevolen start)</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36360" lon="4.90240">
+    <name>Routepunt: Magere Brug</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36180" lon="4.90430">
+    <name>Routepunt: Amstelsluizen</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.37380" lon="4.91210">
+    <name>Routepunt: NEMO</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.37200" lon="4.91500">
+    <name>Routepunt: Scheepvaartmuseum</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36650" lon="4.91050">
+    <name>Routepunt: Plantage</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app. https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <trk>
+    <name>Amsterdam Light Festival 2026-27 Wandelronde langs Amstel, Plantage, Oosterdok &amp; Steigers (7,3 km)</name>
+    <desc>Editie 15 (26 nov 2026 t/m 17 jan 2027, lichten 16:30 tot 23:00; Oudejaarsavond tot 21:00). Verbindt de 6 genoemde routepunten (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Scheepvaartmuseum, NEMO) en 17 geverifieerde opstapplaatsen voor verwarmde en open boten op Amsterdam Boats. De exacte kunstwerkposities staan in de officiele festival-app.</desc>
+    <link href="https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Route &amp; 17 Opstapplaatsen voor Rondvaarten</text></link>
+    <trkseg>
+      <trkpt lat="52.36792" lon="4.90167" />
+      <trkpt lat="52.36764" lon="4.90233" />
+      <trkpt lat="52.36669" lon="4.90132" />
+      <trkpt lat="52.36645" lon="4.90167" />
+      <trkpt lat="52.36371" lon="4.90305" />
+      <trkpt lat="52.36359" lon="4.90240" />
+      <trkpt lat="52.36371" lon="4.90305" />
+      <trkpt lat="52.36167" lon="4.90410" />
+      <trkpt lat="52.36223" lon="4.90707" />
+      <trkpt lat="52.36251" lon="4.90696" />
+      <trkpt lat="52.36321" lon="4.91064" />
+      <trkpt lat="52.36414" lon="4.91093" />
+      <trkpt lat="52.36417" lon="4.91107" />
+      <trkpt lat="52.36505" lon="4.91068" />
+      <trkpt lat="52.36518" lon="4.91072" />
+      <trkpt lat="52.36550" lon="4.91103" />
+      <trkpt lat="52.36586" lon="4.90993" />
+      <trkpt lat="52.36615" lon="4.91020" />
+      <trkpt lat="52.36626" lon="4.91041" />
+      <trkpt lat="52.36635" lon="4.91032" />
+      <trkpt lat="52.36641" lon="4.91037" />
+      <trkpt lat="52.36635" lon="4.91032" />
+      <trkpt lat="52.36626" lon="4.91041" />
+      <trkpt lat="52.36615" lon="4.91020" />
+      <trkpt lat="52.36586" lon="4.90993" />
+      <trkpt lat="52.36633" lon="4.90857" />
+      <trkpt lat="52.36712" lon="4.90928" />
+      <trkpt lat="52.36713" lon="4.90943" />
+      <trkpt lat="52.36730" lon="4.90959" />
+      <trkpt lat="52.36737" lon="4.90950" />
+      <trkpt lat="52.36809" lon="4.91017" />
+      <trkpt lat="52.36810" lon="4.91010" />
+      <trkpt lat="52.36869" lon="4.91062" />
+      <trkpt lat="52.36883" lon="4.91054" />
+      <trkpt lat="52.36930" lon="4.90966" />
+      <trkpt lat="52.37094" lon="4.91232" />
+      <trkpt lat="52.37101" lon="4.91241" />
+      <trkpt lat="52.37103" lon="4.91235" />
+      <trkpt lat="52.37107" lon="4.91239" />
+      <trkpt lat="52.37094" lon="4.91289" />
+      <trkpt lat="52.37107" lon="4.91309" />
+      <trkpt lat="52.37084" lon="4.91395" />
+      <trkpt lat="52.37113" lon="4.91473" />
+      <trkpt lat="52.37140" lon="4.91517" />
+      <trkpt lat="52.37175" lon="4.91645" />
+      <trkpt lat="52.37194" lon="4.91629" />
+      <trkpt lat="52.37178" lon="4.91582" />
+      <trkpt lat="52.37196" lon="4.91557" />
+      <trkpt lat="52.37186" lon="4.91526" />
+      <trkpt lat="52.37196" lon="4.91557" />
+      <trkpt lat="52.37178" lon="4.91582" />
+      <trkpt lat="52.37194" lon="4.91629" />
+      <trkpt lat="52.37175" lon="4.91645" />
+      <trkpt lat="52.37140" lon="4.91517" />
+      <trkpt lat="52.37113" lon="4.91473" />
+      <trkpt lat="52.37084" lon="4.91395" />
+      <trkpt lat="52.37118" lon="4.91272" />
+      <trkpt lat="52.37129" lon="4.91252" />
+      <trkpt lat="52.37141" lon="4.91255" />
+      <trkpt lat="52.37174" lon="4.91200" />
+      <trkpt lat="52.37190" lon="4.91201" />
+      <trkpt lat="52.37261" lon="4.91239" />
+      <trkpt lat="52.37317" lon="4.91259" />
+      <trkpt lat="52.37370" lon="4.91264" />
+      <trkpt lat="52.37374" lon="4.91190" />
+      <trkpt lat="52.37445" lon="4.91198" />
+      <trkpt lat="52.37470" lon="4.91072" />
+      <trkpt lat="52.37525" lon="4.90978" />
+      <trkpt lat="52.37525" lon="4.90918" />
+      <trkpt lat="52.37556" lon="4.90796" />
+      <trkpt lat="52.37541" lon="4.90800" />
+      <trkpt lat="52.37594" lon="4.90617" />
+      <trkpt lat="52.37612" lon="4.90609" />
+      <trkpt lat="52.37671" lon="4.90422" />
+      <trkpt lat="52.37710" lon="4.90322" />
+      <trkpt lat="52.37727" lon="4.90248" />
+      <trkpt lat="52.37749" lon="4.90227" />
+      <trkpt lat="52.37757" lon="4.90232" />
+      <trkpt lat="52.37770" lon="4.90198" />
+      <trkpt lat="52.37803" lon="4.90037" />
+      <trkpt lat="52.37820" lon="4.89993" />
+      <trkpt lat="52.37801" lon="4.89937" />
+      <trkpt lat="52.37781" lon="4.89905" />
+      <trkpt lat="52.37788" lon="4.89893" />
+      <trkpt lat="52.37784" lon="4.89898" />
+      <trkpt lat="52.37766" lon="4.89872" />
+      <trkpt lat="52.37762" lon="4.89878" />
+      <trkpt lat="52.37718" lon="4.89812" />
+      <trkpt lat="52.37688" lon="4.89839" />
+      <trkpt lat="52.37685" lon="4.89826" />
+      <trkpt lat="52.37571" lon="4.89664" />
+      <trkpt lat="52.37516" lon="4.89789" />
+      <trkpt lat="52.37483" lon="4.89741" />
+      <trkpt lat="52.37467" lon="4.89782" />
+      <trkpt lat="52.37462" lon="4.89758" />
+      <trkpt lat="52.37448" lon="4.89737" />
+      <trkpt lat="52.37430" lon="4.89729" />
+      <trkpt lat="52.37413" lon="4.89736" />
+      <trkpt lat="52.37368" lon="4.89702" />
+      <trkpt lat="52.37352" lon="4.89759" />
+      <trkpt lat="52.37192" lon="4.89565" />
+      <trkpt lat="52.37180" lon="4.89603" />
+      <trkpt lat="52.37143" lon="4.89557" />
+      <trkpt lat="52.37089" lon="4.89504" />
+      <trkpt lat="52.36933" lon="4.89448" />
+      <trkpt lat="52.36927" lon="4.89499" />
+      <trkpt lat="52.36913" lon="4.89491" />
+      <trkpt lat="52.36908" lon="4.89511" />
+      <trkpt lat="52.36873" lon="4.89500" />
+      <trkpt lat="52.36870" lon="4.89552" />
+      <trkpt lat="52.36852" lon="4.89604" />
+      <trkpt lat="52.36847" lon="4.89600" />
+      <trkpt lat="52.36832" lon="4.89651" />
+      <trkpt lat="52.36780" lon="4.89605" />
+      <trkpt lat="52.36713" lon="4.89579" />
+      <trkpt lat="52.36701" lon="4.89577" />
+      <trkpt lat="52.36631" lon="4.89588" />
+      <trkpt lat="52.36621" lon="4.89972" />
+      <trkpt lat="52.36627" lon="4.90011" />
+      <trkpt lat="52.36637" lon="4.90035" />
+      <trkpt lat="52.36631" lon="4.90052" />
+      <trkpt lat="52.36648" lon="4.90119" />
+      <trkpt lat="52.36653" lon="4.90132" />
+      <trkpt lat="52.36669" lon="4.90132" />
+      <trkpt lat="52.36764" lon="4.90233" />
+      <trkpt lat="52.36792" lon="4.90167" />
+    </trkseg>
+  </trk>
+</gpx>
