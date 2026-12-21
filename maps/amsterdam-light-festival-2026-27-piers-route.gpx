@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Amsterdam Boats (https://amsterdamboats.co)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <author>
+      <name>Amsterdam Boats</name>
+      <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Boats</text></link>
+    </author>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <time>2026-12-21T20:51:00.025Z</time>
+  </metadata>
+  <wpt lat="52.37790" lon="4.89880">
+    <name>Pier 1: Central Station: Prins Hendrikkade 25 to 33A and Stationsplein</name>
+    <desc>17 festival cruises (7 heated cabin, 6 covered boat, 4 open boat), from €22.50. Operators: LOVERS Canal Cruises, Amsterdam Canal Cruises (Stromma), KINboat, Amsterdam Circle Line, Flagship Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-1"><text>Pier 1: Central Station: Prins Hendrikkade 25 to 33A and Stationsplein</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37580" lon="4.90630">
+    <name>Pier 2: Sea Palace, Oosterdokskade 8</name>
+    <desc>6 festival cruises (2 heated cabin, 4 open boat), from €27.28. Operators: Flagship Amsterdam, Captain Jack Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-2"><text>Pier 2: Sea Palace, Oosterdokskade 8</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36480" lon="4.90220">
+    <name>Pier 3: Amstel 51F and Nieuwe Keizersgracht 1, by the H&apos;ART Museum</name>
+    <desc>3 festival cruises (1 heated cabin, 2 open boat), from €30.44. Operators: Boat Amsterdam, Amsterdam Boat Adventures. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-3"><text>Pier 3: Amstel 51F and Nieuwe Keizersgracht 1, by the H&apos;ART Museum</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37590" lon="4.89750">
+    <name>Pier 4: Damrak piers, by Central Station</name>
+    <desc>2 festival cruises (1 heated cabin, 1 open boat), from €22.75. Operators: Amsterdam Canal Cruises (Stromma). Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-4"><text>Pier 4: Damrak piers, by Central Station</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37230" lon="4.89600">
+    <name>Pier 5: Oudezijds Voorburgwal 226 to 230</name>
+    <desc>2 festival cruises (1 covered boat, 1 open boat), from €24. Operators: Starboard Boats Amsterdam, Amsterdam Boat Trips. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-5"><text>Pier 5: Oudezijds Voorburgwal 226 to 230</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36630" lon="4.89970">
+    <name>Pier 6: Amstel 178 and Amstel 210</name>
+    <desc>2 festival cruises (1 heated cabin, 1 covered boat), from €24. Operators: Starboard Boats Amsterdam, Pure Boats. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-6"><text>Pier 6: Amstel 178 and Amstel 210</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36270" lon="4.88190">
+    <name>Pier 7: Leidsekade 101 and Stadhouderskade 501, by Leidseplein</name>
+    <desc>2 festival cruises (1 heated cabin, 1 open boat), from €26.50. Operators: Blue Boat Company, Fun Boat Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-7"><text>Pier 7: Leidsekade 101 and Stadhouderskade 501, by Leidseplein</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37380" lon="4.91180">
+    <name>Pier 8: NEMO Science Museum</name>
+    <desc>2 festival cruises (2 open boat), from €27.28. Operators: Flagship Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-8"><text>Pier 8: NEMO Science Museum</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37790" lon="4.88710">
+    <name>Pier 9: Keizersgracht 106 and Prinsenstraat 5</name>
+    <desc>2 festival cruises (1 heated cabin, 1 open boat), from €45. Operators: Those Dam Boat Guys, Pure Boats. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-9"><text>Pier 9: Keizersgracht 106 and Prinsenstraat 5</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.35800" lon="4.89100">
+    <name>Pier 10: Stadhouderskade 550, opposite the Heineken Experience</name>
+    <desc>1 festival cruise (1 heated cabin), from €25. Operators: Blue Boat Company. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-10"><text>Pier 10: Stadhouderskade 550, opposite the Heineken Experience</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.38380" lon="4.90320">
+    <name>Pier 11: Badhuiskade, Overhoeks (Amsterdam-Noord, free ferry from Central Station)</name>
+    <desc>1 festival cruise (1 heated cabin), from €29.75. Operators: Amsterdam Boat Cruises. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-11"><text>Pier 11: Badhuiskade, Overhoeks (Amsterdam-Noord, free ferry from Central Station)</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37000" lon="4.89740">
+    <name>Pier 12: Kloveniersburgwal 62</name>
+    <desc>1 festival cruise (1 heated cabin), from €31.98. Operators: Smokeboat Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-12"><text>Pier 12: Kloveniersburgwal 62</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36970" lon="4.88810">
+    <name>Pier 13: Singel 359</name>
+    <desc>1 festival cruise (1 heated cabin), from €33.76. Operators: Rederij de Nederlanden. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-13"><text>Pier 13: Singel 359</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37150" lon="4.88320">
+    <name>Pier 14: Prinsengracht 397</name>
+    <desc>1 festival cruise (1 covered boat), from €51.55. Operators: Captain Dave Amsterdam. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-14"><text>Pier 14: Prinsengracht 397</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36760" lon="4.88480">
+    <name>Pier 15: Keizersgracht 401</name>
+    <desc>1 festival cruise (1 heated cabin), from €53. Operators: Rederij de Wester. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-15"><text>Pier 15: Keizersgracht 401</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.37480" lon="4.88500">
+    <name>Pier 16: Keizersgracht 196</name>
+    <desc>1 festival cruise (1 heated cabin), from €58.03. Operators: Sebi Boat Tours. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-16"><text>Pier 16: Keizersgracht 196</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.40290" lon="4.88560">
+    <name>Pier 17: Loetje aan &apos;t IJ, Werfkade 14 (Amsterdam-Noord)</name>
+    <desc>1 festival cruise (1 heated cabin), from €78.98. Operators: Smidtje Luxury Cruises. Live seats &amp; boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15#boarding-map-17"><text>Pier 17: Loetje aan &apos;t IJ, Werfkade 14 (Amsterdam-Noord)</text></link>
+    <sym>Marina</sym>
+    <type>Boarding Pier</type>
+  </wpt>
+  <wpt lat="52.36760" lon="4.90130">
+    <name>Route landmark: Amstel 1 / Waterlooplein (suggested start)</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36360" lon="4.90240">
+    <name>Route landmark: Magere Brug</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36180" lon="4.90430">
+    <name>Route landmark: Amstelsluizen</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.37380" lon="4.91210">
+    <name>Route landmark: NEMO</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.37200" lon="4.91500">
+    <name>Route landmark: Maritime Museum</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <wpt lat="52.36650" lon="4.91050">
+    <name>Route landmark: Plantage</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app. https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <sym>Scenic Area</sym>
+    <type>Route Landmark</type>
+  </wpt>
+  <trk>
+    <name>Amsterdam Light Festival 2026-27 Canal Landmarks &amp; Boarding Piers Loop (7.3 km)</name>
+    <desc>Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival&apos;s official app.</desc>
+    <link href="https://amsterdamboats.co/light-festival/route?utm_source=github&amp;utm_medium=route_map&amp;utm_campaign=alf15"><text>Amsterdam Light Festival 2026-27: Canal Route &amp; 17 Boat Boarding Piers</text></link>
+    <trkseg>
+      <trkpt lat="52.36792" lon="4.90167" />
+      <trkpt lat="52.36764" lon="4.90233" />
+      <trkpt lat="52.36669" lon="4.90132" />
+      <trkpt lat="52.36645" lon="4.90167" />
+      <trkpt lat="52.36371" lon="4.90305" />
+      <trkpt lat="52.36359" lon="4.90240" />
+      <trkpt lat="52.36371" lon="4.90305" />
+      <trkpt lat="52.36167" lon="4.90410" />
+      <trkpt lat="52.36223" lon="4.90707" />
+      <trkpt lat="52.36251" lon="4.90696" />
+      <trkpt lat="52.36321" lon="4.91064" />
+      <trkpt lat="52.36414" lon="4.91093" />
+      <trkpt lat="52.36417" lon="4.91107" />
+      <trkpt lat="52.36505" lon="4.91068" />
+      <trkpt lat="52.36518" lon="4.91072" />
+      <trkpt lat="52.36550" lon="4.91103" />
+      <trkpt lat="52.36586" lon="4.90993" />
+      <trkpt lat="52.36615" lon="4.91020" />
+      <trkpt lat="52.36626" lon="4.91041" />
+      <trkpt lat="52.36635" lon="4.91032" />
+      <trkpt lat="52.36641" lon="4.91037" />
+      <trkpt lat="52.36635" lon="4.91032" />
+      <trkpt lat="52.36626" lon="4.91041" />
+      <trkpt lat="52.36615" lon="4.91020" />
+      <trkpt lat="52.36586" lon="4.90993" />
+      <trkpt lat="52.36633" lon="4.90857" />
+      <trkpt lat="52.36712" lon="4.90928" />
+      <trkpt lat="52.36713" lon="4.90943" />
+      <trkpt lat="52.36730" lon="4.90959" />
+      <trkpt lat="52.36737" lon="4.90950" />
+      <trkpt lat="52.36809" lon="4.91017" />
+      <trkpt lat="52.36810" lon="4.91010" />
+      <trkpt lat="52.36869" lon="4.91062" />
+      <trkpt lat="52.36883" lon="4.91054" />
+      <trkpt lat="52.36930" lon="4.90966" />
+      <trkpt lat="52.37094" lon="4.91232" />
+      <trkpt lat="52.37101" lon="4.91241" />
+      <trkpt lat="52.37103" lon="4.91235" />
+      <trkpt lat="52.37107" lon="4.91239" />
+      <trkpt lat="52.37094" lon="4.91289" />
+      <trkpt lat="52.37107" lon="4.91309" />
+      <trkpt lat="52.37084" lon="4.91395" />
+      <trkpt lat="52.37113" lon="4.91473" />
+      <trkpt lat="52.37140" lon="4.91517" />
+      <trkpt lat="52.37175" lon="4.91645" />
+      <trkpt lat="52.37194" lon="4.91629" />
+      <trkpt lat="52.37178" lon="4.91582" />
+      <trkpt lat="52.37196" lon="4.91557" />
+      <trkpt lat="52.37186" lon="4.91526" />
+      <trkpt lat="52.37196" lon="4.91557" />
+      <trkpt lat="52.37178" lon="4.91582" />
+      <trkpt lat="52.37194" lon="4.91629" />
+      <trkpt lat="52.37175" lon="4.91645" />
+      <trkpt lat="52.37140" lon="4.91517" />
+      <trkpt lat="52.37113" lon="4.91473" />
+      <trkpt lat="52.37084" lon="4.91395" />
+      <trkpt lat="52.37118" lon="4.91272" />
+      <trkpt lat="52.37129" lon="4.91252" />
+      <trkpt lat="52.37141" lon="4.91255" />
+      <trkpt lat="52.37174" lon="4.91200" />
+      <trkpt lat="52.37190" lon="4.91201" />
+      <trkpt lat="52.37261" lon="4.91239" />
+      <trkpt lat="52.37317" lon="4.91259" />
+      <trkpt lat="52.37370" lon="4.91264" />
+      <trkpt lat="52.37374" lon="4.91190" />
+      <trkpt lat="52.37445" lon="4.91198" />
+      <trkpt lat="52.37470" lon="4.91072" />
+      <trkpt lat="52.37525" lon="4.90978" />
+      <trkpt lat="52.37525" lon="4.90918" />
+      <trkpt lat="52.37556" lon="4.90796" />
+      <trkpt lat="52.37541" lon="4.90800" />
+      <trkpt lat="52.37594" lon="4.90617" />
+      <trkpt lat="52.37612" lon="4.90609" />
+      <trkpt lat="52.37671" lon="4.90422" />
+      <trkpt lat="52.37710" lon="4.90322" />
+      <trkpt lat="52.37727" lon="4.90248" />
+      <trkpt lat="52.37749" lon="4.90227" />
+      <trkpt lat="52.37757" lon="4.90232" />
+      <trkpt lat="52.37770" lon="4.90198" />
+      <trkpt lat="52.37803" lon="4.90037" />
+      <trkpt lat="52.37820" lon="4.89993" />
+      <trkpt lat="52.37801" lon="4.89937" />
+      <trkpt lat="52.37781" lon="4.89905" />
+      <trkpt lat="52.37788" lon="4.89893" />
+      <trkpt lat="52.37784" lon="4.89898" />
+      <trkpt lat="52.37766" lon="4.89872" />
+      <trkpt lat="52.37762" lon="4.89878" />
+      <trkpt lat="52.37718" lon="4.89812" />
+      <trkpt lat="52.37688" lon="4.89839" />
+      <trkpt lat="52.37685" lon="4.89826" />
+      <trkpt lat="52.37571" lon="4.89664" />
+      <trkpt lat="52.37516" lon="4.89789" />
+      <trkpt lat="52.37483" lon="4.89741" />
+      <trkpt lat="52.37467" lon="4.89782" />
+      <trkpt lat="52.37462" lon="4.89758" />
+      <trkpt lat="52.37448" lon="4.89737" />
+      <trkpt lat="52.37430" lon="4.89729" />
+      <trkpt lat="52.37413" lon="4.89736" />
+      <trkpt lat="52.37368" lon="4.89702" />
+      <trkpt lat="52.37352" lon="4.89759" />
+      <trkpt lat="52.37192" lon="4.89565" />
+      <trkpt lat="52.37180" lon="4.89603" />
+      <trkpt lat="52.37143" lon="4.89557" />
+      <trkpt lat="52.37089" lon="4.89504" />
+      <trkpt lat="52.36933" lon="4.89448" />
+      <trkpt lat="52.36927" lon="4.89499" />
+      <trkpt lat="52.36913" lon="4.89491" />
+      <trkpt lat="52.36908" lon="4.89511" />
+      <trkpt lat="52.36873" lon="4.89500" />
+      <trkpt lat="52.36870" lon="4.89552" />
+      <trkpt lat="52.36852" lon="4.89604" />
+      <trkpt lat="52.36847" lon="4.89600" />
+      <trkpt lat="52.36832" lon="4.89651" />
+      <trkpt lat="52.36780" lon="4.89605" />
+      <trkpt lat="52.36713" lon="4.89579" />
+      <trkpt lat="52.36701" lon="4.89577" />
+      <trkpt lat="52.36631" lon="4.89588" />
+      <trkpt lat="52.36621" lon="4.89972" />
+      <trkpt lat="52.36627" lon="4.90011" />
+      <trkpt lat="52.36637" lon="4.90035" />
+      <trkpt lat="52.36631" lon="4.90052" />
+      <trkpt lat="52.36648" lon="4.90119" />
+      <trkpt lat="52.36653" lon="4.90132" />
+      <trkpt lat="52.36669" lon="4.90132" />
+      <trkpt lat="52.36764" lon="4.90233" />
+      <trkpt lat="52.36792" lon="4.90167" />
+    </trkseg>
+  </trk>
+</gpx>
