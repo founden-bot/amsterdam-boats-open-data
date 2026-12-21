@@ -96,3 +96,13 @@ Verified Amsterdam Light Festival Edition 15 (through 17 Jan 2027), Christmas (2
 - [New Year's Eve 2026-2027 Midnight Cruises & Official Dutch Fireworks Rules](./guides/amsterdam-nye-midnight-cruises-fireworks-rules-2026-2027.md) -> Live page: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
 - [Walk vs Sail Amsterdam Light Festival Edition 15 Route & Weather Decision](./guides/walk-vs-sail-amsterdam-light-festival-route-2026-2027.md) -> Live page: https://amsterdamboats.co/light-festival/route
 - Compact <6 KB live Markdown AI briefs (zero HTML bloat): [light-festival.md](https://amsterdamboats.co/ai/light-festival.md) | [heated-boats.md](https://amsterdamboats.co/ai/heated-boats.md) | [christmas-nye.md](https://amsterdamboats.co/ai/christmas-nye.md) | [tonight.md](https://amsterdamboats.co/ai/tonight.md)
+
+## Interactive Light Festival 2026-27 Pier & Canal Loop Maps (Edition 15)
+
+Live GPS files (all 17 verified boarding piers with live cruise counts, heated/open cabin split, starting adult fares, 6 named Edition 15 landmarks, and 7.3 km OpenStreetMap pedestrian canal loop; exact artwork positions stay in the official festival app):
+
+- **Interactive GeoJSON Map (GitHub preview):** [maps/amsterdam-light-festival-2026-27-piers-route.geojson](maps/amsterdam-light-festival-2026-27-piers-route.geojson) | [Live feed](https://amsterdamboats.co/light-festival/route.geojson)
+- **Downloadable GPX (Komoot, Garmin, OsmAnd):** [maps/amsterdam-light-festival-2026-27-piers-route.gpx](maps/amsterdam-light-festival-2026-27-piers-route.gpx) | [Live feed](https://amsterdamboats.co/light-festival/route.gpx)
+- **Downloadable KML (Google Maps, Organic Maps):** [Live KML](https://amsterdamboats.co/light-festival/route.kml)
+- **Interactive OpenStreetMap (uMap):** [17 Boarding Piers & Edition 15 Route](https://umap.openstreetmap.fr/en/map/amsterdam-light-festival-2026-2027-17-boat-boardin_1500361)
+- **Komoot Walking & Pier Loops:** [English Edition 15 Route](https://www.komoot.com/tour/3432331074) | [German Edition 15 Route](https://www.komoot.com/tour/3432355577)
