@@ -1,0 +1,1249 @@
+{
+  "type": "FeatureCollection",
+  "name": "Amsterdam Light Festival 2026-27: Canal Route & 17 Boat Boarding Piers",
+  "generated_at": "2026-12-21T20:50:35.137Z",
+  "edition": "Amsterdam Light Festival Edition 15 (26 Nov 2026 to 17 Jan 2027)",
+  "source": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "walking_pier_loop",
+        "name": "Amsterdam Light Festival 2026-27 Canal Landmarks & Boarding Piers Loop (7.3 km)",
+        "description": "Edition 15 (26 Nov 2026 to 17 Jan 2027, lights 16:30 to 23:00; NYE to 21:00). Connects the 6 named canal landmarks (Amstel 1, Magere Brug, Amstelsluizen, Plantage, Maritime Museum, NEMO) and 17 verified Light Festival boat boarding piers with live heated and open cruise fares on Amsterdam Boats. Exact artwork pins live in the festival's official app.\n\nLive seats & boarding times tonight: https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "distance_km": 7.3,
+        "walking_minutes": 95,
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#1d4ed8",
+          "weight": 4,
+          "opacity": 0.9
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.90167,
+            52.36792
+          ],
+          [
+            4.90233,
+            52.36764
+          ],
+          [
+            4.90132,
+            52.36669
+          ],
+          [
+            4.90167,
+            52.36645
+          ],
+          [
+            4.90305,
+            52.36371
+          ],
+          [
+            4.9024,
+            52.36359
+          ],
+          [
+            4.90305,
+            52.36371
+          ],
+          [
+            4.9041,
+            52.36167
+          ],
+          [
+            4.90707,
+            52.36223
+          ],
+          [
+            4.90696,
+            52.36251
+          ],
+          [
+            4.91064,
+            52.36321
+          ],
+          [
+            4.91093,
+            52.36414
+          ],
+          [
+            4.91107,
+            52.36417
+          ],
+          [
+            4.91068,
+            52.36505
+          ],
+          [
+            4.91072,
+            52.36518
+          ],
+          [
+            4.91103,
+            52.3655
+          ],
+          [
+            4.90993,
+            52.36586
+          ],
+          [
+            4.9102,
+            52.36615
+          ],
+          [
+            4.91041,
+            52.36626
+          ],
+          [
+            4.91032,
+            52.36635
+          ],
+          [
+            4.91037,
+            52.36641
+          ],
+          [
+            4.91032,
+            52.36635
+          ],
+          [
+            4.91041,
+            52.36626
+          ],
+          [
+            4.9102,
+            52.36615
+          ],
+          [
+            4.90993,
+            52.36586
+          ],
+          [
+            4.90857,
+            52.36633
+          ],
+          [
+            4.90928,
+            52.36712
+          ],
+          [
+            4.90943,
+            52.36713
+          ],
+          [
+            4.90959,
+            52.3673
+          ],
+          [
+            4.9095,
+            52.36737
+          ],
+          [
+            4.91017,
+            52.36809
+          ],
+          [
+            4.9101,
+            52.3681
+          ],
+          [
+            4.91062,
+            52.36869
+          ],
+          [
+            4.91054,
+            52.36883
+          ],
+          [
+            4.90966,
+            52.3693
+          ],
+          [
+            4.91232,
+            52.37094
+          ],
+          [
+            4.91241,
+            52.37101
+          ],
+          [
+            4.91235,
+            52.37103
+          ],
+          [
+            4.91239,
+            52.37107
+          ],
+          [
+            4.91289,
+            52.37094
+          ],
+          [
+            4.91309,
+            52.37107
+          ],
+          [
+            4.91395,
+            52.37084
+          ],
+          [
+            4.91473,
+            52.37113
+          ],
+          [
+            4.91517,
+            52.3714
+          ],
+          [
+            4.91645,
+            52.37175
+          ],
+          [
+            4.91629,
+            52.37194
+          ],
+          [
+            4.91582,
+            52.37178
+          ],
+          [
+            4.91557,
+            52.37196
+          ],
+          [
+            4.91526,
+            52.37186
+          ],
+          [
+            4.91557,
+            52.37196
+          ],
+          [
+            4.91582,
+            52.37178
+          ],
+          [
+            4.91629,
+            52.37194
+          ],
+          [
+            4.91645,
+            52.37175
+          ],
+          [
+            4.91517,
+            52.3714
+          ],
+          [
+            4.91473,
+            52.37113
+          ],
+          [
+            4.91395,
+            52.37084
+          ],
+          [
+            4.91272,
+            52.37118
+          ],
+          [
+            4.91252,
+            52.37129
+          ],
+          [
+            4.91255,
+            52.37141
+          ],
+          [
+            4.912,
+            52.37174
+          ],
+          [
+            4.91201,
+            52.3719
+          ],
+          [
+            4.91239,
+            52.37261
+          ],
+          [
+            4.91259,
+            52.37317
+          ],
+          [
+            4.91264,
+            52.3737
+          ],
+          [
+            4.9119,
+            52.37374
+          ],
+          [
+            4.91198,
+            52.37445
+          ],
+          [
+            4.91072,
+            52.3747
+          ],
+          [
+            4.90978,
+            52.37525
+          ],
+          [
+            4.90918,
+            52.37525
+          ],
+          [
+            4.90796,
+            52.37556
+          ],
+          [
+            4.908,
+            52.37541
+          ],
+          [
+            4.90617,
+            52.37594
+          ],
+          [
+            4.90609,
+            52.37612
+          ],
+          [
+            4.90422,
+            52.37671
+          ],
+          [
+            4.90322,
+            52.3771
+          ],
+          [
+            4.90248,
+            52.37727
+          ],
+          [
+            4.90227,
+            52.37749
+          ],
+          [
+            4.90232,
+            52.37757
+          ],
+          [
+            4.90198,
+            52.3777
+          ],
+          [
+            4.90037,
+            52.37803
+          ],
+          [
+            4.89993,
+            52.3782
+          ],
+          [
+            4.89937,
+            52.37801
+          ],
+          [
+            4.89905,
+            52.37781
+          ],
+          [
+            4.89893,
+            52.37788
+          ],
+          [
+            4.89898,
+            52.37784
+          ],
+          [
+            4.89872,
+            52.37766
+          ],
+          [
+            4.89878,
+            52.37762
+          ],
+          [
+            4.89812,
+            52.37718
+          ],
+          [
+            4.89839,
+            52.37688
+          ],
+          [
+            4.89826,
+            52.37685
+          ],
+          [
+            4.89664,
+            52.37571
+          ],
+          [
+            4.89789,
+            52.37516
+          ],
+          [
+            4.89741,
+            52.37483
+          ],
+          [
+            4.89782,
+            52.37467
+          ],
+          [
+            4.89758,
+            52.37462
+          ],
+          [
+            4.89737,
+            52.37448
+          ],
+          [
+            4.89729,
+            52.3743
+          ],
+          [
+            4.89736,
+            52.37413
+          ],
+          [
+            4.89702,
+            52.37368
+          ],
+          [
+            4.89759,
+            52.37352
+          ],
+          [
+            4.89565,
+            52.37192
+          ],
+          [
+            4.89603,
+            52.3718
+          ],
+          [
+            4.89557,
+            52.37143
+          ],
+          [
+            4.89504,
+            52.37089
+          ],
+          [
+            4.89448,
+            52.36933
+          ],
+          [
+            4.89499,
+            52.36927
+          ],
+          [
+            4.89491,
+            52.36913
+          ],
+          [
+            4.89511,
+            52.36908
+          ],
+          [
+            4.895,
+            52.36873
+          ],
+          [
+            4.89552,
+            52.3687
+          ],
+          [
+            4.89604,
+            52.36852
+          ],
+          [
+            4.896,
+            52.36847
+          ],
+          [
+            4.89651,
+            52.36832
+          ],
+          [
+            4.89605,
+            52.3678
+          ],
+          [
+            4.89579,
+            52.36713
+          ],
+          [
+            4.89577,
+            52.36701
+          ],
+          [
+            4.89588,
+            52.36631
+          ],
+          [
+            4.89972,
+            52.36621
+          ],
+          [
+            4.90011,
+            52.36627
+          ],
+          [
+            4.90035,
+            52.36637
+          ],
+          [
+            4.90052,
+            52.36631
+          ],
+          [
+            4.90119,
+            52.36648
+          ],
+          [
+            4.90132,
+            52.36653
+          ],
+          [
+            4.90132,
+            52.36669
+          ],
+          [
+            4.90233,
+            52.36764
+          ],
+          [
+            4.90167,
+            52.36792
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_corridor",
+        "name": "Amsterdam Light Festival 2026-27 Route Area (Amstel, Plantage, Oosterdok)",
+        "description": "Edition 15 corridor described by the festival and partner operators. Exact artwork locations are in the festival's official app. Live cruise comparison: https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0284c7",
+          "weight": 2,
+          "dashArray": "6 6",
+          "fillColor": "#38bdf8",
+          "fillOpacity": 0.12
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.8985,
+              52.3688
+            ],
+            [
+              4.9055,
+              52.372
+            ],
+            [
+              4.9085,
+              52.3768
+            ],
+            [
+              4.916,
+              52.3768
+            ],
+            [
+              4.9205,
+              52.3735
+            ],
+            [
+              4.9205,
+              52.3655
+            ],
+            [
+              4.91,
+              52.3612
+            ],
+            [
+              4.903,
+              52.3606
+            ],
+            [
+              4.8995,
+              52.364
+            ],
+            [
+              4.8985,
+              52.3688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 1,
+        "pier_id": "centraal",
+        "name": "Pier 1: Central Station: Prins Hendrikkade 25 to 33A and Stationsplein",
+        "cruises_count": 17,
+        "heated_count": 7,
+        "open_count": 4,
+        "cheapest_eur": 22.5,
+        "description": "17 festival cruises (7 heated cabin, 6 covered boat, 4 open boat), from €22.50. Operators: LOVERS Canal Cruises, Amsterdam Canal Cruises (Stromma), KINboat, Amsterdam Circle Line, Flagship Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-1|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-1",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "LOVERS Canal Cruises",
+          "Amsterdam Canal Cruises (Stromma)",
+          "KINboat",
+          "Amsterdam Circle Line",
+          "Flagship Amsterdam",
+          "Voyage Amsterdam",
+          "Eco Boats Amsterdam",
+          "Amsterdam Boat Company",
+          "Smokeboat Amsterdam",
+          "Mokumboot"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8988,
+          52.3779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 2,
+        "pier_id": "sea-palace",
+        "name": "Pier 2: Sea Palace, Oosterdokskade 8",
+        "cruises_count": 6,
+        "heated_count": 2,
+        "open_count": 4,
+        "cheapest_eur": 27.28,
+        "description": "6 festival cruises (2 heated cabin, 4 open boat), from €27.28. Operators: Flagship Amsterdam, Captain Jack Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-2|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-2",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Flagship Amsterdam",
+          "Captain Jack Amsterdam"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9063,
+          52.3758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 3,
+        "pier_id": "amstel-hart",
+        "name": "Pier 3: Amstel 51F and Nieuwe Keizersgracht 1, by the H'ART Museum",
+        "cruises_count": 3,
+        "heated_count": 1,
+        "open_count": 2,
+        "cheapest_eur": 30.44,
+        "description": "3 festival cruises (1 heated cabin, 2 open boat), from €30.44. Operators: Boat Amsterdam, Amsterdam Boat Adventures.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-3|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-3",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Boat Amsterdam",
+          "Amsterdam Boat Adventures"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9022,
+          52.3648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 4,
+        "pier_id": "damrak",
+        "name": "Pier 4: Damrak piers, by Central Station",
+        "cruises_count": 2,
+        "heated_count": 1,
+        "open_count": 1,
+        "cheapest_eur": 22.75,
+        "description": "2 festival cruises (1 heated cabin, 1 open boat), from €22.75. Operators: Amsterdam Canal Cruises (Stromma).\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-4|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-4",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Amsterdam Canal Cruises (Stromma)"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8975,
+          52.3759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 5,
+        "pier_id": "ozv",
+        "name": "Pier 5: Oudezijds Voorburgwal 226 to 230",
+        "cruises_count": 2,
+        "heated_count": 0,
+        "open_count": 1,
+        "cheapest_eur": 24,
+        "description": "2 festival cruises (1 covered boat, 1 open boat), from €24. Operators: Starboard Boats Amsterdam, Amsterdam Boat Trips.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-5|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-5",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Starboard Boats Amsterdam",
+          "Amsterdam Boat Trips"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.896,
+          52.3723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 6,
+        "pier_id": "amstel-178",
+        "name": "Pier 6: Amstel 178 and Amstel 210",
+        "cruises_count": 2,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 24,
+        "description": "2 festival cruises (1 heated cabin, 1 covered boat), from €24. Operators: Starboard Boats Amsterdam, Pure Boats.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-6|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-6",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Starboard Boats Amsterdam",
+          "Pure Boats"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8997,
+          52.3663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 7,
+        "pier_id": "leidseplein",
+        "name": "Pier 7: Leidsekade 101 and Stadhouderskade 501, by Leidseplein",
+        "cruises_count": 2,
+        "heated_count": 1,
+        "open_count": 1,
+        "cheapest_eur": 26.5,
+        "description": "2 festival cruises (1 heated cabin, 1 open boat), from €26.50. Operators: Blue Boat Company, Fun Boat Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-7|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-7",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Blue Boat Company",
+          "Fun Boat Amsterdam"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8819,
+          52.3627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 8,
+        "pier_id": "nemo",
+        "name": "Pier 8: NEMO Science Museum",
+        "cruises_count": 2,
+        "heated_count": 0,
+        "open_count": 2,
+        "cheapest_eur": 27.28,
+        "description": "2 festival cruises (2 open boat), from €27.28. Operators: Flagship Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-8|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-8",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Flagship Amsterdam"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9118,
+          52.3738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 9,
+        "pier_id": "keizersgracht-106",
+        "name": "Pier 9: Keizersgracht 106 and Prinsenstraat 5",
+        "cruises_count": 2,
+        "heated_count": 1,
+        "open_count": 1,
+        "cheapest_eur": 45,
+        "description": "2 festival cruises (1 heated cabin, 1 open boat), from €45. Operators: Those Dam Boat Guys, Pure Boats.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-9|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-9",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Those Dam Boat Guys",
+          "Pure Boats"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8871,
+          52.3779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 10,
+        "pier_id": "heineken",
+        "name": "Pier 10: Stadhouderskade 550, opposite the Heineken Experience",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 25,
+        "description": "1 festival cruise (1 heated cabin), from €25. Operators: Blue Boat Company.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-10|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-10",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Blue Boat Company"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.891,
+          52.358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 11,
+        "pier_id": "overhoeks",
+        "name": "Pier 11: Badhuiskade, Overhoeks (Amsterdam-Noord, free ferry from Central Station)",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 29.75,
+        "description": "1 festival cruise (1 heated cabin), from €29.75. Operators: Amsterdam Boat Cruises.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-11|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-11",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Amsterdam Boat Cruises"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9032,
+          52.3838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 12,
+        "pier_id": "kloveniersburgwal",
+        "name": "Pier 12: Kloveniersburgwal 62",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 31.98,
+        "description": "1 festival cruise (1 heated cabin), from €31.98. Operators: Smokeboat Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-12|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-12",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Smokeboat Amsterdam"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8974,
+          52.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 13,
+        "pier_id": "singel-359",
+        "name": "Pier 13: Singel 359",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 33.76,
+        "description": "1 festival cruise (1 heated cabin), from €33.76. Operators: Rederij de Nederlanden.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-13|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-13",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Rederij de Nederlanden"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8881,
+          52.3697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 14,
+        "pier_id": "prinsengracht-397",
+        "name": "Pier 14: Prinsengracht 397",
+        "cruises_count": 1,
+        "heated_count": 0,
+        "open_count": 0,
+        "cheapest_eur": 51.55,
+        "description": "1 festival cruise (1 covered boat), from €51.55. Operators: Captain Dave Amsterdam.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-14|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-14",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Captain Dave Amsterdam"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8832,
+          52.3715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 15,
+        "pier_id": "keizersgracht-401",
+        "name": "Pier 15: Keizersgracht 401",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 53,
+        "description": "1 festival cruise (1 heated cabin), from €53. Operators: Rederij de Wester.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-15|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-15",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Rederij de Wester"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8848,
+          52.3676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 16,
+        "pier_id": "keizersgracht-196",
+        "name": "Pier 16: Keizersgracht 196",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 58.03,
+        "description": "1 festival cruise (1 heated cabin), from €58.03. Operators: Sebi Boat Tours.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-16|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-16",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Sebi Boat Tours"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.885,
+          52.3748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "boarding_pier",
+        "pier_number": 17,
+        "pier_id": "werfkade",
+        "name": "Pier 17: Loetje aan 't IJ, Werfkade 14 (Amsterdam-Noord)",
+        "cruises_count": 1,
+        "heated_count": 1,
+        "open_count": 0,
+        "cheapest_eur": 78.98,
+        "description": "1 festival cruise (1 heated cabin), from €78.98. Operators: Smidtje Luxury Cruises.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-17|Compare cruises at this pier]] · [[https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Live seats & boarding times tonight]]",
+        "pier_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15#boarding-map-17",
+        "tonight_url": "https://amsterdamboats.co/light-festival/tonight?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "operators": [
+          "Smidtje Luxury Cruises"
+        ],
+        "_umap_options": {
+          "color": "#1e3a8a",
+          "iconClass": "Drop"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8856,
+          52.4029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "amstel-1",
+        "name": "Route landmark: Amstel 1 / Waterlooplein (suggested start)",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9013,
+          52.3676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "magere-brug",
+        "name": "Route landmark: Magere Brug",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9024,
+          52.3636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "amstelsluizen",
+        "name": "Route landmark: Amstelsluizen",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9043,
+          52.3618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "nemo",
+        "name": "Route landmark: NEMO",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9121,
+          52.3738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "scheepvaartmuseum",
+        "name": "Route landmark: Maritime Museum",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.915,
+          52.372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "route_landmark",
+        "landmark_id": "plantage",
+        "name": "Route landmark: Plantage",
+        "description": "Edition 15 named landmark along the canal route.\n\n[[https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15|Route map & heated cruise comparison]]",
+        "route_url": "https://amsterdamboats.co/light-festival/route?utm_source=github&utm_medium=route_map&utm_campaign=alf15",
+        "_umap_options": {
+          "color": "#0f766e",
+          "iconClass": "Circle"
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9105,
+          52.3665
+        ]
+      }
+    }
+  ]
+}
