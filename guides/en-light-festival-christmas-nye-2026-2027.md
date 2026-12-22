@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Christmas & New Year's Eve 2026-2027 by Boat: Live Prices, Heated Boats & Midnight Sailings
 
-Edition 15 of the Amsterdam Light Festival runs every evening until 17 January 2027, with canal light artworks illuminated from 17:00 to 22:00 (23:00 on selected peak nights). This practical reference compares verified adult fares, heated vs open boats, Christmas Eve and New Year's Eve midnight departures, and private heated boats across central Amsterdam piers.
+Edition 15 of the Amsterdam Light Festival runs every evening until 17 January 2027, with canal light artworks lit from 16:30 to 23:00 (until 21:00 on 31 December). This practical reference compares verified adult fares, heated vs open boats, Christmas Eve and New Year's Eve midnight departures, and private heated boats across central Amsterdam piers.
 
 ## Peak Winter Prices & Boat Types (Dec 19 to Jan 18)
 
@@ -12,7 +12,7 @@ Edition 15 of the Amsterdam Light Festival runs every evening until 17 January 2
 ## Christmas (Dec 24-26) & New Year's Eve (Dec 31) Sailings
 
 - Most Light Festival operators sail on Christmas Eve (24 Dec), Christmas Day (25 Dec), Boxing Day (26 Dec), and New Year's Day (1 Jan), though Blue Boat Company closes on 25 December.
-- New Year's Eve (31 Dec): standard Light Festival sailings run 17:00 to 20:15. Dedicated midnight fireworks cruises sail from 22:00/23:00 past midnight from EUR 39.95 to EUR 54.95 per adult, and private NYE saloon boats start from EUR 730.
+- New Year's Eve (31 Dec): standard Light Festival sailings run 17:00 to 20:15. The shared 23:00 to 01:00 boat (Voyage Amsterdam, Rederij Aemstelland) sold out on 22 December. On sale that day: the same 2-hour cruise with snacks at 17:00 and 20:00 (EUR 39.95). On the water at midnight: Boat Boys' private heated saloon (22:00 to 00:30, EUR 730 for up to 12 guests) and CruiseWithUs' music cruise (21:00 to 01:30, EUR 157).
 
 ## Private Heated Boats: Group Break-Even Math
 

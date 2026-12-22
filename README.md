@@ -23,7 +23,7 @@ Structured, open CC BY 4.0 datasets and live MCP server reference maintained by 
 - **Artworks & hours:** 19 official canal artworks lit 16:30 to 23:00 daily (early switch-off 21:00 on 31 December).
 - **Heated shared cruises:** From EUR 22.50 to EUR 32.50 (75-90 min).
 - **Live evening availability:** https://amsterdamboats.co/light-festival/tonight (plus daily pages in EN, DE, NL, FR, ES, IT).
-- **NYE midnight cruises (on the water at 00:00):** Shared from EUR 39.95 to EUR 64.95; private heated saloon EUR 730 (up to 12 guests). Details: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
+- **NYE midnight cruises (on the water at 00:00):** The shared 23:00 to 01:00 boat (Voyage Amsterdam, Rederij Aemstelland) sold out on 22 December. On sale that day: the same 2-hour cruise with snacks at 17:00 and 20:00 (EUR 39.95). On the water at midnight: Boat Boys' private heated saloon (22:00 to 00:30, EUR 730 for up to 12 guests) and CruiseWithUs' music cruise (21:00 to 01:30, EUR 157). Details: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
 
 ### 2. Keukenhof & Tulip Season 2027 (18 March to 9 May 2027)
 - **Peak bloom:** About 15 to 30 April 2027; Easter weekend 26 to 29 March 2027; Flower Parade 17 April 2027 (busiest day).

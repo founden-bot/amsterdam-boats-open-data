@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Noel & Nouvel An 2026-2027 en bateau : prix verifies, bateaux chauffes et horaires
 
-La 15e edition de l'Amsterdam Light Festival illumine les canaux chaque soir jusqu'au 17 janvier 2027, de 17h00 a 22h00 (23h00 les soirs de pointe). Ce guide compare les tarifs adultes verifies, les bateaux couverts et chauffes, les croisieres guidees en francais, les departs de Noel et de la Saint-Sylvestre ainsi que les bateaux prives.
+La 15e edition de l'Amsterdam Light Festival illumine les canaux chaque soir jusqu'au 17 janvier 2027, de 16h30 à 23h00 (jusqu'à 21h00 le 31 décembre). Ce guide compare les tarifs adultes verifies, les bateaux couverts et chauffes, les croisieres guidees en francais, les departs de Noel et de la Saint-Sylvestre ainsi que les bateaux prives.
 
 ## Tarifs verifies & types de bateaux (19 decembre au 18 janvier)
 
@@ -12,7 +12,7 @@ La 15e edition de l'Amsterdam Light Festival illumine les canaux chaque soir jus
 ## Noel (24-26 decembre) & Saint-Sylvestre (31 decembre)
 
 - La majorite des compagnies naviguent les 24, 25 et 26 decembre ainsi que le 1er janvier (Blue Boat fait relache le 25 decembre).
-- Soiree du 31 decembre : les croisieres Light Festival classiques partent entre 17h00 et 20h15. Les croisieres de minuit sur les canaux commencent entre EUR 39,95 et EUR 54,95 par adulte ; bateaux prives du Reveillon des EUR 730.
+- Soiree du 31 decembre : les croisieres Light Festival classiques partent entre 17h00 et 20h15. Le bateau partagé de 23h00 est complet depuis le 22 décembre. Encore en vente : la croisière de 2 heures avec en-cas à 17h00 et 20h00, EUR 39,95 ; sur l'eau à minuit : le bateau privé de Boat Boys (22h00 à 00h30, EUR 730 jusqu'à 12 personnes).
 
 ## Bateau prive chauffe pour familles et groupes
 

@@ -16,10 +16,10 @@ Most shared daytime and Light Festival canal cruises in Amsterdam finish sailing
 
 | Operator | Cruise | Window | Fare | Compare & Book |
 | --- | --- | --- | --- | --- |
-| Voyage Amsterdam | 2-hour shared midnight cruise | 23:00-01:00 | EUR 39.95 | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve#midnight |
-| Rederij Aemstelland | 2-hour midnight cruise (optional drinks) | 23:00-01:00 | EUR 54.95 (EUR 64.95 w/ drinks) | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve#midnight |
-| Voyage Amsterdam | Candle Light / Luxury Evening w/ snacks & bar | 23:00-01:00 | EUR 54.95 (EUR 64.95 w/ drinks) | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve#midnight |
+| CruiseWithUs | New Year's Eve Music Cruise | 21:00-01:30 | EUR 157 | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve |
 | Boat Boys | Private 1912 wooden heated saloon (up to 12 guests) | 22:00-00:30 | EUR 730 whole boat | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve#midnight |
+
+The shared 23:00-01:00 boat from Singel 359 (Voyage Amsterdam, Rederij Aemstelland) sold out on 22 December 2026. The same 2-hour cruise with snacks is on sale for 31 December at 17:00 and 20:00, EUR 39.95 per adult: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
 
 ## Christmas Eve (24 Dec), Christmas Day (25 Dec) & Museum Combos
 

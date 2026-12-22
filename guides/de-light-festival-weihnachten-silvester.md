@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Weihnachten & Silvester 2026/2027 auf dem Wasser: Preise, beheizte Boote & Abfahrten
 
-Die 15. Ausgabe des Amsterdam Light Festivals laeuft bis zum 17. Januar 2027 jeden Abend ab 17:00 Uhr bis 22:00 Uhr (an ausgewaehlten Abenden bis 23:00 Uhr). Dieser kompakte Leitfaden vergleicht gepruefte Preise, beheizte Salonboote, deutschsprachige Fahrten, Weihnachten und Silvester sowie private Boote ab den zentralen Anlegestellen.
+Die 15. Ausgabe des Amsterdam Light Festivals laeuft bis zum 17. Januar 2027 jeden Abend von 16:30 bis 23:00 Uhr (am 31. Dezember bis 21:00 Uhr). Dieser kompakte Leitfaden vergleicht gepruefte Preise, beheizte Salonboote, deutschsprachige Fahrten, Weihnachten und Silvester sowie private Boote ab den zentralen Anlegestellen.
 
 ## Aktuelle Preise & Bootstypen (19. Dezember bis 18. Januar)
 
@@ -12,7 +12,7 @@ Die 15. Ausgabe des Amsterdam Light Festivals laeuft bis zum 17. Januar 2027 jed
 ## Weihnachten (24.-26. Dezember) & Silvester (31. Dezember)
 
 - An Heiligabend, dem 1. und 2. Weihnachtstag sowie an Neujahr fahren die meisten Light-Festival-Boote nach Sonderfahrplan (einzelne Anbieter wie Blue Boat pausieren am 25. Dezember).
-- Silvester (31. Dezember): regulaere Light-Festival-Touren fahren bis ca. 20:15 Uhr. Mitternachtsfahrten zum Feuerwerk ueber den Grachten starten ab EUR 39,95 bis EUR 54,95 pro Person; private Silvesterboote ab EUR 730.
+- Silvester (31. Dezember): regulaere Light-Festival-Touren fahren bis ca. 20:15 Uhr. Das gemeinsame Boot um 23:00 Uhr ist seit dem 22. Dezember ausverkauft. Buchbar ist die 2-stündige Fahrt mit Snacks um 17:00 und 20:00 Uhr für EUR 39,95; um Mitternacht auf dem Wasser ist das Privatboot von Boat Boys (22:00 bis 00:30 Uhr, EUR 730 für bis zu 12 Personen).
 
 ## Privatboot fuer Familien & Gruppen: Wann es sich lohnt
 

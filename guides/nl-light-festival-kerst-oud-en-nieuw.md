@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Kerst & Oud en Nieuw 2026-2027 vanaf het water: prijzen, verwarmde boten en vertrektijden
 
-Editie 15 van het Amsterdam Light Festival vaart elke avond tot en met 17 januari 2027, met lichtkunstwerken verlicht van 17:00 tot 22:00 uur (23:00 uur op piekavonden). Dit overzicht vergelijkt geverifieerde prijzen, verwarmde salonboten, kerst- en oudejaarsavonden en priveboten vanaf de centrale opstapplaatsen.
+Editie 15 van het Amsterdam Light Festival vaart elke avond tot en met 17 januari 2027, met lichtkunstwerken verlicht van 16:30 tot 23:00 uur (op 31 december tot 21:00 uur). Dit overzicht vergelijkt geverifieerde prijzen, verwarmde salonboten, kerst- en oudejaarsavonden en priveboten vanaf de centrale opstapplaatsen.
 
 ## Prijzen & soorten boten (19 december t/m 18 januari)
 
@@ -12,7 +12,7 @@ Editie 15 van het Amsterdam Light Festival vaart elke avond tot en met 17 januar
 ## Kerst (24-26 december) en Oudejaarsavond (31 december)
 
 - Tijdens Kerstavond, Eerste en Tweede Kerstdag en Nieuwjaarsdag varen de meeste Light Festival-rederijen gewoon door (Blue Boat vaart niet op 25 december).
-- Oudejaarsavond (31 december): reguliere festivalvaarten vertrekken tussen 17:00 en 20:15 uur. Middernachtvaarten met uitzicht op het vuurwerk starten vanaf EUR 39,95 tot EUR 54,95 per persoon; priveboten voor Oud en Nieuw vanaf EUR 730.
+- Oudejaarsavond (31 december): reguliere festivalvaarten vertrekken tussen 17:00 en 20:15 uur. De gedeelde boot van 23:00 uur is sinds 22 december uitverkocht. Te boeken: de vaart van 2 uur met hapjes om 17:00 en 20:00 uur voor EUR 39,95; om middernacht op het water is de privéboot van Boat Boys (22:00 tot 00:30 uur, EUR 730 tot 12 personen).
 
 ## Verwarmde priveboot huren met vrienden of familie
 

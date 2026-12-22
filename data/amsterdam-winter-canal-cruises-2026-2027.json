@@ -1,7 +1,7 @@
 {
   "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
   "license": "CC-BY-4.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "sources": {
     "en_festival": "https://amsterdamboats.co/light-festival",
     "en_tonight": "https://amsterdamboats.co/light-festival/tonight",
@@ -61,8 +61,8 @@
     "start": "2026-11-26",
     "end": "2027-01-17",
     "edition": 15,
-    "artworks": 20,
-    "hours": "17:00 to 22:00 (21:00 on 31 December)"
+    "artworks": 19,
+    "hours": "16:30 to 23:00 daily (21:00 on 31 December)"
   },
   "festival_cruises": [
     {
@@ -273,61 +273,6 @@
     }
   ],
   "nye_midnight": [
-    {
-      "operator": "Voyage Amsterdam",
-      "product": "2-hour small-group canal cruise with snacks",
-      "departure": "23:00",
-      "end": "01:00",
-      "minutes": 120,
-      "price_eur": 39.95,
-      "drinks_eur": null,
-      "seats_left": null,
-      "type": "shared"
-    },
-    {
-      "operator": "Voyage Amsterdam",
-      "product": "Candle Light Cruise",
-      "departure": "23:00",
-      "end": "01:00",
-      "minutes": 120,
-      "price_eur": 54.95,
-      "drinks_eur": 64.95,
-      "seats_left": 5,
-      "type": "shared"
-    },
-    {
-      "operator": "Voyage Amsterdam",
-      "product": "2-hour cruise with drinks and Dutch snacks",
-      "departure": "23:00",
-      "end": "01:00",
-      "minutes": 120,
-      "price_eur": 54.95,
-      "drinks_eur": 64.95,
-      "seats_left": 5,
-      "type": "shared"
-    },
-    {
-      "operator": "Voyage Amsterdam",
-      "product": "2-hour luxury evening cruise with Dutch snacks and bar",
-      "departure": "23:00",
-      "end": "01:00",
-      "minutes": 120,
-      "price_eur": 54.95,
-      "drinks_eur": null,
-      "seats_left": 5,
-      "type": "shared"
-    },
-    {
-      "operator": "Rederij Aemstelland",
-      "product": "2-hour luxury canal cruise with Dutch snacks",
-      "departure": "23:00",
-      "end": "01:00",
-      "minutes": 120,
-      "price_eur": 54.95,
-      "drinks_eur": 64.95,
-      "seats_left": 5,
-      "type": "shared"
-    },
     {
       "operator": "Boat Boys",
       "product": "Private saloon boat (up to 12 guests)",

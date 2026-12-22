@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Natale e Capodanno 2026-2027 in barca: prezzi reali, barche riscaldate e orari
 
-La 15a edizione dell'Amsterdam Light Festival illumina i canali ogni sera fino al 17 gennaio 2027, dalle 17:00 alle 22:00 (23:00 nelle serate di punta). Questa guida confronta tariffe adulte verificate, barche coperte e riscaldate, partenze di Natale e Capodanno e barche private dai moli del centro.
+La 15a edizione dell'Amsterdam Light Festival illumina i canali ogni sera fino al 17 gennaio 2027, dalle 16:30 alle 23:00 (fino alle 21:00 il 31 dicembre). Questa guida confronta tariffe adulte verificate, barche coperte e riscaldate, partenze di Natale e Capodanno e barche private dai moli del centro.
 
 ## Prezzi verificati e tipi di barca (19 dicembre - 18 gennaio)
 
@@ -12,7 +12,7 @@ La 15a edizione dell'Amsterdam Light Festival illumina i canali ogni sera fino a
 ## Natale (24-26 dicembre) e Capodanno (31 dicembre)
 
 - Quasi tutti gli operatori navigano alla Vigilia, a Natale, Santo Stefano e Capodanno (Blue Boat non effettua corse il 25 dicembre).
-- Capodanno (31 dicembre): le partenze regolari del Light Festival vanno dalle 17:00 alle 20:15. Le crociere di mezzanotte sui canali partono da EUR 39,95 a EUR 54,95 per adulto; barche private di Capodanno da EUR 730.
+- Capodanno (31 dicembre): le partenze regolari del Light Festival vanno dalle 17:00 alle 20:15. La barca condivisa delle 23:00 è esaurita dal 22 dicembre. In vendita: la crociera di 2 ore con stuzzichini alle 17:00 e alle 20:00 a EUR 39,95; in acqua a mezzanotte c'è la barca privata di Boat Boys (22:00 - 00:30, EUR 730 fino a 12 persone).
 
 ## Barca privata riscaldata per famiglie e gruppi
 

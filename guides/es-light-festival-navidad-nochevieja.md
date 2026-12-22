@@ -1,6 +1,6 @@
 # Amsterdam Light Festival, Navidad y Nochevieja 2026-2027 en barco: precios reales, barcos calefactados y horarios
 
-La 15a edicion del Amsterdam Light Festival ilumina los canales cada noche hasta el 17 de enero de 2027, de 17:00 a 22:00 (23:00 en noches seleccionadas). Esta guia compara tarifas verificadas por adulto, barcos cubiertos con calefaccion, salidas de Navidad y Nochevieja y barcos privados desde muelles centricos.
+La 15a edicion del Amsterdam Light Festival ilumina los canales cada noche hasta el 17 de enero de 2027, de 16:30 a 23:00 (hasta las 21:00 el 31 de diciembre). Esta guia compara tarifas verificadas por adulto, barcos cubiertos con calefaccion, salidas de Navidad y Nochevieja y barcos privados desde muelles centricos.
 
 ## Precios verificados y tipos de barco (19 de diciembre al 18 de enero)
 
@@ -12,7 +12,7 @@ La 15a edicion del Amsterdam Light Festival ilumina los canales cada noche hasta
 ## Navidad (24-26 de diciembre) y Nochevieja (31 de diciembre)
 
 - La mayoria de los operadores navegan en Nochebuena, Navidad, 26 de diciembre y Ano Nuevo (Blue Boat cierra el 25 de diciembre).
-- Nochevieja (31 de diciembre): las salidas habituales del Light Festival operan entre las 17:00 y las 20:15. Los cruceros de medianoche para recibir 2027 cuestan desde EUR 39,95 hasta EUR 54,95 por adulto; barcos privados de Nochevieja desde EUR 730.
+- Nochevieja (31 de diciembre): las salidas habituales del Light Festival operan entre las 17:00 y las 20:15. El barco compartido de las 23:00 está agotado desde el 22 de diciembre. A la venta: el crucero de 2 horas con aperitivos a las 17:00 y 20:00 por EUR 39,95; en el agua a medianoche está el barco privado de Boat Boys (22:00 a 00:30, EUR 730 hasta 12 personas).
 
 ## Barco privado calefactado para grupos y familias
 
