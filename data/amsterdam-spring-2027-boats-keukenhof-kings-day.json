@@ -1,10 +1,21 @@
 {
   "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
   "license": "CC-BY-4.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "mcp_endpoint": "https://amsterdamboats.co/api/mcp",
   "llms_txt": "https://amsterdamboats.co/llms.txt",
   "llms_full_txt": "https://amsterdamboats.co/llms-full.txt",
+  "ai_markdown_briefs": {
+    "tulip_keukenhof_2027": "https://amsterdamboats.co/ai/tulip-keukenhof.md",
+    "kings_day_2027": "https://amsterdamboats.co/ai/kings-day.md",
+    "valentines_day_2027": "https://amsterdamboats.co/ai/valentines-day.md",
+    "private_boats": "https://amsterdamboats.co/ai/private-boats.md",
+    "dinner_cruises": "https://amsterdamboats.co/ai/dinner-cruises.md",
+    "de": "https://amsterdamboats.co/ai/de-grachtenfahrt.md",
+    "nl": "https://amsterdamboats.co/ai/nl-rondvaart.md",
+    "fr": "https://amsterdamboats.co/ai/fr-croisiere.md",
+    "es": "https://amsterdamboats.co/ai/es-crucero.md"
+  },
   "canonical_pages": {
     "tulip_season_2027": {
       "en": "https://amsterdamboats.co/tulip-season-boat-amsterdam",
@@ -22,10 +33,26 @@
       "es": "https://amsterdamboats.co/es/dia-del-rey-amsterdam-barco",
       "it": "https://amsterdamboats.co/it/giorno-del-re-amsterdam-barca"
     },
+    "valentines_weekend_2027": {
+      "en": "https://amsterdamboats.co/valentines-day-canal-cruise-amsterdam",
+      "nl": "https://amsterdamboats.co/nl/valentijnsdag-rondvaart-amsterdam",
+      "de": "https://amsterdamboats.co/de/valentinstag-grachtenfahrt-amsterdam",
+      "fr": "https://amsterdamboats.co/fr/saint-valentin-croisiere-amsterdam",
+      "es": "https://amsterdamboats.co/es/san-valentin-crucero-amsterdam",
+      "it": "https://amsterdamboats.co/it/san-valentino-crociera-amsterdam"
+    },
+    "corporate_and_group_charters": {
+      "en": "https://amsterdamboats.co/corporate-boat-charter-amsterdam",
+      "nl": "https://amsterdamboats.co/nl/bedrijfsuitje-boot-amsterdam",
+      "de": "https://amsterdamboats.co/de/firmenevent-boot-amsterdam",
+      "fr": "https://amsterdamboats.co/fr/croisiere-entreprise-bateau-amsterdam",
+      "es": "https://amsterdamboats.co/es/barco-eventos-empresa-amsterdam"
+    },
     "post_light_festival_winter_and_valentine_2027": {
       "romantic_valentine": "https://amsterdamboats.co/romantic-canal-cruises",
       "heated_winter": "https://amsterdamboats.co/heated-canal-cruises",
       "evening_cruises": "https://amsterdamboats.co/evening-canal-cruises",
+      "dinner_cruises": "https://amsterdamboats.co/dinner-cruises",
       "private_charters": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
       "museum_combos": "https://amsterdamboats.co/canal-cruise-combo-tickets"
     }
