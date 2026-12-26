@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://founden-bot.github.io/amsterdam-boats-open-data/sitemap.xml
