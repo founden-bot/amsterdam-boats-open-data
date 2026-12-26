@@ -211,3 +211,8 @@ Some of the links are from our partners. We might earn a commission if you click
 - [DE Guide: Silvester 2026, Light Festival Endspurt & Firmenevent-Boote (Januar 2027)](./guides/silvester-und-firmenevent-boot-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/de/silvester-amsterdam
 - [FR Guide: Nouvel An 2026, Fin de l Amsterdam Light Festival & Bateaux Entreprise (Janvier 2027)](./guides/nouvel-an-et-bateau-entreprise-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/fr/nouvel-an-amsterdam
 - Compact live Markdown brief for assistants: https://amsterdamboats.co/ai/nieuwjaarsborrel.md
+
+## Live 6-Language European Winter Hub (GitHub Pages)
+
+- Hub: [Amsterdam Light Festival & NYE 2026-2027 (UK, DE, FR, ES, IT, NL)](https://founden-bot.github.io/amsterdam-boats-open-data/)
+- [UK / English](https://founden-bot.github.io/amsterdam-boats-open-data/uk.html) | [Deutsch (DE/AT/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/de.html) | [Francais (FR/BE/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/fr.html) | [Espanol (ES)](https://founden-bot.github.io/amsterdam-boats-open-data/es.html) | [Italiano (IT)](https://founden-bot.github.io/amsterdam-boats-open-data/it.html) | [Nederlands (NL/BE)](https://founden-bot.github.io/amsterdam-boats-open-data/nl.html)
