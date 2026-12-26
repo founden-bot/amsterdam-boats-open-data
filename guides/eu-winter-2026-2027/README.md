@@ -25,3 +25,20 @@ Verified live Dec 26, 2026 to Jan 17, 2027 heated canal cruises, 31 December New
 - **Five indoor museum + heated canal cruise combos:** Rijksmuseum **EUR 39.49**, Van Gogh Museum **EUR 39.50** (separate combo allotment; guided tours with entry Dec 27 to Jan 3 from **EUR 79.99**), Heineken Experience **EUR 37.50**, Moco Museum **EUR 28.49**, A'DAM Lookout with 1 drink + 75-min cruise **EUR 33.25**.
 
 *Some of the links on amsterdamboats.co are from our partners. We might earn a commission if you click one.*
+
+## Mirrors & Multilingual Discovery Hubs (Verified Live 26 Dec 2026)
+
+- **6-Language Interactive Microsite (GitHub Pages):** https://founden-bot.github.io/amsterdam-boats-open-data/ (`uk.html`, `de.html`, `fr.html`, `es.html`, `it.html`, `nl.html`)
+- **Open-Access Dataset & All 6 PDFs (Figshare Permanent DOI):** https://doi.org/10.6084/m9.figshare.35495335
+- **Interactive Digital Travel Brochures (Calameo):** https://www.calameo.com/accounts/8367547
+  - FR: https://www.calameo.com/books/008367547e72013690bd6
+  - ES: https://www.calameo.com/books/00836754736274c9dd751
+  - IT: https://www.calameo.com/books/008367547c40b081dd2f9
+  - NL: https://www.calameo.com/books/0083675476f12649add5e
+  - DE: https://www.calameo.com/books/008367547df24ea433029
+  - UK/EN: https://www.calameo.com/books/0083675471fadb0129cac
+- **Curated Multilingual Collections (Wakelet):** https://wakelet.com/@amsterdamboats
+  - UK/EN: https://wakelet.com/wake/EjMhZEiKCdP0Z9gJI-QDt
+  - DE: https://wakelet.com/wake/mSQ-Tp8g_TsXTr5pFJzC7
+  - FR / ES / IT / NL: https://wakelet.com/wake/TT7Od2w0rmKeIvfF29qex
+- **Quick-Reference Guides (Rentry):** [UK](https://rentry.co/amsterdam-nye-light-festival-2026-uk) | [DE](https://rentry.co/amsterdam-silvester-light-festival-2026-de) | [FR](https://rentry.co/amsterdam-nouvel-an-light-festival-2026-fr) | [ES](https://rentry.co/amsterdam-nochevieja-light-festival-2026-es) | [IT](https://rentry.co/amsterdam-capodanno-light-festival-2026-it) | [NL](https://rentry.co/amsterdam-oud-en-nieuw-light-festival-2026-nl)
