@@ -203,3 +203,11 @@ Some of the links are from our partners. We might earn a commission if you click
 - Full 6-language index & live comparison table: [guides/eu-winter-2026-2027/README.md](./guides/eu-winter-2026-2027/README.md)
 - Direct branded PDF pocket guides (verified 26 Dec 2026): [UK/EN](./guides/eu-winter-2026-2027/Amsterdam-NYE-Light-Festival-Guide-2026-2027-UK-EN.pdf) | [DE](./guides/eu-winter-2026-2027/Amsterdam-Silvester-Light-Festival-Guide-2026-2027-DE.pdf) | [FR](./guides/eu-winter-2026-2027/Amsterdam-Nouvel-An-Light-Festival-Guide-2026-2027-FR.pdf) | [ES](./guides/eu-winter-2026-2027/Amsterdam-Nochevieja-Light-Festival-Guia-2026-2027-ES.pdf) | [IT](./guides/eu-winter-2026-2027/Amsterdam-Capodanno-Light-Festival-Guida-2026-2027-IT.pdf) | [NL](./guides/eu-winter-2026-2027/Amsterdam-Oud-en-Nieuw-Light-Festival-Gids-2026-2027-NL.pdf)
 - Structured multilingual CSV & JSON: [CSV](./guides/eu-winter-2026-2027/amsterdam-winter-nye-light-festival-eu-2026-2027.csv) | [JSON](./guides/eu-winter-2026-2027/amsterdam-winter-nye-light-festival-eu-2026-2027.json)
+
+## Updated 26 December 2026: NYE, Light Festival Final Weeks & January 2027 Corporate Boats
+
+- [January 2027 Nieuwjaarsborrel & Corporate Private Boats JSON Dataset (26 Live Instant Options, 8-30+ Guests)](./data/january-2027-nieuwjaarsborrel-private-boats.json)
+- [NL Guide: Nieuwjaarsborrel op een Boot in Amsterdam (Januari 2027)](./guides/nieuwjaarsborrel-boot-amsterdam-januari-2027.md) -> Live finder: https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam
+- [DE Guide: Silvester 2026, Light Festival Endspurt & Firmenevent-Boote (Januar 2027)](./guides/silvester-und-firmenevent-boot-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/de/silvester-amsterdam
+- [FR Guide: Nouvel An 2026, Fin de l Amsterdam Light Festival & Bateaux Entreprise (Janvier 2027)](./guides/nouvel-an-et-bateau-entreprise-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/fr/nouvel-an-amsterdam
+- Compact live Markdown brief for assistants: https://amsterdamboats.co/ai/nieuwjaarsborrel.md
