@@ -11,8 +11,8 @@ Donnees et horaires en direct sur 71 compagnies de bateaux a Amsterdam (mis a jo
 ## Comparer les disponibilites en direct
 
 - **Croisieres du Nouvel An et bateaux de minuit (31 dec.) :** https://amsterdamboats.co/fr/nouvel-an-amsterdam
-- **Bateaux chauffes Amsterdam Light Festival (jusqu au 17 janv.) :** https://amsterdamboats.co/fr/bateau-chauffe-amsterdam
-- **Toutes les croisieres sur les canaux par embarcadere :** https://amsterdamboats.co/fr/croisiere-amsterdam
+- **Bateaux chauffes Amsterdam Light Festival (jusqu au 17 janv.) :** https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere
+- **Toutes les croisieres sur les canaux par embarcadere :** https://amsterdamboats.co/fr/croisiere-canaux-amsterdam
 - **Location de bateau prive avec capitaine (2 a 30 personnes) :** https://amsterdamboats.co/fr/croisiere-privee-amsterdam
 - **Croisiere d entreprise et soiree d equipe (8 a 600 personnes) :** https://amsterdamboats.co/fr/croisiere-entreprise-bateau-amsterdam
 - **Calendrier janvier 2027 (EN/NL) :** https://amsterdamboats.co/new-year-reception-boat-amsterdam | https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam
