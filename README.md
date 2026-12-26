@@ -240,3 +240,12 @@ Some of the links are from our partners. We might earn a commission if you click
 
 - [Q1 & Spring 2027 Museum Combos, Keukenhof Boat Tours & Private Charters (HTML)](https://founden-bot.github.io/amsterdam-boats-open-data/q1-spring-2027-museum-keukenhof-private-boats.html) | [JSON](data/q1-spring-2027-museum-keukenhof-private-boats.json)
 - [Grachtenfahrt & Rondvaart Amsterdam 2027: DE / NL / EN Open Price Benchmark (HTML)](https://founden-bot.github.io/amsterdam-boats-open-data/de-nl-grachtenfahrt-rondvaart-2027.html) | [JSON](data/de-nl-amsterdam-canal-cruises-2027.json) | [Zenodo DOI 10.5281/zenodo.25667400](https://zenodo.org/records/25667400) | [Q1/Spring Zenodo DOI 10.5281/zenodo.25666984](https://zenodo.org/records/25666984)
+
+## Dec 27, 2026 to Jan 17, 2027 Multilingual Light Festival, NYE & Private Charter Datasets
+
+- **Zenodo CC-BY-4.0 DOI (Light Festival, NYE & Prins Hendrikkade 33A, EN/DE/NL/FR):** https://doi.org/10.5281/zenodo.25670095
+- **Zenodo CC-BY-4.0 DOI (Private Heated Boat Charters & Nieuwjaarsborrel 2027, EN/NL/DE/FR):** https://doi.org/10.5281/zenodo.25670546
+- **GitHub Pages HTML + Dataset JSON-LD (Light Festival & NYE):** https://founden-bot.github.io/amsterdam-boats-open-data/dec27-jan17-en-de-nl-fr.html
+- **GitHub Pages HTML + Dataset JSON-LD (Private Heated Charters & Nieuwjaarsborrel):** https://founden-bot.github.io/amsterdam-boats-open-data/private-heated-boat-charter-amsterdam-2027.html
+- **Structured JSON:** [data/dec27-jan17-live-availability.json](data/dec27-jan17-live-availability.json)
+- **Live Verified Booking Pages:** [EN Tonight](https://amsterdamboats.co/light-festival/tonight) | [EN Route & Prins Hendrikkade 33A](https://amsterdamboats.co/light-festival/route) | [EN NYE Dec 31](https://amsterdamboats.co/christmas-new-years-eve-cruises) | [DE Light Festival](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt) | [NL Light Festival](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart) | [NL Nieuwjaarsborrel](https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam) | [FR Light Festival](https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere) | [ES Light Festival](https://amsterdamboats.co/es/amsterdam-light-festival-crucero) | [IT Light Festival](https://amsterdamboats.co/it/amsterdam-light-festival-crociera)
