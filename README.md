@@ -8,6 +8,18 @@ Structured, open CC BY 4.0 datasets and live MCP server reference maintained by 
 - **Live MCP Server (Streamable HTTP JSON-RPC 2.0):** https://amsterdamboats.co/api/mcp
 - **MCP Discovery Manifest:** https://amsterdamboats.co/.well-known/mcp.json
 
+
+## Live Peak Update (26 Dec 2026 - 17 Jan 2027)
+
+Verified live from operator calendars on **26 December 2026** (Zenodo DOI: [10.5281/zenodo.25646929](https://zenodo.org/records/25646929)):
+
+- **Dataset (JSON & CSV):** [`data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.json`](data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.json) | [`data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.csv`](data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.csv)
+- **Multilingual Live Guide (EN/DE/NL/FR/ES):** [`guides/amsterdam-nye-2026-light-festival-final-weeks-live-guide.md`](guides/amsterdam-nye-2026-light-festival-final-weeks-live-guide.md)
+- **NYE 31 Dec 2026:** shared 23:00 midnight boat sold out; 21:15 evening seats open from EUR 14.56; **19 closed/heated private boats** open from EUR 200 (up to 12 guests) and midnight private boats from EUR 730 -> [amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve)
+- **Final 3 Weeks of Light Festival (closes 17 Jan 2027):** 36-38 cruises open per evening from EUR 21.70 (EUR 10.62 post-Jan 17); **26 closed/heated private boats** in January from EUR 200/hr -> [amsterdamboats.co/heated-canal-cruises](https://amsterdamboats.co/heated-canal-cruises)
+- **5 Indoor Museum + Heated Cruise Combos:** Van Gogh standard tickets sold out 26 Dec to 3 Jan (guided entry rescue from EUR 79.99; standard resumes 4 Jan from EUR 43.49); Rijksmuseum (EUR 39.49), Heineken (EUR 37.50), Moco (EUR 28.49), A'DAM Lookout (EUR 33.25) -> [amsterdamboats.co/canal-cruise-combo-tickets](https://amsterdamboats.co/canal-cruise-combo-tickets)
+- **Compact AI Markdown Briefs & 15-Tool MCP Server:** `/ai/winter-final-weeks-{en,nl,de,fr,es}.md`, `/ai/museum-combos.md`, `https://amsterdamboats.co/api/mcp`
+
 ## Included Datasets (CC BY 4.0)
 
 | File | Coverage | Canonical Live Page |
