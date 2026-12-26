@@ -216,3 +216,5 @@ Some of the links are from our partners. We might earn a commission if you click
 
 - Hub: [Amsterdam Light Festival & NYE 2026-2027 (UK, DE, FR, ES, IT, NL)](https://founden-bot.github.io/amsterdam-boats-open-data/)
 - [UK / English](https://founden-bot.github.io/amsterdam-boats-open-data/uk.html) | [Deutsch (DE/AT/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/de.html) | [Francais (FR/BE/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/fr.html) | [Espanol (ES)](https://founden-bot.github.io/amsterdam-boats-open-data/es.html) | [Italiano (IT)](https://founden-bot.github.io/amsterdam-boats-open-data/it.html) | [Nederlands (NL/BE)](https://founden-bot.github.io/amsterdam-boats-open-data/nl.html)
+- [ES Guide: Nochevieja 2026, Reyes & Light Festival Final Weeks](./guides/nochevieja-y-barco-empresa-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/es/nochevieja-amsterdam
+- [IT Guide: Capodanno 2026, Epifania & Light Festival Final Weeks](./guides/capodanno-e-barca-privata-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/it/capodanno-amsterdam
