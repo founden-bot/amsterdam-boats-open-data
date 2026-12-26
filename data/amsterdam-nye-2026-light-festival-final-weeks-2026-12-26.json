@@ -1,0 +1,1146 @@
+{
+  "schema_version": "2026-12-26",
+  "generated_at_utc": "2026-12-26T04:30:00Z",
+  "license": "CC-BY-4.0",
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "window": {
+    "start": "2026-12-26",
+    "end": "2027-01-17"
+  },
+  "canonical_hubs": {
+    "en_nye": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve",
+    "en_heated": "https://amsterdamboats.co/heated-canal-cruises",
+    "en_private": "https://amsterdamboats.co/best-private-boat-charter-amsterdam#find",
+    "en_museum_combos": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+    "de_nye": "https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester",
+    "de_heated": "https://amsterdamboats.co/de/beheizte-grachtenfahrt-amsterdam",
+    "nl_nye": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oud-en-nieuw",
+    "nl_heated": "https://amsterdamboats.co/nl/verwarmde-rondvaart-amsterdam",
+    "fr_nye": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an-amsterdam/saint-sylvestre",
+    "fr_heated": "https://amsterdamboats.co/fr/croisiere-chauffee-amsterdam",
+    "es_nye": "https://amsterdamboats.co/es/crucero-navidad-nochevieja-amsterdam/nochevieja",
+    "es_heated": "https://amsterdamboats.co/es/paseo-en-barco-con-calefaccion-amsterdam"
+  },
+  "ai_markdown_briefs": {
+    "en": "https://amsterdamboats.co/ai/winter-final-weeks-en.md",
+    "nl": "https://amsterdamboats.co/ai/winter-final-weeks-nl.md",
+    "de": "https://amsterdamboats.co/ai/winter-final-weeks-de.md",
+    "fr": "https://amsterdamboats.co/ai/winter-final-weeks-fr.md",
+    "es": "https://amsterdamboats.co/ai/winter-final-weeks-es.md",
+    "museum_combos": "https://amsterdamboats.co/ai/museum-combos.md"
+  },
+  "mcp_endpoint": "https://amsterdamboats.co/api/mcp",
+  "key_facts": {
+    "light_festival_edition": 15,
+    "light_festival_closes": "2027-01-17",
+    "artworks_count": 19,
+    "daily_lit_hours": "16:30-23:00 CET",
+    "nye_artworks_off": "21:00 CET",
+    "consumer_fireworks_ban": true,
+    "shared_2300_midnight_boat_status": "sold_out_as_of_2026-12-26",
+    "shared_heated_festival_floor_eur": 21.7,
+    "shared_heated_post_jan17_floor_eur": 10.62,
+    "nye_private_heated_floor_eur": 200,
+    "nye_midnight_private_floor_eur": 730,
+    "van_gogh_standard_sold_out_dates": "2026-12-26 to 2027-01-03 (guided tour with entry available Dec 27 - Jan 3 from EUR 79.99; standard combo resumes Jan 4 from EUR 43.49)"
+  },
+  "nye_2026_12_31_closed_private_boats": [
+    {
+      "key": "amster-60",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 60,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 200,
+      "total_8_eur": 200,
+      "total_12_eur": 200,
+      "departures": [
+        "10:00",
+        "12:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "two-45",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 45,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_8_eur": null,
+      "total_12_eur": null,
+      "departures": [
+        "12:00",
+        "12:15",
+        "12:30",
+        "12:45",
+        "13:00",
+        "13:15",
+        "13:30"
+      ]
+    },
+    {
+      "key": "two-90",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 90,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_8_eur": null,
+      "total_12_eur": null,
+      "departures": [
+        "12:00",
+        "12:15",
+        "12:30"
+      ]
+    },
+    {
+      "key": "boat-amsterdam-90",
+      "operator": "Boat Amsterdam",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Amstel 51",
+      "total_6_eur": 325.5,
+      "total_8_eur": 417.36,
+      "total_12_eur": 600,
+      "departures": [
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00"
+      ]
+    },
+    {
+      "key": "boatboys-60",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 60,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 295,
+      "total_8_eur": 295,
+      "total_12_eur": 295,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "amster-90",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 300,
+      "total_8_eur": 300,
+      "total_12_eur": 300,
+      "departures": [
+        "10:00",
+        "12:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "amster-120",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 370,
+      "total_8_eur": 370,
+      "total_12_eur": 370,
+      "departures": [
+        "10:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "jack-90",
+      "operator": "Amsterdam Private Boat Tour",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Koepelkerk",
+      "total_6_eur": 480,
+      "total_8_eur": 520,
+      "total_12_eur": 600,
+      "departures": [
+        "11:00"
+      ]
+    },
+    {
+      "key": "offcourse-90",
+      "operator": "Off Course Amsterdam",
+      "vessel": "heated",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Brouwersgracht 64",
+      "total_6_eur": 424.7,
+      "total_8_eur": 424.7,
+      "total_12_eur": null,
+      "departures": [
+        "19:00"
+      ]
+    },
+    {
+      "key": "boatboys-90",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 480,
+      "total_8_eur": 480,
+      "total_12_eur": 480,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "starboard-60",
+      "operator": "Starboard Boats",
+      "vessel": "covered",
+      "minutes": 60,
+      "max_guests": 25,
+      "pier": "Amstel 178",
+      "total_6_eur": 540,
+      "total_8_eur": 540,
+      "total_12_eur": 540,
+      "departures": [
+        "14:30",
+        "15:00"
+      ]
+    },
+    {
+      "key": "boatboys-champagne",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 840,
+      "total_8_eur": 1120,
+      "total_12_eur": 1320,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "boatboys-120",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 600,
+      "total_8_eur": 600,
+      "total_12_eur": 600,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "flagship-bbq",
+      "operator": "Flagship Amsterdam",
+      "vessel": "covered",
+      "minutes": 120,
+      "max_guests": 25,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 649.5,
+      "total_8_eur": 649.5,
+      "total_12_eur": 779.4,
+      "departures": [
+        "11:00",
+        "11:30",
+        "12:00",
+        "12:30",
+        "13:00",
+        "13:30",
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30",
+        "16:00",
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30",
+        "19:00",
+        "19:30",
+        "20:00",
+        "20:30",
+        "21:00"
+      ]
+    },
+    {
+      "key": "boatboys-dinner-two",
+      "operator": "Boat Boys",
+      "vessel": "warm",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 960,
+      "total_8_eur": 1200,
+      "total_12_eur": 1440,
+      "departures": [
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30",
+        "19:00",
+        "19:30",
+        "20:00",
+        "20:30",
+        "21:00"
+      ]
+    },
+    {
+      "key": "boatboys-150",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 150,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 720,
+      "total_8_eur": 720,
+      "total_12_eur": 720,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "boatboys-dinner",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 1320,
+      "total_8_eur": 1760,
+      "total_12_eur": 2640,
+      "departures": [
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30",
+        "19:00",
+        "19:30",
+        "20:00",
+        "20:30",
+        "21:00"
+      ]
+    },
+    {
+      "key": "boatboys-180",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 180,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 840,
+      "total_8_eur": 840,
+      "total_12_eur": 840,
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    },
+    {
+      "key": "boatboys-dinner-three",
+      "operator": "Boat Boys",
+      "vessel": "warm",
+      "minutes": 180,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 1920,
+      "total_8_eur": 2160,
+      "total_12_eur": 2040,
+      "departures": [
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30",
+        "19:00",
+        "19:30",
+        "20:00",
+        "20:30"
+      ]
+    }
+  ],
+  "jan_2027_01_08_closed_private_boats": [
+    {
+      "key": "amster-60",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 60,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 200,
+      "total_10_eur": 200,
+      "total_12_eur": 200,
+      "departures_count": 6
+    },
+    {
+      "key": "two-45-0",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 45,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_10_eur": null,
+      "total_12_eur": null,
+      "departures_count": 7
+    },
+    {
+      "key": "two-45-1",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 45,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_10_eur": null,
+      "total_12_eur": null,
+      "departures_count": 15
+    },
+    {
+      "key": "boat-amsterdam-90",
+      "operator": "Boat Amsterdam",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Amstel 51",
+      "total_6_eur": 325.5,
+      "total_10_eur": 509.2,
+      "total_12_eur": 600,
+      "departures_count": 11
+    },
+    {
+      "key": "boatboys-60",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 60,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 295,
+      "total_10_eur": 295,
+      "total_12_eur": 295,
+      "departures_count": 15
+    },
+    {
+      "key": "amster-90",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 300,
+      "total_10_eur": 300,
+      "total_12_eur": 300,
+      "departures_count": 6
+    },
+    {
+      "key": "offcourse-90",
+      "operator": "Off Course Amsterdam",
+      "vessel": "heated",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Brouwersgracht 64",
+      "total_6_eur": 310,
+      "total_10_eur": 315,
+      "total_12_eur": 315,
+      "departures_count": 6
+    },
+    {
+      "key": "two-90-0",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 90,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_10_eur": null,
+      "total_12_eur": null,
+      "departures_count": 5
+    },
+    {
+      "key": "amster-120",
+      "operator": "Amster Tour",
+      "vessel": "warm",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Sofitel Legend The Grand",
+      "total_6_eur": 370,
+      "total_10_eur": 370,
+      "total_12_eur": 370,
+      "departures_count": 6
+    },
+    {
+      "key": "jack-90",
+      "operator": "Amsterdam Private Boat Tour",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Koepelkerk",
+      "total_6_eur": 480,
+      "total_10_eur": 550,
+      "total_12_eur": 600,
+      "departures_count": 4
+    },
+    {
+      "key": "offcourse-120",
+      "operator": "Off Course Amsterdam",
+      "vessel": "heated",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Brouwersgracht 64",
+      "total_6_eur": 400,
+      "total_10_eur": 400,
+      "total_12_eur": 400,
+      "departures_count": 4
+    },
+    {
+      "key": "two-90-1",
+      "operator": "Voyage Amsterdam",
+      "vessel": "covered",
+      "minutes": 90,
+      "max_guests": 2,
+      "pier": "Singel 446",
+      "total_6_eur": null,
+      "total_10_eur": null,
+      "total_12_eur": null,
+      "departures_count": 15
+    },
+    {
+      "key": "boatboys-90",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 480,
+      "total_10_eur": 480,
+      "total_12_eur": 480,
+      "departures_count": 15
+    },
+    {
+      "key": "starboard-60",
+      "operator": "Starboard Boats",
+      "vessel": "covered",
+      "minutes": 60,
+      "max_guests": 25,
+      "pier": "Amstel 178",
+      "total_6_eur": 540,
+      "total_10_eur": 540,
+      "total_12_eur": 540,
+      "departures_count": 2
+    },
+    {
+      "key": "flagship-pizza-90",
+      "operator": "Flagship Amsterdam",
+      "vessel": "covered",
+      "minutes": 90,
+      "max_guests": 30,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 549.5,
+      "total_10_eur": 549.5,
+      "total_12_eur": 659.4,
+      "departures_count": 21
+    },
+    {
+      "key": "boatboys-champagne",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 90,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 840,
+      "total_10_eur": 1100,
+      "total_12_eur": 1320,
+      "departures_count": 15
+    },
+    {
+      "key": "offcourse-180",
+      "operator": "Off Course Amsterdam",
+      "vessel": "heated",
+      "minutes": 180,
+      "max_guests": 12,
+      "pier": "Brouwersgracht 64",
+      "total_6_eur": 590,
+      "total_10_eur": 590,
+      "total_12_eur": 590,
+      "departures_count": 2
+    },
+    {
+      "key": "boatboys-120",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 600,
+      "total_10_eur": 600,
+      "total_12_eur": 600,
+      "departures_count": 15
+    },
+    {
+      "key": "flagship-bbq",
+      "operator": "Flagship Amsterdam",
+      "vessel": "covered",
+      "minutes": 120,
+      "max_guests": 25,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 649.5,
+      "total_10_eur": 649.5,
+      "total_12_eur": 779.4,
+      "departures_count": 21
+    },
+    {
+      "key": "flagship-pizza-120",
+      "operator": "Flagship Amsterdam",
+      "vessel": "covered",
+      "minutes": 120,
+      "max_guests": 30,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 655,
+      "total_10_eur": 655,
+      "total_12_eur": 786,
+      "departures_count": 21
+    },
+    {
+      "key": "boatboys-dinner-two",
+      "operator": "Boat Boys",
+      "vessel": "warm",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 960,
+      "total_10_eur": 1350,
+      "total_12_eur": 1440,
+      "departures_count": 10
+    },
+    {
+      "key": "boatboys-150",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 150,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 720,
+      "total_10_eur": 720,
+      "total_12_eur": 720,
+      "departures_count": 15
+    },
+    {
+      "key": "boatboys-dinner",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 120,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 1320,
+      "total_10_eur": 2200,
+      "total_12_eur": 2640,
+      "departures_count": 10
+    },
+    {
+      "key": "boatboys-180",
+      "operator": "Boat Boys",
+      "vessel": "saloon",
+      "minutes": 180,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 840,
+      "total_10_eur": 840,
+      "total_12_eur": 840,
+      "departures_count": 15
+    },
+    {
+      "key": "voyage-dinner",
+      "operator": "Voyage Amsterdam",
+      "vessel": "warm",
+      "minutes": 150,
+      "max_guests": 6,
+      "pier": "Singel 446",
+      "total_6_eur": 1235,
+      "total_10_eur": null,
+      "total_12_eur": null,
+      "departures_count": 9
+    },
+    {
+      "key": "boatboys-dinner-three",
+      "operator": "Boat Boys",
+      "vessel": "warm",
+      "minutes": 180,
+      "max_guests": 12,
+      "pier": "Oosterdokskade 8",
+      "total_6_eur": 1920,
+      "total_10_eur": 2400,
+      "total_12_eur": 2040,
+      "departures_count": 8
+    }
+  ],
+  "nye_midnight_and_private_sample": [
+    {
+      "id": "148400P11-TG1",
+      "operator": "Boat Boys",
+      "title": "On the canals past midnight",
+      "option": "TG1",
+      "max_guests": 12,
+      "max_guests_per_boat": 12,
+      "minutes": 150,
+      "duration_minutes": 150,
+      "boarding_pier": "Sea Palace",
+      "boats_needed": 1,
+      "whole_boat_eur": 730,
+      "total_eur": 730,
+      "per_person_at_group_eur": 91.25,
+      "per_person_eur": 91.25,
+      "midnight_nye": true,
+      "checked_at": "2026-12-26T04:21:25.999Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "22:00",
+          "returns": "00:30"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=148400P11-TG1&departure=22%3A00#nye-private",
+      "notice": "Boat Boys advertises a 300% New Year surcharge on its own rates. Check the final total at checkout before paying."
+    },
+    {
+      "id": "148400P11-TG3",
+      "operator": "Boat Boys",
+      "title": "On the canals past midnight",
+      "option": "TG3",
+      "max_guests": 12,
+      "max_guests_per_boat": 12,
+      "minutes": 180,
+      "duration_minutes": 180,
+      "boarding_pier": "Sea Palace",
+      "boats_needed": 1,
+      "whole_boat_eur": 855.04,
+      "total_eur": 855.04,
+      "per_person_at_group_eur": 106.88,
+      "per_person_eur": 106.88,
+      "midnight_nye": true,
+      "checked_at": "2026-12-26T04:21:25.999Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "22:00",
+          "returns": "01:00"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=148400P11-TG3&departure=22%3A00#nye-private",
+      "notice": "Boat Boys advertises a 300% New Year surcharge on its own rates. Check the final total at checkout before paying."
+    },
+    {
+      "id": "5521152P1-TG4",
+      "operator": "Amster Tour",
+      "title": "One-hour private cruise",
+      "option": "TG4",
+      "max_guests": 12,
+      "max_guests_per_boat": 12,
+      "minutes": 60,
+      "duration_minutes": 60,
+      "boarding_pier": "Sofitel Legend The Grand · Beau",
+      "boats_needed": 1,
+      "whole_boat_eur": 200,
+      "total_eur": 200,
+      "per_person_at_group_eur": 25,
+      "per_person_eur": 25,
+      "midnight_nye": false,
+      "checked_at": "2026-12-26T04:21:25.991Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "16:00",
+          "returns": "17:00"
+        },
+        {
+          "start": "18:00",
+          "returns": "19:00"
+        },
+        {
+          "start": "20:00",
+          "returns": "21:00"
+        },
+        {
+          "start": "22:00",
+          "returns": "23:00"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=5521152P1-TG4&departure=22%3A00#nye-private"
+    },
+    {
+      "id": "5521152P1-TG1",
+      "operator": "Amster Tour",
+      "title": "90-minute private cruise",
+      "option": "TG1",
+      "max_guests": 12,
+      "max_guests_per_boat": 12,
+      "minutes": 90,
+      "duration_minutes": 90,
+      "boarding_pier": "Sofitel Legend The Grand · Beau",
+      "boats_needed": 1,
+      "whole_boat_eur": 300,
+      "total_eur": 300,
+      "per_person_at_group_eur": 37.5,
+      "per_person_eur": 37.5,
+      "midnight_nye": false,
+      "checked_at": "2026-12-26T04:21:25.991Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "16:00",
+          "returns": "17:30"
+        },
+        {
+          "start": "18:00",
+          "returns": "19:30"
+        },
+        {
+          "start": "20:00",
+          "returns": "21:30"
+        },
+        {
+          "start": "22:00",
+          "returns": "23:30"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=5521152P1-TG1&departure=22%3A00#nye-private"
+    },
+    {
+      "id": "5521152P1-TG3",
+      "operator": "Amster Tour",
+      "title": "Two-hour private cruise",
+      "option": "TG3",
+      "max_guests": 12,
+      "max_guests_per_boat": 12,
+      "minutes": 120,
+      "duration_minutes": 120,
+      "boarding_pier": "Sofitel Legend The Grand · Beau",
+      "boats_needed": 1,
+      "whole_boat_eur": 370,
+      "total_eur": 370,
+      "per_person_at_group_eur": 46.25,
+      "per_person_eur": 46.25,
+      "midnight_nye": false,
+      "checked_at": "2026-12-26T04:21:25.991Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "16:00",
+          "returns": "18:00"
+        },
+        {
+          "start": "18:00",
+          "returns": "20:00"
+        },
+        {
+          "start": "20:00",
+          "returns": "22:00"
+        },
+        {
+          "start": "22:00",
+          "returns": "00:00"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=5521152P1-TG3&departure=22%3A00#nye-private"
+    },
+    {
+      "id": "126795P1-DEFAULT",
+      "operator": "Amsterdam Boat Experience",
+      "title": "Unlimited drinks",
+      "option": "DEFAULT",
+      "max_guests": 15,
+      "max_guests_per_boat": 15,
+      "minutes": 90,
+      "duration_minutes": 90,
+      "boarding_pier": "Sea Palace",
+      "boats_needed": 1,
+      "whole_boat_eur": 390,
+      "total_eur": 390,
+      "per_person_at_group_eur": 48.75,
+      "per_person_eur": 48.75,
+      "midnight_nye": false,
+      "checked_at": "2026-12-26T04:21:25.979Z",
+      "availability_status": "check_at_checkout",
+      "departures": [
+        {
+          "start": "16:00",
+          "returns": "17:30"
+        },
+        {
+          "start": "17:00",
+          "returns": "18:30"
+        },
+        {
+          "start": "18:00",
+          "returns": "19:30"
+        },
+        {
+          "start": "19:00",
+          "returns": "20:30"
+        },
+        {
+          "start": "20:00",
+          "returns": "21:30"
+        },
+        {
+          "start": "21:00",
+          "returns": "22:30"
+        }
+      ],
+      "booking_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve?nyeGroup=8&charter=126795P1-DEFAULT&departure=21%3A00#nye-private"
+    }
+  ],
+  "jan8_private_sample": [
+    {
+      "operator": "Amster Tour",
+      "boat": "covered, heated boat",
+      "includes": "drinks for sale",
+      "duration_minutes": 60,
+      "max_guests": 12,
+      "boarding_pier": "Sofitel Legend The Grand",
+      "departures": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "20:00",
+        "22:00"
+      ],
+      "whole_boat_eur": 200,
+      "per_person_eur": 16.67,
+      "rating": {
+        "rating": 4.33,
+        "reviewCount": 12
+      },
+      "booking_url": "https://www.viator.com/tours/Amsterdam/Boat-tour-of-Amserdam-canals/d525-5521152P1?pid=P00307512&mcid=42383&medium=link&campaign=mcp&travelDate=2027-01-08"
+    },
+    {
+      "operator": "Boat Boys",
+      "boat": "covered saloon boat",
+      "includes": "welcome drink, minibar",
+      "duration_minutes": 60,
+      "max_guests": 12,
+      "boarding_pier": "Oosterdokskade 8",
+      "departures": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ],
+      "whole_boat_eur": 295,
+      "per_person_eur": 24.58,
+      "rating": {
+        "rating": 5,
+        "reviewCount": 284
+      },
+      "booking_url": "https://www.getyourguide.com/amsterdam-l36/amsterdam-private-boat-tour-amsterdam-welcome-drink-90-min-t819684/?partner_id=QGY2XVI&cmp=mcp&date_from=2027-01-08&date_to=2027-01-08"
+    },
+    {
+      "operator": "Amster Tour",
+      "boat": "covered, heated boat",
+      "includes": "drinks for sale",
+      "duration_minutes": 90,
+      "max_guests": 12,
+      "boarding_pier": "Sofitel Legend The Grand",
+      "departures": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "20:00",
+        "22:00"
+      ],
+      "whole_boat_eur": 300,
+      "per_person_eur": 25,
+      "rating": {
+        "rating": 4.33,
+        "reviewCount": 12
+      },
+      "booking_url": "https://www.viator.com/tours/Amsterdam/Boat-tour-of-Amserdam-canals/d525-5521152P1?pid=P00307512&mcid=42383&medium=link&campaign=mcp&travelDate=2027-01-08"
+    },
+    {
+      "operator": "Off Course Amsterdam",
+      "boat": "heated saloon boat",
+      "includes": "bar on board",
+      "duration_minutes": 90,
+      "max_guests": 12,
+      "boarding_pier": "Brouwersgracht 64",
+      "departures": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00",
+        "19:00",
+        "21:00"
+      ],
+      "whole_boat_eur": 315,
+      "per_person_eur": 26.25,
+      "rating": null,
+      "booking_url": "https://amsterdamboats.co/go/offcourse-private-cruise?src=mcp&evening=2027-01-08"
+    },
+    {
+      "operator": "Amster Tour",
+      "boat": "covered, heated boat",
+      "includes": "drinks for sale",
+      "duration_minutes": 120,
+      "max_guests": 12,
+      "boarding_pier": "Sofitel Legend The Grand",
+      "departures": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "20:00",
+        "22:00"
+      ],
+      "whole_boat_eur": 370,
+      "per_person_eur": 30.83,
+      "rating": {
+        "rating": 4.33,
+        "reviewCount": 12
+      },
+      "booking_url": "https://www.viator.com/tours/Amsterdam/Boat-tour-of-Amserdam-canals/d525-5521152P1?pid=P00307512&mcid=42383&medium=link&campaign=mcp&travelDate=2027-01-08"
+    },
+    {
+      "operator": "Off Course Amsterdam",
+      "boat": "heated saloon boat",
+      "includes": "bar on board",
+      "duration_minutes": 120,
+      "max_guests": 12,
+      "boarding_pier": "Brouwersgracht 64",
+      "departures": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "21:00"
+      ],
+      "whole_boat_eur": 400,
+      "per_person_eur": 33.33,
+      "rating": null,
+      "booking_url": "https://amsterdamboats.co/go/offcourse-private-cruise?src=mcp&evening=2027-01-08"
+    }
+  ]
+}
