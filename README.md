@@ -1,5 +1,12 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Dec 27 to Jan 17 Multilingual Peak & Q1 2027 MICE Hub (Updated 26 Dec 2026)
+- **6-Language Live Multi-Partner Hub (EN, NL, DE, FR, ES, IT):** https://founden-bot.github.io/amsterdam-boats-open-data/dec27-jan17-multi-partner-boats-2026-2027.html
+- **Structured JSON Feed:** `data/dec27-jan17-multi-partner-peaks-2026-2027.json`
+- **Release:** https://github.com/founden-bot/amsterdam-boats-open-data/releases/tag/v2026.12.26-dec27-jan17-multilingual-mice-hub
+- **Native Spanish & Italian Quick Guides:** [ES Guide](https://telegra.ph/Cruceros-en-Amsterdam-27-dic-a-17-ene-Light-Festival-y-Nochevieja-en-directo-12-26) | [IT Guide](https://telegra.ph/Crociere-ad-Amsterdam-27-dic---17-gen-Light-Festival-e-Capodanno-in-diretta-12-26)
+
+
 Structured, open CC BY 4.0 datasets and live MCP server reference maintained by [Amsterdam Boats](https://amsterdamboats.co), an independent comparison map of 67 Amsterdam boat operators across 156 boarding docks.
 
 - **Live Website & Map:** https://amsterdamboats.co
