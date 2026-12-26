@@ -135,3 +135,7 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - **5 Indoor Museum + Heated Canal Cruise Combos (6 languages):** [guides/amsterdam-museum-heated-cruise-combos-2027.md](guides/amsterdam-museum-heated-cruise-combos-2027.md) | Live AI brief: https://amsterdamboats.co/ai/museum-combos.md
 - **5-Language Winter & Light Festival Final-Weeks AI Briefs (through 17 Jan):** `/ai/winter-final-weeks-en.md`, `/ai/winter-final-weeks-nl.md`, `/ai/winter-final-weeks-de.md`, `/ai/winter-final-weeks-fr.md`, `/ai/winter-final-weeks-es.md`
 - **Free Embeddable Live Weather & Dock Departure Widget (Hotels, Hosts & Blogs):** [guides/embeddable-amsterdam-canal-departure-widget.md](guides/embeddable-amsterdam-canal-departure-widget.md) | Generator: https://amsterdamboats.co/for-hotels#embed-widget
+### January 2027 Nieuwjaarsborrel & Live Heated Private Boats (Updated 26 Dec 2026)
+- Live JSON dataset (Dec 31 NYE, Fri 8 Jan, Fri 15 Jan 2027 heated private boats with captain): [`data/january-2027-nieuwjaarsborrel-private-boats.json`](data/january-2027-nieuwjaarsborrel-private-boats.json)
+- Live HTML guide (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nieuwjaarsborrel-january-2027-charters.html
+- Live Substack editorial dispatch: https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and
