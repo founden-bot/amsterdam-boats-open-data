@@ -198,3 +198,8 @@ Every live edition below was verified HTTP 200 logged out on December 26, 2026, 
 - **Telegraph:** 11 live localized winter guides across EN, NL, DE, FR, ES, IT, PT, PL, DA, SV, NO.
 
 Some of the links are from our partners. We might earn a commission if you click one.
+
+## 6-Language European Winter & NYE Pocket PDF Guides (DE, FR, ES, IT, NL, UK)
+- Full 6-language index & live comparison table: [guides/eu-winter-2026-2027/README.md](./guides/eu-winter-2026-2027/README.md)
+- Direct branded PDF pocket guides (verified 26 Dec 2026): [UK/EN](./guides/eu-winter-2026-2027/Amsterdam-NYE-Light-Festival-Guide-2026-2027-UK-EN.pdf) | [DE](./guides/eu-winter-2026-2027/Amsterdam-Silvester-Light-Festival-Guide-2026-2027-DE.pdf) | [FR](./guides/eu-winter-2026-2027/Amsterdam-Nouvel-An-Light-Festival-Guide-2026-2027-FR.pdf) | [ES](./guides/eu-winter-2026-2027/Amsterdam-Nochevieja-Light-Festival-Guia-2026-2027-ES.pdf) | [IT](./guides/eu-winter-2026-2027/Amsterdam-Capodanno-Light-Festival-Guida-2026-2027-IT.pdf) | [NL](./guides/eu-winter-2026-2027/Amsterdam-Oud-en-Nieuw-Light-Festival-Gids-2026-2027-NL.pdf)
+- Structured multilingual CSV & JSON: [CSV](./guides/eu-winter-2026-2027/amsterdam-winter-nye-light-festival-eu-2026-2027.csv) | [JSON](./guides/eu-winter-2026-2027/amsterdam-winter-nye-light-festival-eu-2026-2027.json)
