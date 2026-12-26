@@ -21,7 +21,7 @@ Live date and group-size finder (2 to 600 guests): [New Year reception boat Amst
 
 - **31 to 99 guests:** split across twin heated saloon boats or request a tailored quote via [Corporate boat charter Amsterdam](https://amsterdamboats.co/corporate-boat-charter-amsterdam) or [Amsterdam conference boat trips](https://amsterdamboats.co/amsterdam-conference-boat-trips).
 - **100 to 600 guests:** full event vessel on the IJ harbour (De Eivissa, from EUR 15,000 excl. VAT for 100+ guests; EUR 16,000 excl. VAT for 200+ guests).
-- **NYE 31 December & Boxing Day week private boats:** live private availability through New Year is updated on [Private boat charters Amsterdam](https://amsterdamboats.co/best-private-boat-charter-amsterdam) and [NYE canal cruises Amsterdam](https://amsterdamboats.co/new-years-eve-canal-cruise-amsterdam).
+- **NYE 31 December & Boxing Day week private boats:** live private availability through New Year is updated on [Private boat charters Amsterdam](https://amsterdamboats.co/best-private-boat-charter-amsterdam) and [NYE canal cruises Amsterdam](https://amsterdamboats.co/new-years-eve-amsterdam).
 - **German corporate guide:** [Firmenevent Boot Amsterdam](https://amsterdamboats.co/de/firmenevent-boot-amsterdam).
 
 Some of the links are from our partners. We might earn a commission if you click one.
