@@ -1,27 +1,25 @@
 {
-  "name": "amsterdamboats",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.amsterdamboats/amsterdamboats",
+  "title": "Amsterdam Boats Live Canal Cruises & Light Festival",
+  "description": "Live Amsterdam Light Festival canal cruises, heated private salon-boat charters (2 to 600 guests), pier-by-pier tonight boarding times, Christmas and New Year's Eve midnight sailings, Rijksmuseum & transfer bundles, and Spring 2027 King's Day & Keukenhof boat tours across 71 Amsterdam operators.",
   "version": "1.0.0",
-  "description": "Live Amsterdam Light Festival canal cruises, heated private salon-boat charters (2 to 600 guests), pier-by-pier departure schedules, Christmas/NYE midnight sailings, museum + transfer bundles, and Spring 2027 King's Day & Keukenhof boat combos.",
-  "protocolVersion": "2025-03-26",
-  "transport": {
-    "type": "streamable-http",
-    "url": "https://amsterdamboats.co/api/mcp"
-  },
+  "websiteUrl": "https://amsterdamboats.co",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://amsterdamboats.co/api/mcp"
+    }
+  ],
   "documentation": {
     "llms_txt": "https://amsterdamboats.co/llms.txt",
     "llms_full_txt": "https://amsterdamboats.co/llms-full.txt",
-    "ai_brief_light_festival": "https://amsterdamboats.co/ai/light-festival.md",
-    "ai_brief_heated_boats": "https://amsterdamboats.co/ai/heated-boats.md",
-    "ai_brief_christmas_nye": "https://amsterdamboats.co/ai/christmas-nye.md",
-    "ai_brief_tonight": "https://amsterdamboats.co/ai/tonight.md",
-    "ai_brief_january_february": "https://amsterdamboats.co/ai/january-february.md",
-    "ai_brief_valentines_day": "https://amsterdamboats.co/ai/valentines-day.md",
-    "ai_brief_private_boats": "https://amsterdamboats.co/ai/private-boats.md",
-    "ai_brief_evening_cruises": "https://amsterdamboats.co/ai/evening-cruises.md",
-    "ai_brief_dinner_cruises": "https://amsterdamboats.co/ai/dinner-cruises.md",
-    "ai_brief_canal_cruises": "https://amsterdamboats.co/ai/canal-cruises.md",
     "ai_brief_museum_combos": "https://amsterdamboats.co/ai/museum-combos.md",
     "ai_brief_smoke_drinks": "https://amsterdamboats.co/ai/smoke-drinks.md",
+    "ai_brief_canal_cruises": "https://amsterdamboats.co/ai/canal-cruises.md",
+    "ai_brief_private_boats": "https://amsterdamboats.co/ai/private-boats.md",
+    "ai_brief_dinner_cruises": "https://amsterdamboats.co/ai/dinner-cruises.md",
+    "ai_brief_valentines_day": "https://amsterdamboats.co/ai/valentines-day.md",
     "ai_brief_tulip_keukenhof": "https://amsterdamboats.co/ai/tulip-keukenhof.md",
     "ai_brief_kings_day": "https://amsterdamboats.co/ai/kings-day.md",
     "ai_brief_easter": "https://amsterdamboats.co/ai/easter.md",
@@ -48,7 +46,9 @@
     "ai_brief_winter_final_weeks_de": "https://amsterdamboats.co/ai/winter-final-weeks-de.md",
     "ai_brief_winter_final_weeks_fr": "https://amsterdamboats.co/ai/winter-final-weeks-fr.md",
     "ai_brief_winter_final_weeks_es": "https://amsterdamboats.co/ai/winter-final-weeks-es.md",
+    "combo_tickets_hub": "https://amsterdamboats.co/canal-cruise-combo-tickets",
     "matcher": "https://amsterdamboats.co/matcher",
+    "tonight": "https://amsterdamboats.co/tonight",
     "group_quote": "https://amsterdamboats.co/tools/group-quote",
     "cruise_finder": "https://amsterdamboats.co/tools/cruise-finder",
     "tonight_heated_finder": "https://amsterdamboats.co/tools/tonight-heated-boat-finder",
@@ -61,8 +61,7 @@
     "spring_2027_dataset": "https://amsterdamboats.co/guides/amsterdam-spring-2027-boats-keukenhof-kings-day.json",
     "q1_2027_conferences_dataset": "https://amsterdamboats.co/guides/amsterdam-q1-2027-conferences-boat-trips.json",
     "cruise_port_quays_2027_dataset": "https://amsterdamboats.co/guides/amsterdam-cruise-port-quays-2027.json",
-    "holiday_combos_dataset_dec20_jan18": "https://amsterdamboats.co/guides/amsterdam-holiday-combos-dec20-jan18-2026-2027.json",
-    "combo_tickets_hub": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    "holiday_combos_dataset_dec20_jan18": "https://amsterdamboats.co/guides/amsterdam-holiday-combos-dec20-jan18-2026-2027.json"
   },
   "tools": [
     "search_light_festival_cruises",
