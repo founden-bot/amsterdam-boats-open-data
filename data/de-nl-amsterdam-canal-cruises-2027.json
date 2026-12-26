@@ -1,0 +1,136 @@
+{
+  "dataset": "Amsterdam Canal Cruises, Museum Combos & Private Charters 2027 (DE / NL / EN Benchmark)",
+  "version": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "source": "https://amsterdamboats.co",
+  "verified_date": "2026-12-26",
+  "currency": "EUR",
+  "german_hubs": [
+    {
+      "topic": "Grachtenfahrt Amsterdam Vergleich (68 Anbieter)",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam",
+      "from_eur": 10.62
+    },
+    {
+      "topic": "Grachtenfahrt Amsterdam Tickets & Preise",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-tickets",
+      "from_eur": 10.62
+    },
+    {
+      "topic": "Grachtenfahrt Amsterdam auf Deutsch (Live-Guide & Audioguide)",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-auf-deutsch",
+      "from_eur": 12.49
+    },
+    {
+      "topic": "Grachtenfahrt Amsterdam abends (beheizte Salonboote)",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-abends",
+      "from_eur": 14.74
+    },
+    {
+      "topic": "Grachtenfahrt Amsterdam mit Hund (hundefreundliche Boote)",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-mit-hund",
+      "from_eur": 20.95
+    },
+    {
+      "topic": "Amsterdam an einem Tag mit Grachtenfahrt & Museum",
+      "url": "https://amsterdamboats.co/de/amsterdam-an-einem-tag-mit-grachtenfahrt",
+      "from_eur": 30.5
+    },
+    {
+      "topic": "Private Grachtenfahrt Amsterdam (2 bis 600 Gaeste)",
+      "url": "https://amsterdamboats.co/de/private-grachtenfahrt-amsterdam",
+      "from_eur": 310.0
+    },
+    {
+      "topic": "Grachtenfahrt Amsterdam mit Live-Guide",
+      "url": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-mit-live-guide",
+      "from_eur": 14.74
+    },
+    {
+      "topic": "Dinner Cruise Amsterdam",
+      "url": "https://amsterdamboats.co/de/dinner-cruise-amsterdam",
+      "from_eur": 60.0
+    }
+  ],
+  "dutch_and_operator_hubs": [
+    {
+      "topic": "Prive rondvaart Amsterdam (2 tot 600 gasten)",
+      "url": "https://amsterdamboats.co/nl/prive-rondvaart-amsterdam",
+      "from_eur": 310.0
+    },
+    {
+      "topic": "Rondvaart Amsterdam tickets en prijzen",
+      "url": "https://amsterdamboats.co/nl/rondvaart-amsterdam-tickets",
+      "from_eur": 10.62
+    },
+    {
+      "topic": "Amsterdam Boat Adventures (kleine elektrische open boot, 90 min)",
+      "url": "https://amsterdamboats.co/boats/amsterdam-boat-adventures",
+      "from_eur": 30.0
+    },
+    {
+      "topic": "Alle 68 aanbieders in Amsterdam vergeleken",
+      "url": "https://amsterdamboats.co/boats",
+      "from_eur": 10.62
+    },
+    {
+      "topic": "Evening canal cruises Amsterdam",
+      "url": "https://amsterdamboats.co/evening-canal-cruises",
+      "from_eur": 14.74
+    },
+    {
+      "topic": "Dinner cruises Amsterdam",
+      "url": "https://amsterdamboats.co/dinner-cruises",
+      "from_eur": 60.0
+    },
+    {
+      "topic": "Canal cruise tickets price comparison",
+      "url": "https://amsterdamboats.co/canal-cruise-tickets",
+      "from_eur": 10.62
+    }
+  ],
+  "verified_q1_museum_and_attraction_fares": [
+    {
+      "experience": "Moco Museum entry + audio guide",
+      "eur": 17.95,
+      "rating": 4.4,
+      "reviews": 2322,
+      "page": "https://amsterdamboats.co/moco-museum-canal-cruise-combo"
+    },
+    {
+      "experience": "Anne Frank guided walking tour (EN/DE/FR/ES/IT)",
+      "eur": 16.0,
+      "rating": 4.85,
+      "reviews": 397,
+      "page": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "experience": "Museum of The Canals (Het Grachtenmuseum)",
+      "eur": 18.5,
+      "rating": 4.7,
+      "reviews": 123,
+      "page": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "experience": "Madame Tussauds + 1-hour canal cruise",
+      "eur": 36.0,
+      "rating": 4.7,
+      "reviews": 82,
+      "page": "https://amsterdamboats.co/canal-cruise-combo-tickets"
+    },
+    {
+      "experience": "Van Gogh Museum guided tour with timed entry",
+      "eur": 80.0,
+      "rating": 4.89,
+      "reviews": 464,
+      "page": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo"
+    },
+    {
+      "experience": "Rijksmuseum entry + 75-min heated canal cruise",
+      "eur": 42.5,
+      "rating": 4.2,
+      "reviews": 17,
+      "page": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo"
+    }
+  ]
+}
