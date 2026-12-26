@@ -141,3 +141,4 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - Live Substack editorial dispatch: https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and
 - Live DEV Community 15-tool MCP engineering & winter pricing guide: https://dev.to/amsterdamboats/building-a-live-15-tool-streamable-http-mcp-server-for-real-time-amsterdam-canal-cruises-winter-477g
 - Live 5 Museum + Heated Canal Cruise Combos & Van Gogh Workaround (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/museum-combos-and-final-weeks-2026-2027.html
+- Live DEV Community Winter Open Data, Van Gogh Workaround & 5-Language JSON-LD guide: https://dev.to/amsterdamboats/open-data-for-winter-travel-in-amsterdam-2026-2027-modeling-real-time-heated-boat-calendars-h3g
