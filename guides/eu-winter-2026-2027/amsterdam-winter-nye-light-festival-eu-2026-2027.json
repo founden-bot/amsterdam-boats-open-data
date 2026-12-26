@@ -1,0 +1,50 @@
+{
+  "verified_at": "2026-12-26T09:20:00Z",
+  "window": "2026-12-26 to 2027-01-17",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl"
+  ],
+  "guides": [
+    {
+      "lang": "en",
+      "file": "Amsterdam-NYE-Light-Festival-Guide-2026-2027-UK-EN.pdf",
+      "bytes": 10427,
+      "primary_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_en"
+    },
+    {
+      "lang": "de",
+      "file": "Amsterdam-Silvester-Light-Festival-Guide-2026-2027-DE.pdf",
+      "bytes": 10591,
+      "primary_url": "https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_de"
+    },
+    {
+      "lang": "fr",
+      "file": "Amsterdam-Nouvel-An-Light-Festival-Guide-2026-2027-FR.pdf",
+      "bytes": 10565,
+      "primary_url": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_fr"
+    },
+    {
+      "lang": "es",
+      "file": "Amsterdam-Nochevieja-Light-Festival-Guia-2026-2027-ES.pdf",
+      "bytes": 10520,
+      "primary_url": "https://amsterdamboats.co/es/crucero-navidad-nochevieja?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_es"
+    },
+    {
+      "lang": "it",
+      "file": "Amsterdam-Capodanno-Light-Festival-Guida-2026-2027-IT.pdf",
+      "bytes": 10504,
+      "primary_url": "https://amsterdamboats.co/it/crociera-natale-capodanno?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_it"
+    },
+    {
+      "lang": "nl",
+      "file": "Amsterdam-Oud-en-Nieuw-Light-Festival-Gids-2026-2027-NL.pdf",
+      "bytes": 10436,
+      "primary_url": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart?utm_source=pdf_guide&utm_medium=brochure&utm_campaign=eu_nye_lf_2026_nl"
+    }
+  ]
+}
