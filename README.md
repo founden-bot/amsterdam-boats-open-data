@@ -139,3 +139,5 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - Live JSON dataset (Dec 31 NYE, Fri 8 Jan, Fri 15 Jan 2027 heated private boats with captain): [`data/january-2027-nieuwjaarsborrel-private-boats.json`](data/january-2027-nieuwjaarsborrel-private-boats.json)
 - Live HTML guide (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nieuwjaarsborrel-january-2027-charters.html
 - Live Substack editorial dispatch: https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and
+- Live DEV Community 15-tool MCP engineering & winter pricing guide: https://dev.to/amsterdamboats/building-a-live-15-tool-streamable-http-mcp-server-for-real-time-amsterdam-canal-cruises-winter-477g
+- Live 5 Museum + Heated Canal Cruise Combos & Van Gogh Workaround (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/museum-combos-and-final-weeks-2026-2027.html
