@@ -1,0 +1,37 @@
+{
+  "dataset": "Amsterdam Boats Embeddable Hotel, Concierge & Event-Planner Live Departure Boards",
+  "license": "CC-BY-4.0",
+  "updated_date": "2026-12-26",
+  "generator_url": "https://amsterdamboats.co/for-hotels",
+  "embed_base": "https://amsterdamboats.co/embed/departures",
+  "languages": [
+    "en",
+    "nl",
+    "de",
+    "fr",
+    "es",
+    "it"
+  ],
+  "modes": [
+    {
+      "mode": "tonight",
+      "description": "Live tonight heated cruises, Light Festival departures, and canal weather"
+    },
+    {
+      "mode": "nye",
+      "description": "31 December New Year's Eve shared, midnight, and private heated boats"
+    },
+    {
+      "mode": "reception",
+      "description": "January 2027 Nieuwjaarsborrel and corporate team reception boats (2 to 600 guests)"
+    },
+    {
+      "mode": "private",
+      "description": "Whole private boats with captain by group size (2 to 600 guests)"
+    },
+    {
+      "mode": "combos",
+      "description": "Timed indoor museum entry + heated canal cruise combos (5 museums)"
+    }
+  ]
+}
