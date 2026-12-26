@@ -1,0 +1,100 @@
+{
+  "dataset": "Amsterdam Light Festival & NYE Sold-Out Rescue and Multi-Partner Schedule (Dec 27, 2026 - Jan 5, 2027)",
+  "updated_utc": "2026-12-26T23:20:00Z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "window": {
+    "start": "2026-12-27",
+    "end": "2027-01-05",
+    "festival_ends": "2027-01-17"
+  },
+  "key_facts": {
+    "nye_lights_off_cet": "20:00",
+    "fireworks_rule": "National consumer fireworks ban applies on Dec 31, 2026.",
+    "shared_fare_floor_eur": 21.7,
+    "private_heated_boat_floor_eur": 310,
+    "nye_late_shared_last_departure_cet": "21:15",
+    "nye_2h_small_group_eur": 39.95,
+    "nye_private_back_at_midnight_eur": 370,
+    "booking_rails": [
+      "Viator",
+      "Tiqets",
+      "Direct Amsterdam charter operators",
+      "GetYourGuide"
+    ]
+  },
+  "boarding_piers": [
+    {
+      "name": "Prins Hendrikkade 33A & Oosterdokskade 8",
+      "area": "Central Station",
+      "url": "https://amsterdamboats.co/canal-cruise-departure-points"
+    },
+    {
+      "name": "Damrak Pier 4, 5 & 6",
+      "area": "Central Station / Damrak",
+      "url": "https://amsterdamboats.co/canal-cruise-departure-points"
+    },
+    {
+      "name": "Singel 359",
+      "area": "Canal Ring / Spui",
+      "url": "https://amsterdamboats.co/canal-cruise-departure-points"
+    },
+    {
+      "name": "Amstel 51F (H'ART Museum)",
+      "area": "Amstel / Waterlooplein",
+      "url": "https://amsterdamboats.co/light-festival/route"
+    },
+    {
+      "name": "Stadhouderskade 550",
+      "area": "Rijksmuseum / Heineken Experience",
+      "url": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo"
+    }
+  ],
+  "multilingual_live_hubs": {
+    "es": {
+      "light_festival": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero",
+      "tonight": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero/esta-noche",
+      "last_minute": "https://amsterdamboats.co/es/paseo-en-barco-amsterdam-hoy-ultima-hora",
+      "nye": "https://amsterdamboats.co/es/crucero-navidad-nochevieja",
+      "nye_guide": "https://amsterdamboats.co/es/nochevieja-amsterdam",
+      "private_festival": "https://amsterdamboats.co/es/amsterdam-light-festival-barco-privado",
+      "van_gogh_combo": "https://amsterdamboats.co/es/museo-van-gogh-crucero-amsterdam-entrada-combinada",
+      "rijksmuseum_combo": "https://amsterdamboats.co/es/rijksmuseum-crucero-amsterdam-entrada-combinada",
+      "telegraph_mirror": "https://telegra.ph/Amsterdam-Light-Festival-y-Nochevieja-27-dic-al-5-ene-2027-plazas-en-vivo-y-barcos-calefactados-12-26"
+    },
+    "it": {
+      "light_festival": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera",
+      "last_minute": "https://amsterdamboats.co/it/crociera-amsterdam-stasera-last-minute",
+      "nye": "https://amsterdamboats.co/it/crociera-natale-capodanno",
+      "nye_guide": "https://amsterdamboats.co/it/capodanno-amsterdam",
+      "private_festival": "https://amsterdamboats.co/it/amsterdam-light-festival-barca-privata",
+      "van_gogh_combo": "https://amsterdamboats.co/it/museo-van-gogh-crociera-amsterdam-biglietto-combinato",
+      "rijksmuseum_combo": "https://amsterdamboats.co/it/rijksmuseum-crociera-amsterdam-biglietto-combinato",
+      "telegraph_mirror": "https://telegra.ph/Amsterdam-Light-Festival-e-Capodanno-27-dic---5-gen-2027-posti-live-e-barche-riscaldate-12-26"
+    },
+    "en": {
+      "route_map": "https://amsterdamboats.co/light-festival/route",
+      "tonight": "https://amsterdamboats.co/tonight",
+      "nye": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve",
+      "times": "https://amsterdamboats.co/canal-cruise-times",
+      "piers": "https://amsterdamboats.co/canal-cruise-departure-points",
+      "private": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    "de": {
+      "light_festival": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt",
+      "nye": "https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt",
+      "last_minute": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-heute-abend-last-minute"
+    },
+    "nl": {
+      "light_festival": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart",
+      "nye": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart",
+      "last_minute": "https://amsterdamboats.co/nl/rondvaart-amsterdam-vanavond-last-minute",
+      "nieuwjaarsborrel": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam"
+    },
+    "fr": {
+      "light_festival": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere",
+      "nye": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an",
+      "last_minute": "https://amsterdamboats.co/fr/croisiere-amsterdam-ce-soir-derniere-minute"
+    }
+  }
+}
