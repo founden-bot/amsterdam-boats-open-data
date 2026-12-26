@@ -1,0 +1,91 @@
+{
+  "dataset": "Amsterdam Nieuwjaarsborrel & Corporate Private Canal Boat Charters (January 2027)",
+  "source": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam",
+  "english_source": "https://amsterdamboats.co/new-year-reception-boat-amsterdam",
+  "german_source": "https://amsterdamboats.co/de/firmenevent-boot-amsterdam",
+  "ai_markdown_brief": "https://amsterdamboats.co/ai/nieuwjaarsborrel.md",
+  "checked_date": "2026-12-26",
+  "light_festival_end_date": "2027-01-17",
+  "light_festival_hours": "16:30 to 23:00 daily (19 illuminated artworks)",
+  "sample_date": "2027-01-14",
+  "tiers": [
+    {
+      "guests": 8,
+      "operator": "Eco Boats Amsterdam",
+      "vessel": "Heated saloon boat with tapas and open bar",
+      "duration_min": 90,
+      "pier": "Stationsplein 18",
+      "total_eur": 420,
+      "per_person_eur": 52.5,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=8"
+    },
+    {
+      "guests": 12,
+      "operator": "Eco Boats Amsterdam",
+      "vessel": "Heated saloon boat with tapas and open bar",
+      "duration_min": 90,
+      "pier": "Stationsplein 18",
+      "total_eur": 420,
+      "per_person_eur": 35,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=12"
+    },
+    {
+      "guests": 15,
+      "operator": "Amsterdam Boat Experience",
+      "vessel": "Heated private boat with unlimited beer, wine, and soft drinks",
+      "duration_min": 90,
+      "pier": "Oosterdokskade 8",
+      "total_eur": 585,
+      "per_person_eur": 39,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=15"
+    },
+    {
+      "guests": 20,
+      "operator": "Off Course Amsterdam",
+      "vessel": "Twin heated saloon boats Diana and Curacao",
+      "duration_min": 90,
+      "pier": "Brouwersgracht 64",
+      "total_eur": 625,
+      "per_person_eur": 31.25,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=20"
+    },
+    {
+      "guests": 20,
+      "operator": "Starboard Boats",
+      "vessel": "Covered group boat with unlimited beer, wine, and soft drinks",
+      "duration_min": 60,
+      "pier": "Amstel 178",
+      "total_eur": 895,
+      "per_person_eur": 44.75,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=20"
+    },
+    {
+      "guests": 25,
+      "operator": "Starboard Boats",
+      "vessel": "Covered group boat with unlimited beer, wine, and soft drinks",
+      "duration_min": 60,
+      "pier": "Amstel 178",
+      "total_eur": 1115,
+      "per_person_eur": 44.6,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=25"
+    },
+    {
+      "guests": 30,
+      "operator": "Flagship Amsterdam",
+      "vessel": "Covered group boat with pizza and unlimited beer, wine, and soft drinks",
+      "duration_min": 90,
+      "pier": "Oosterdokskade 8",
+      "total_eur": 1648.5,
+      "per_person_eur": 54.95,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=30"
+    },
+    {
+      "guests": "100-600",
+      "operator": "Eivissa Events (De Eivissa)",
+      "vessel": "Event ship on the IJ harbour",
+      "total_eur_excl_vat": 15000,
+      "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=120"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}
