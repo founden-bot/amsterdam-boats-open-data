@@ -1,0 +1,93 @@
+{
+  "dataset": "Amsterdam, IJmuiden & Rotterdam Cruise Port Quays, Port Splits & Shore Stopover Guide (2027)",
+  "license": "CC BY 4.0",
+  "publisher": "Amsterdam Boats",
+  "canonical_url_en": "https://amsterdamboats.co/amsterdam-cruise-port",
+  "canonical_url_de": "https://amsterdamboats.co/de/kreuzfahrthafen-amsterdam",
+  "ijmuiden_url_en": "https://amsterdamboats.co/ijmuiden-cruise-port-to-amsterdam",
+  "rotterdam_url_en": "https://amsterdamboats.co/rotterdam-cruise-port-to-amsterdam",
+  "ai_markdown_brief": "https://amsterdamboats.co/ai/cruise-port.md",
+  "mcp_tool": "find_cruise_port_stopover_plan",
+  "calendars_read": "2026-12-25",
+  "amsterdam_quays": [
+    "Passenger Terminal Amsterdam, Piet Heinkade 27, 1019 BR Amsterdam (555 of 1717 river calls; 15 minutes on foot to Centraal Station; a taxi from Schiphol costs at most €81 by law)",
+    "Ruijterkade West, De Ruijterkade 5, 1013 AA Amsterdam (405 of 1717 river calls; 11 minutes on foot to Centraal Station; a taxi from Schiphol costs at most €74 by law)",
+    "Tolhuis, Buiksloterweg 7, 1031 CC Amsterdam (177 of 1717 river calls; 12 minutes by the free ferry to Centraal Station; a taxi from Schiphol costs at most €106 by law)",
+    "Westerdoksdijk, Westerdoksdijk 40, 1013 AE Amsterdam (167 of 1717 river calls; 16 minutes on foot to Centraal Station; a taxi from Schiphol costs at most €72 by law)",
+    "Coenhaven, Westerhoofd 1, 1013 BS Amsterdam (163 of 1717 river calls; too far to walk to Centraal Station, and no bus stops nearby; a taxi from Schiphol costs at most €83 by law)",
+    "Ruijterkade Oost, De Ruijterkade 153, 1011 AC Amsterdam (156 of 1717 river calls; 10 minutes on foot to Centraal Station; a taxi from Schiphol costs at most €80 by law)",
+    "Minervahaven, Minervahavenweg 17, 1013 AR Amsterdam (94 of 1717 river calls; 20 minutes by bus 48 from the stop Koivistokade to Centraal Station; a taxi from Schiphol costs at most €71 by law)"
+  ],
+  "sea_line_port_splits_through_year": 2027,
+  "sea_line_port_splits": [
+    "Holland America Line: Rotterdam 40, Passenger Terminal Amsterdam 16",
+    "AIDA Cruises: Rotterdam 29, IJmuiden 2",
+    "Norwegian Cruise Line: IJmuiden 27, Rotterdam 1",
+    "MSC Cruises: Rotterdam 26, Passenger Terminal Amsterdam 1",
+    "Ambassador Cruise Line: IJmuiden 14, Rotterdam 3, Passenger Terminal Amsterdam 2",
+    "P&O Cruises: Rotterdam 9, Passenger Terminal Amsterdam 4",
+    "Celebrity Cruises: Passenger Terminal Amsterdam 12",
+    "Cunard: Rotterdam 8, Passenger Terminal Amsterdam 2"
+  ],
+  "busiest_river_lines": [
+    "Viking: Passenger Terminal Amsterdam 60%, Ruijterkade Oost 25%, Coenhaven 15%",
+    "Boat Bike Tours: Tolhuis 68%, Minervahaven 28%, Passenger Terminal Amsterdam 4%",
+    "Phoenix Reisen: Ruijterkade West 54%, Passenger Terminal Amsterdam 27%, Ruijterkade Oost 12%",
+    "Avalon Waterways: Westerdoksdijk 40%, Passenger Terminal Amsterdam 38%, Ruijterkade West 11%",
+    "AmaWaterways: Passenger Terminal Amsterdam 46%, Westerdoksdijk 35%, Coenhaven 17%",
+    "Amadeus River Cruises: Passenger Terminal Amsterdam 30%, Westerdoksdijk 27%, Coenhaven 27%",
+    "nicko cruises: Ruijterkade West 51%, Coenhaven 28%, Passenger Terminal Amsterdam 16%",
+    "Gate 1 Travel: Ruijterkade West 78%, Passenger Terminal Amsterdam 8%, Coenhaven 8%"
+  ],
+  "shore_time_summary": {
+    "ijmuiden": "about 65 minutes to Amsterdam Centraal by public transport and 73 back; of 61 ship days ahead, 54 leave four hours or more in Amsterdam and 7 leave two and a half to four",
+    "rotterdam": "about 70 minutes to Amsterdam Centraal by public transport and 70 back; of 131 ship days ahead, 86 leave four hours or more in Amsterdam and 35 leave two and a half to four"
+  },
+  "museum_and_cruise_combos": [
+    {
+      "museum": "Rijksmuseum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 39.49,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-museums"
+    },
+    {
+      "museum": "Van Gogh Museum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 39.5,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-museums"
+    },
+    {
+      "museum": "Heineken Experience",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 37.5,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-museums"
+    },
+    {
+      "museum": "Moco Museum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 28.49,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-museums"
+    },
+    {
+      "museum": "A'DAM LOOKOUT",
+      "operator": "Amsterdam Boat Cruises",
+      "price_eur": 33.25,
+      "minutes": 75,
+      "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-museums"
+    }
+  ],
+  "sample_private_boat_4_passengers": {
+    "guests_requested": 4,
+    "priced_for": 4,
+    "sample_day": "2027-01-08",
+    "operator": "Amster Tour",
+    "whole_boat_eur": 200,
+    "per_person_eur": 50,
+    "minutes": 60,
+    "compare_url": "https://amsterdamboats.co/amsterdam-cruise-port#port-private"
+  }
+}
