@@ -156,3 +156,45 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - **Zenodo DOI Dataset (DR 91, 26 Dec 2026, Nieuwjaarsborrel, Light Festival Final Weeks & 5 Museum Combos):** [DOI 10.5281/zenodo.25650840](https://zenodo.org/records/25650840)
 - **Notion Public Winter & Nieuwjaarsborrel Planner (6 Languages + 5 Museum Combos):** [Amsterdam Light Festival, NYE & Jan 2027 Guide](https://feather-spatula-c20.notion.site/Amsterdam-Light-Festival-Final-Weeks-NYE-2026-January-2027-Nieuwjaarsborrel-Live-Heated-Boats--4427d9d17035807296e1fd970a969ac8)
 - **11-Language European Winter Coverage (PT / PL / DA / SV / NO):** [GitHub Pages Hub](https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/europe-winter-pt-pl-da-sv-no-2026-2027.html) | Telegraph: [PT](https://telegra.ph/Ano-Novo-2026-e-Ultimas-Semanas-Amsterdam-Light-Festival-26-Dez---17-Jan-2027-Barcos-Aquecidos-12-26) | [PL](https://telegra.ph/Sylwester-2026-i-Ostatnie-Tygodnie-Amsterdam-Light-Festival-do-17-sty-2027-Ogrzewane-Rejsy-12-26) | [DA](https://telegra.ph/Nytaar-2026--Sidste-Uger-af-Amsterdam-Light-Festival-til-17-jan-2027-Opvarmede-Baade-12-26) | [SV](https://telegra.ph/Nyarsafton-2026--Sista-Veckorna-Amsterdam-Light-Festival-till-17-jan-2027-Uppvarmda-Batar-12-26) | [NO](https://telegra.ph/Nyttarsaften-2026--Siste-Uker-av-Amsterdam-Light-Festival-til-17-jan-2027-Oppvarmede-Bater-12-26)
+
+## Dec 26, 2026 Verified Off-Site Editions (Wave 2 Complete)
+
+Every live edition below was verified HTTP 200 logged out on December 26, 2026, with verified UTM links into live heated canal cruise, museum combo, and January 2027 corporate private boat comparison pages on [amsterdamboats.co](https://amsterdamboats.co):
+
+- **Substack (6-Language Parity: EN, NL, DE, FR, ES, IT):**
+  - EN: https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and
+  - NL (Corporate Nieuwjaarsborrel): https://amsterdamboats.substack.com/p/nieuwjaarsborrel-op-een-verwarmde
+  - DE: https://amsterdamboats.substack.com/p/silvester-2026-and-amsterdam-light
+  - FR: https://amsterdamboats.substack.com/p/nouvel-an-2026-and-dernieres-semaines
+  - ES: https://amsterdamboats.substack.com/p/nochevieja-2026-y-ultimas-semanas
+  - IT: https://amsterdamboats.substack.com/p/capodanno-2026-e-ultime-settimane
+- **Tumblr (6-Language Parity: EN, NL, DE, FR, ES, IT):**
+  - EN: https://amsterdamboats.tumblr.com/post/837047881927196672
+  - NL: https://amsterdamboats.tumblr.com/post/837048356357472256
+  - DE: https://amsterdamboats.tumblr.com/post/837049366329147392
+  - FR: https://amsterdamboats.tumblr.com/post/837049813970354176
+  - ES: https://amsterdamboats.tumblr.com/post/837050208546340864
+  - IT: https://amsterdamboats.tumblr.com/post/837050584985174016
+- **DEV Community (3 Live Technical, Open-Data & Corporate MCP Articles):**
+  - 15-Tool Live MCP Server: https://dev.to/amsterdamboats/building-a-live-15-tool-streamable-http-mcp-server-for-real-time-amsterdam-canal-cruises-winter-477g
+  - Winter Open Data & Van Gogh Workaround: https://dev.to/amsterdamboats/open-data-for-winter-travel-in-amsterdam-2026-2027-modeling-real-time-heated-boat-calendars-h3g
+  - January 2027 Corporate Nieuwjaarsborrel & Q1 RAI Conferences: https://dev.to/amsterdamboats/planning-january-2027-corporate-nieuwjaarsborrel-q1-amsterdam-rai-conference-boat-trips-with-live-gg
+- **Wanderlog Public Travel Guides (FR, ES, NL, IT added Dec 26 for 6-Language Parity):**
+  - FR: https://wanderlog.com/view/xkaidaegls/amsterdam-nouvel-an--light-festival-26-dec-17-janv-2027--croisieres-chauffees-et-musees/shared
+  - ES: https://wanderlog.com/view/eltppfidjc/amsterdam-nochevieja-y-light-festival-26-dic-17-ene-2027-barcos-con-calefaccion-y-museos/shared
+  - NL: https://wanderlog.com/view/qrydkixnsr/amsterdam-light-festival-laatste-weken--nieuwjaarsborrel-op-het-water-januari-2027/shared
+  - IT: https://wanderlog.com/view/qopzxonejn/amsterdam-capodanno-2026--ultime-settimane-light-festival-fino-al-17-gen-2027-barche-riscaldate-e-5-musei/shared
+- **Mataroa Blog (January 2027 Corporate & Q1 Conferences):**
+  - NL Nieuwjaarsborrel: https://amsterdamboats.mataroa.blog/blog/nieuwjaarsborrel-op-een-verwarmde-boot-in-amsterdam-januari-2027-priveboten-vanaf-200-euruur-open-bar-75-korting/
+  - EN Corporate, Conferences & Van Gogh Workaround: https://amsterdamboats.mataroa.blog/blog/amsterdam-january-2027-corporate-conference-boat-trips-light-festival-final-weeks-van-gogh-museum-sold-out-workaround/
+- **Notion Public Planner:** https://feather-spatula-c20.notion.site/Amsterdam-Light-Festival-Final-Weeks-NYE-2026-January-2027-Nieuwjaarsborrel-Live-Heated-Boats--4427d9d17035807296e1fd970a969ac8
+- **Komoot Public Walking Route (Jan 2027):** https://www.komoot.com/tour/3436488250
+- **Zenodo Permanent DOI Dataset (CC BY 4.0):** https://zenodo.org/records/25650840 (DOI: `10.5281/zenodo.25650840`)
+- **GitHub Pages Hub (with sitemap.xml, robots.txt, llms.txt):** https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/
+- **Rentry Live Reference Sheets (Jan 2027 Corporate + 11-Language Final Weeks):**
+  - https://rentry.co/amsterdam-nieuwjaarsborrel-boot-2027
+  - https://rentry.co/amsterdam-light-festival-2026-2027-eu
+- **Pinterest (`@amsterdamboats`):** 23 new live winter/corporate/museum-combo pins across all 11 European languages (EN, NL, DE, FR, ES, IT, PT, PL, DA, SV, NO).
+- **Telegraph:** 11 live localized winter guides across EN, NL, DE, FR, ES, IT, PT, PL, DA, SV, NO.
+
+Some of the links are from our partners. We might earn a commission if you click one.
