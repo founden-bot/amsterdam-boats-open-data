@@ -1,0 +1,140 @@
+{
+  "dataset": "Amsterdam Q1 & Spring 2027 Multi-Activity Canal Cruises, Museum Combos, Keukenhof Boat Tours & Private Charters",
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "license": "CC-BY-4.0",
+  "verified_at": "2026-12-26",
+  "currency": "EUR",
+  "multi_partner_museum_canal_combos": [
+    {
+      "museum": "Rijksmuseum",
+      "combo_from_eur": 42.5,
+      "guided_from_eur": 60.0,
+      "en_url": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo",
+      "de_url": "https://amsterdamboats.co/de/rijksmuseum-grachtenfahrt-kombiticket",
+      "nl_url": "https://amsterdamboats.co/nl/rijksmuseum-rondvaart-combiticket",
+      "fr_url": "https://amsterdamboats.co/fr/rijksmuseum-croisiere-amsterdam-billet-combine",
+      "es_url": "https://amsterdamboats.co/es/rijksmuseum-crucero-amsterdam-entrada-combinada",
+      "it_url": "https://amsterdamboats.co/it/rijksmuseum-crociera-amsterdam-biglietto-combinato"
+    },
+    {
+      "museum": "Van Gogh Museum",
+      "combo_from_eur": 39.5,
+      "guided_from_eur": 80.0,
+      "en_url": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo",
+      "de_url": "https://amsterdamboats.co/de/van-gogh-museum-grachtenfahrt-kombiticket",
+      "nl_url": "https://amsterdamboats.co/nl/van-gogh-museum-rondvaart-combiticket",
+      "fr_url": "https://amsterdamboats.co/fr/musee-van-gogh-croisiere-amsterdam-billet-combine",
+      "es_url": "https://amsterdamboats.co/es/museo-van-gogh-crucero-amsterdam-entrada-combinada",
+      "it_url": "https://amsterdamboats.co/it/museo-van-gogh-crociera-amsterdam-biglietto-combinato"
+    },
+    {
+      "museum": "Heineken Experience",
+      "combo_from_eur": 37.5,
+      "en_url": "https://amsterdamboats.co/heineken-experience-canal-cruise-combo",
+      "de_url": "https://amsterdamboats.co/de/heineken-experience-grachtenfahrt-kombiticket",
+      "nl_url": "https://amsterdamboats.co/nl/heineken-experience-rondvaart-combiticket"
+    },
+    {
+      "museum": "Moco Museum",
+      "combo_from_eur": 30.5,
+      "en_url": "https://amsterdamboats.co/moco-museum-canal-cruise-combo"
+    },
+    {
+      "museum": "A'DAM Lookout",
+      "combo_from_eur": 33.25,
+      "en_url": "https://amsterdamboats.co/adam-lookout-canal-cruise"
+    },
+    {
+      "bundle": "Light Festival + Classic Canal Cruise (2 cruises, through 17 Jan 2027)",
+      "bundle_from_eur": 33.71,
+      "en_url": "https://amsterdamboats.co/light-festival/route"
+    }
+  ],
+  "keukenhof_2027_boat_combos": {
+    "season_dates": "2027-03-18 to 2027-05-09",
+    "peak_bloom": "2027-04-12 to 2027-04-27",
+    "kings_day": "2027-04-27",
+    "offers": [
+      {
+        "trip": "Keukenhof Entry + Roundtrip Bus from A'DAM Tower + Lovers 1-Hour Canal Cruise",
+        "from_eur": 48.14
+      },
+      {
+        "trip": "Keukenhof Entry + Flexible Shuttle Bus + 75-Min Canal Cruise",
+        "from_eur": 62.5
+      },
+      {
+        "trip": "Keukenhof Entry + Roundtrip Bus + 1-Hour Polder Windmill Cruise",
+        "from_eur": 64.5
+      },
+      {
+        "trip": "Keukenhof + Zaanse Schans Windmills + Volendam-Marken Boat",
+        "from_eur": 84.0
+      },
+      {
+        "trip": "Keukenhof + Tulip Farm + Windmill Cruise",
+        "from_eur": 87.49
+      },
+      {
+        "trip": "Keukenhof + Giethoorn Tulip Boat Day Trip",
+        "from_eur": 112.04
+      }
+    ],
+    "localized_pages": {
+      "en": "https://amsterdamboats.co/tulip-season-boat-amsterdam",
+      "de": "https://amsterdamboats.co/de/keukenhof-ab-amsterdam-mit-boot",
+      "nl": "https://amsterdamboats.co/nl/keukenhof-tulpen-rondvaart-amsterdam",
+      "fr": "https://amsterdamboats.co/fr/keukenhof-depuis-amsterdam-en-bateau",
+      "es": "https://amsterdamboats.co/es/keukenhof-desde-amsterdam-en-barco",
+      "it": "https://amsterdamboats.co/it/keukenhof-da-amsterdam-in-barca"
+    }
+  },
+  "private_heated_salon_charters": {
+    "small_groups_4_to_15": [
+      {
+        "operator": "Off Course Amsterdam",
+        "vessel": "Heated electric salon boat (Diana up to 8, Curacao up to 12)",
+        "duration_min": 90,
+        "from_eur_whole_boat": 310,
+        "up_to_12_eur": 315,
+        "page": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+      },
+      {
+        "operator": "Rederij Paping",
+        "vessel": "Roofed private boat with skipper & drinks (up to 10)",
+        "duration_min": 90,
+        "from_eur_whole_boat": 338,
+        "page": "https://amsterdamboats.co/light-festival/private-boats"
+      },
+      {
+        "operator": "Boat Amsterdam",
+        "vessel": "Private heated saloon boat with drinks & snacks (up to 12)",
+        "duration_min": 90,
+        "from_eur_whole_boat": 375,
+        "page": "https://amsterdamboats.co/boats/boat-amsterdam"
+      },
+      {
+        "operator": "Amsterdam Boat Experience",
+        "vessel": "Private heated canal boat with open bar (up to 15)",
+        "duration_min": 90,
+        "from_eur_whole_boat": 390,
+        "page": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+      }
+    ],
+    "corporate_large_groups_100_to_600": {
+      "operator": "Eivissa Events",
+      "min_guests": 100,
+      "max_guests": 600,
+      "guideline_eur_pp_excl_vat": "80-150",
+      "page": "https://amsterdamboats.co/corporate-boat-charter-amsterdam"
+    },
+    "localized_private_pages": {
+      "en": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
+      "de": "https://amsterdamboats.co/de/private-grachtenfahrt-amsterdam",
+      "nl": "https://amsterdamboats.co/nl/prive-rondvaart-amsterdam",
+      "fr": "https://amsterdamboats.co/fr/croisiere-privee-amsterdam",
+      "es": "https://amsterdamboats.co/es/paseo-en-barco-privado-amsterdam",
+      "it": "https://amsterdamboats.co/it/giro-in-barca-privato-amsterdam"
+    }
+  }
+}
