@@ -239,3 +239,4 @@ Some of the links are from our partners. We might earn a commission if you click
 - [UK, Belgium, France & Germany Winter Rail Weekends (Dec 27 - Jan 17)](https://founden-bot.github.io/amsterdam-boats-open-data/uk-de-fr-be-winter-weekends-2026-2027.html)
 
 - [Q1 & Spring 2027 Museum Combos, Keukenhof Boat Tours & Private Charters (HTML)](https://founden-bot.github.io/amsterdam-boats-open-data/q1-spring-2027-museum-keukenhof-private-boats.html) | [JSON](data/q1-spring-2027-museum-keukenhof-private-boats.json)
+- [Grachtenfahrt & Rondvaart Amsterdam 2027: DE / NL / EN Open Price Benchmark (HTML)](https://founden-bot.github.io/amsterdam-boats-open-data/de-nl-grachtenfahrt-rondvaart-2027.html) | [JSON](data/de-nl-amsterdam-canal-cruises-2027.json) | [Zenodo DOI 10.5281/zenodo.25667400](https://zenodo.org/records/25667400) | [Q1/Spring Zenodo DOI 10.5281/zenodo.25666984](https://zenodo.org/records/25666984)
