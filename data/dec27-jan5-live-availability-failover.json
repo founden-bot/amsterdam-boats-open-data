@@ -1,0 +1,259 @@
+{
+  "generated_at_utc": "2026-12-26T16:05:00Z",
+  "window": {
+    "from": "2026-12-27",
+    "to": "2027-01-05",
+    "light_festival_ends": "2027-01-17"
+  },
+  "source": "https://amsterdamboats.co",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "summary": {
+    "gyg_top_winter_ids_checked": 32,
+    "viator_top_winter_codes_checked": 22,
+    "tiqets_products_checked": 15,
+    "direct_operator_doors_checked": 3,
+    "go_doors_x_days_verified": 1700,
+    "closed_after_failover": 0
+  },
+  "open_all_10_days_dec27_to_jan5": {
+    "shared_light_festival_heated": [
+      {
+        "operator": "Flagship Amsterdam",
+        "cruise": "Light Festival Heated Salon Boat",
+        "channels": [
+          "GetYourGuide",
+          "Viator"
+        ],
+        "url_en": "https://amsterdamboats.co/light-festival/evening/2026-12-31",
+        "url_de": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt/abend/2026-12-31",
+        "url_fr": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/soiree/2026-12-31",
+        "url_es": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero/noche/2026-12-31",
+        "url_it": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera/sera/2026-12-31"
+      },
+      {
+        "operator": "Stromma",
+        "cruise": "Light Festival Heated Canal Cruise (EUR 22.49 Viator parity)",
+        "channels": [
+          "Viator",
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/stromma-amsterdam-light-festival-tickets-deals",
+        "url_de": "https://amsterdamboats.co/de/stromma-amsterdam-light-festival-tickets-rabatt",
+        "url_fr": "https://amsterdamboats.co/fr/stromma-amsterdam-light-festival-billets-promo",
+        "url_es": "https://amsterdamboats.co/es/stromma-amsterdam-light-festival-entradas-ofertas",
+        "url_it": "https://amsterdamboats.co/it/stromma-amsterdam-light-festival-biglietti-offerte"
+      },
+      {
+        "operator": "Boat Amsterdam",
+        "cruise": "Light Festival Cruise with Mulled Wine & Unlimited Drinks",
+        "channels": [
+          "Viator",
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/boat-amsterdam-light-festival-nye-tickets-deals"
+      },
+      {
+        "operator": "LOVERS Canal Cruises",
+        "cruise": "Amsterdam Light Festival Canal Cruise",
+        "channels": [
+          "Tiqets",
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/light-festival"
+      },
+      {
+        "operator": "Eco Boats Amsterdam",
+        "cruise": "Official Light Festival Heated Cruise",
+        "channels": [
+          "Viator",
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/heated-canal-cruises"
+      },
+      {
+        "operator": "Voyage Amsterdam",
+        "cruise": "Light Festival Salon Boat & 2-Hour Candlelight Cruise",
+        "channels": [
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/voyage-amsterdam-light-festival-nye-tickets-deals"
+      },
+      {
+        "operator": "Amsterdam Circle Line",
+        "cruise": "Light Festival Heated Canal Cruise (incl. German guide)",
+        "channels": [
+          "GetYourGuide",
+          "Viator"
+        ],
+        "url_en": "https://amsterdamboats.co/amsterdam-circle-line-light-festival-tickets-deals"
+      },
+      {
+        "operator": "KINboat",
+        "cruise": "Light Festival Covered Canal Cruise + Hot Drinks",
+        "channels": [
+          "Viator",
+          "GetYourGuide"
+        ],
+        "url_en": "https://amsterdamboats.co/de/kinboat-amsterdam-light-festival-tickets-getraenke"
+      }
+    ],
+    "museum_and_canal_cruise_combos_open_all_10_days": [
+      {
+        "combo": "Van Gogh Museum + Canal Cruise (sold-out museum workaround)",
+        "channel": "Tiqets",
+        "url_en": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo",
+        "url_de": "https://amsterdamboats.co/de/van-gogh-museum-grachtenfahrt-kombiticket",
+        "url_fr": "https://amsterdamboats.co/fr/musee-van-gogh-croisiere-amsterdam-billet-combine",
+        "url_es": "https://amsterdamboats.co/es/museo-van-gogh-crucero-amsterdam-entrada-combinada",
+        "url_it": "https://amsterdamboats.co/it/museo-van-gogh-crociera-amsterdam-biglietto-combinato",
+        "url_nl": "https://amsterdamboats.co/nl/van-gogh-museum-rondvaart-combiticket"
+      },
+      {
+        "combo": "Rijksmuseum + 1-Hour Canal Cruise",
+        "channel": "Tiqets & Viator",
+        "url_en": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo",
+        "url_de": "https://amsterdamboats.co/de/rijksmuseum-grachtenfahrt-kombiticket",
+        "url_fr": "https://amsterdamboats.co/fr/rijksmuseum-croisiere-amsterdam-billet-combine",
+        "url_es": "https://amsterdamboats.co/es/rijksmuseum-crucero-amsterdam-entrada-combinada",
+        "url_it": "https://amsterdamboats.co/it/rijksmuseum-crociera-amsterdam-biglietto-combinato",
+        "url_nl": "https://amsterdamboats.co/nl/rijksmuseum-rondvaart-combiticket"
+      },
+      {
+        "combo": "Moco Museum + Canal Cruise",
+        "channel": "Tiqets & Viator",
+        "url_en": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+        "url_de": "https://amsterdamboats.co/de/moco-museum-grachtenfahrt-kombiticket",
+        "url_fr": "https://amsterdamboats.co/fr/moco-museum-croisiere-amsterdam-billet-combine",
+        "url_es": "https://amsterdamboats.co/es/moco-museum-crucero-amsterdam-entrada-combinada",
+        "url_it": "https://amsterdamboats.co/it/moco-museum-crociera-amsterdam-biglietto-combinato"
+      },
+      {
+        "combo": "Heineken Experience + Canal Cruise",
+        "channel": "Tiqets & Viator",
+        "url_en": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+        "url_de": "https://amsterdamboats.co/de/heineken-experience-grachtenfahrt-kombiticket",
+        "url_fr": "https://amsterdamboats.co/fr/heineken-experience-croisiere-amsterdam-billet-combine",
+        "url_es": "https://amsterdamboats.co/es/heineken-experience-crucero-amsterdam-entrada-combinada",
+        "url_it": "https://amsterdamboats.co/it/heineken-experience-crociera-amsterdam-biglietto-combinato"
+      }
+    ],
+    "private_heated_boats_and_january_corporate_groups": [
+      {
+        "operator": "Boat Boys",
+        "boat": "Private Heated Light Festival Saloon (up to 12, open all 10 days incl. NYE)",
+        "channel": "Viator",
+        "url": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+      },
+      {
+        "operator": "Off Course Amsterdam",
+        "boat": "Heated Classic Saloon (Diana up to 8, Curacao up to 12, from EUR 310/boat)",
+        "channel": "Direct",
+        "url": "https://amsterdamboats.co/corporate-boat-charter-amsterdam"
+      },
+      {
+        "operator": "Amsterdam Boat Adventures",
+        "boat": "Heated Small-Group & Private Saloon (up to 12)",
+        "channel": "Direct",
+        "url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam"
+      },
+      {
+        "operator": "Eivissa Events & Large Salon Ships",
+        "boat": "Corporate Kickoff & Nieuwjaarsborrel Ships (20 to 120 guests)",
+        "channel": "Direct",
+        "url": "https://amsterdamboats.co/amsterdam-conference-boat-trips"
+      }
+    ]
+  },
+  "specific_closed_dates_and_live_failover": [
+    {
+      "item": "Amsterdam Boat Cruises Light Festival (GYG t501088)",
+      "closed_dates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "live_alternative": "Flagship / Stromma / Boat Amsterdam heated Light Festival boats (open Dec 31 and Jan 1)"
+    },
+    {
+      "item": "Rederij de Nederlanden Light Festival (GYG t560371)",
+      "closed_dates": [
+        "2027-01-01",
+        "2027-01-05"
+      ],
+      "live_alternative": "Flagship / Stromma / LOVERS heated Light Festival boats (open Jan 1 and Jan 5)"
+    },
+    {
+      "item": "Blue Boat Evening Cruise (GYG t42049)",
+      "closed_dates": [
+        "2026-12-31"
+      ],
+      "live_alternative": "Flagship Cheese & Wine Salon / Voyage 2-Hour Candlelight Cruise (open Dec 31)"
+    },
+    {
+      "item": "Van Gogh Guided Tour Single Ticket (GYG t527654)",
+      "closed_dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-31"
+      ],
+      "live_alternative": "Tiqets Van Gogh Museum + Canal Cruise Combo (open all 10 days Dec 27 to Jan 5)"
+    },
+    {
+      "item": "Evening Cruise & A'DAM Tower Skybar (GYG t1320848)",
+      "closed_dates": [
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "live_alternative": "Tiqets 75-min Canal Cruise + A'DAM Lookout Combo (open all 10 days)"
+    },
+    {
+      "item": "Pancake Boat NDSM (GYG t327651)",
+      "closed_dates": [
+        "2026-12-28",
+        "2027-01-01",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "live_alternative": "Flagship / Boat Amsterdam heated drinks & snacks cruises (open all 10 days)"
+    }
+  ],
+  "canonical_eu_booking_hubs": {
+    "uk_en": {
+      "light_festival": "https://amsterdamboats.co/light-festival",
+      "nye": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve",
+      "combos": "https://amsterdamboats.co/canal-cruise-combo-tickets",
+      "corporate_jan": "https://amsterdamboats.co/corporate-boat-charter-amsterdam"
+    },
+    "de": {
+      "light_festival": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt",
+      "nye": "https://amsterdamboats.co/de/silvester-amsterdam",
+      "combos": "https://amsterdamboats.co/de/van-gogh-museum-grachtenfahrt-kombiticket",
+      "corporate_jan": "https://amsterdamboats.co/de/amsterdam-light-festival-gruppen-und-firmenfeier"
+    },
+    "fr": {
+      "light_festival": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere",
+      "nye": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre",
+      "combos": "https://amsterdamboats.co/fr/musee-van-gogh-croisiere-amsterdam-billet-combine",
+      "corporate_jan": "https://amsterdamboats.co/fr/croisiere-entreprise-bateau-amsterdam"
+    },
+    "es": {
+      "light_festival": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero",
+      "nye": "https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja",
+      "combos": "https://amsterdamboats.co/es/museo-van-gogh-crucero-amsterdam-entrada-combinada",
+      "corporate_jan": "https://amsterdamboats.co/es/barco-eventos-empresa-amsterdam"
+    },
+    "it": {
+      "light_festival": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera",
+      "nye": "https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre",
+      "combos": "https://amsterdamboats.co/it/museo-van-gogh-crociera-amsterdam-biglietto-combinato",
+      "corporate_jan": "https://amsterdamboats.co/it/giro-in-barca-privato-amsterdam"
+    },
+    "nl": {
+      "light_festival": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart",
+      "nye": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond",
+      "combos": "https://amsterdamboats.co/nl/van-gogh-museum-rondvaart-combiticket",
+      "corporate_jan": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam"
+    }
+  }
+}
