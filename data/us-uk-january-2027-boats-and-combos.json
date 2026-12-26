@@ -1,0 +1,106 @@
+{
+  "dataset": "Amsterdam Light Festival (Dec 26, 2026 - Jan 17, 2027), New Year's Eve & January 2027 International Group Canal Cruises",
+  "publisher": "Amsterdam Boats (amsterdamboats.co)",
+  "license": "CC BY 4.0",
+  "verified_at": "2026-12-26",
+  "fx_reference": {
+    "eur_to_usd": 1.08,
+    "eur_to_gbp": 0.84,
+    "note": "Approximate conversion; live checkout settles on partner platform"
+  },
+  "festival_window": {
+    "edition": 15,
+    "end_date": "2027-01-17",
+    "lights_hours": "16:30-22:00 (Fri-Sat to 23:00; Dec 31 ends 21:00)"
+  },
+  "nye_dec_31_rules": {
+    "national_consumer_fireworks_ban": true,
+    "centraal_station_closure_cet": "20:00-01:00",
+    "light_festival_lights_off_cet": "21:00"
+  },
+  "offers": [
+    {
+      "category": "light-festival-heated-shared",
+      "title": "Heated Covered Light Festival Cruise (75 min)",
+      "eur_from": 22.0,
+      "eur_to": 29.75,
+      "usd_approx_from": 24,
+      "gbp_approx_from": 19,
+      "free_cancel_24h": true,
+      "url": "https://amsterdamboats.co/light-festival"
+    },
+    {
+      "category": "light-festival-drinks",
+      "title": "Heated Light Festival Cruise with Unlimited Drinks & Mulled Wine",
+      "eur_from": 29.5,
+      "eur_to": 39.5,
+      "usd_approx_from": 32,
+      "gbp_approx_from": 25,
+      "free_cancel_24h": true,
+      "url": "https://amsterdamboats.co/heated-canal-cruises"
+    },
+    {
+      "category": "nye-dec-31",
+      "title": "New Year's Eve Dec 31 Evening & Midnight Canal Cruises",
+      "eur_from": 14.56,
+      "eur_to": 149.0,
+      "usd_approx_from": 16,
+      "gbp_approx_from": 12,
+      "free_cancel_24h": true,
+      "url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve"
+    },
+    {
+      "category": "museum-combo",
+      "title": "Van Gogh Museum + 1-Hour Canal Cruise Combo",
+      "eur_from": 39.5,
+      "usd_approx_from": 43,
+      "gbp_approx_from": 33,
+      "url": "https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo"
+    },
+    {
+      "category": "museum-combo",
+      "title": "Rijksmuseum + Canal Cruise Combo",
+      "eur_from": 41.5,
+      "usd_approx_from": 45,
+      "gbp_approx_from": 35,
+      "url": "https://amsterdamboats.co/rijksmuseum-canal-cruise-combo"
+    },
+    {
+      "category": "museum-combo",
+      "title": "Moco Museum (Banksy) + Canal Cruise Combo",
+      "eur_from": 27.5,
+      "usd_approx_from": 30,
+      "gbp_approx_from": 23,
+      "url": "https://amsterdamboats.co/moco-museum-canal-cruise-combo"
+    },
+    {
+      "category": "museum-combo",
+      "title": "Heineken Experience + Heated Canal Cruise Combo",
+      "eur_from": 37.5,
+      "usd_approx_from": 41,
+      "gbp_approx_from": 32,
+      "url": "https://amsterdamboats.co/heineken-experience-canal-cruise-combo"
+    },
+    {
+      "category": "private-charter-8-12",
+      "title": "Private Heated Classic Saloon Boat (8 to 12 guests)",
+      "eur_from": 310.0,
+      "usd_approx_from": 335,
+      "gbp_approx_from": 260,
+      "url": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    {
+      "category": "january-groups-10-50",
+      "title": "January 2027 Group Light Festival & Reception Boats (10 to 50+ guests)",
+      "eur_from": 22.0,
+      "eur_whole_boat_from": 310.0,
+      "url": "https://amsterdamboats.co/light-festival/groups"
+    },
+    {
+      "category": "conference-event-100-600",
+      "title": "Large Heated Canal & IJ Event Ships (100 to 600 guests)",
+      "eur_per_person_from": 80.0,
+      "url": "https://amsterdamboats.co/amsterdam-conference-boat-trips"
+    }
+  ]
+}
