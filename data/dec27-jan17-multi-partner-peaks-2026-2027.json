@@ -1,0 +1,59 @@
+{
+  "updated_utc": "2026-12-26T18:52:26Z",
+  "window": "2026-12-27 to 2027-01-17 (Amsterdam Light Festival Edition 15 final weeks, New Year's Eve, and Q1 2027 corporate charters)",
+  "source": "https://amsterdamboats.co",
+  "disclosure": "Some of the links on Amsterdam Boats are from partners. Amsterdam Boats may earn a commission if you click one.",
+  "fares_eur_verified_2026_12_26": {
+    "heated_canal_cruise_from": 13.5,
+    "light_festival_heated_cruise_from": 22.49,
+    "museum_plus_canal_cruise_combo_from": 42.5,
+    "nye_midnight_private_boat_from": 370.0
+  },
+  "routes": {
+    "en": {
+      "tonight": "https://amsterdamboats.co/tonight",
+      "light_festival": "https://amsterdamboats.co/light-festival",
+      "nye_cruises": "https://amsterdamboats.co/christmas-new-years-eve-cruises",
+      "nye_guide": "https://amsterdamboats.co/new-years-eve-amsterdam",
+      "heated": "https://amsterdamboats.co/heated-canal-cruises",
+      "museum_combos": "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles",
+      "for_hotels": "https://amsterdamboats.co/for-hotels",
+      "january_reception_boats": "https://amsterdamboats.co/new-year-reception-boat-amsterdam",
+      "corporate_charter": "https://amsterdamboats.co/corporate-boat-charter-amsterdam"
+    },
+    "nl": {
+      "light_festival": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart",
+      "vanavond": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/vanavond",
+      "oud_en_nieuw": "https://amsterdamboats.co/nl/oud-en-nieuw-amsterdam",
+      "verwarmd": "https://amsterdamboats.co/nl/verwarmde-rondvaart-amsterdam",
+      "nieuwjaarsborrel": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam",
+      "bedrijfsuitje": "https://amsterdamboats.co/nl/bedrijfsuitje-boot-amsterdam"
+    },
+    "de": {
+      "light_festival": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt",
+      "silvester": "https://amsterdamboats.co/de/silvester-amsterdam",
+      "beheizt": "https://amsterdamboats.co/de/beheizte-grachtenfahrt-amsterdam",
+      "heute_abend": "https://amsterdamboats.co/de/grachtenfahrt-amsterdam-heute-abend-last-minute",
+      "gruppen_firmenfeier": "https://amsterdamboats.co/de/amsterdam-light-festival-gruppen-und-firmenfeier"
+    },
+    "fr": {
+      "light_festival": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere",
+      "nouvel_an": "https://amsterdamboats.co/fr/nouvel-an-amsterdam",
+      "chauffee": "https://amsterdamboats.co/fr/croisiere-chauffee-amsterdam",
+      "ce_soir": "https://amsterdamboats.co/fr/croisiere-amsterdam-ce-soir-derniere-minute",
+      "groupes_entreprise": "https://amsterdamboats.co/fr/amsterdam-light-festival-groupes-et-entreprise"
+    },
+    "es": {
+      "light_festival": "https://amsterdamboats.co/es/crucero-amsterdam-light-festival",
+      "nochevieja": "https://amsterdamboats.co/es/nochevieja-amsterdam",
+      "navidad_nochevieja": "https://amsterdamboats.co/es/crucero-navidad-nochevieja",
+      "calefaccion": "https://amsterdamboats.co/es/paseo-en-barco-con-calefaccion-amsterdam"
+    },
+    "it": {
+      "light_festival": "https://amsterdamboats.co/it/crociera-amsterdam-light-festival",
+      "capodanno": "https://amsterdamboats.co/it/capodanno-amsterdam",
+      "natale_capodanno": "https://amsterdamboats.co/it/crociera-natale-capodanno",
+      "riscaldata": "https://amsterdamboats.co/it/crociera-barca-riscaldata-amsterdam"
+    }
+  }
+}
