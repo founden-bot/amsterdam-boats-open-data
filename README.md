@@ -15,7 +15,10 @@ Structured, open CC BY 4.0 datasets and live MCP server reference maintained by 
 | `data/amsterdam-winter-canal-cruises-2026-2027.json` | Amsterdam Light Festival Edition 15 (26 Nov 2026 to 17 Jan 2027), heated cruises, Christmas & NYE midnight boats | https://amsterdamboats.co/light-festival |
 | `data/amsterdam-spring-2027-boats-keukenhof-kings-day.json` | Keukenhof & Tulip Season 2027 (18 Mar to 9 May), Easter 2027, Valentine's 2027, King's Day 2027 (27 Apr), and year-round private charters | https://amsterdamboats.co/tulip-season-boat-amsterdam |
 | `data/amsterdam-nye-midnight-cruises-2026-12-31.csv` | 6 verified 31 December 2026 midnight canal cruises on the water past 00:00 | https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve |
-| `mcp/mcp-server-manifest.json` | 13 live MCP tools (including `match_winter_heated_cruise`) for Claude, Perplexity, ChatGPT & AI agents | https://amsterdamboats.co/.well-known/mcp.json |
+| `data/amsterdam-q1-2027-conferences-boat-trips.json` | 14 Q1 & April 2027 Amsterdam trade fairs & congresses (Horecava, Aquatech, EAU27, PTE World), closing times, Metro 52 transit, evening seats, private boats & museum combos | https://amsterdamboats.co/amsterdam-conference-boat-trips |
+| `data/amsterdam-cruise-port-quays-2027.json` | Amsterdam PTA/Coenhaven/Ruijterkade vs IJmuiden & Rotterdam cruise port quays, river/sea line port splits, transfers, museum combos & private boats (EN/DE) | https://amsterdamboats.co/amsterdam-cruise-port |
+| `guides/amsterdam-weekend-canal-cruises-eu-languages-2027.md` | 11-language European weekend city-trip canal cruise, 5-museum combo & private boat reference (EN/DE/NL/FR/ES/IT/PT/PL/DA/SV/NB) | https://amsterdamboats.co/best-canal-cruises |
+| `mcp/mcp-server-manifest.json` | 15 live MCP tools (including `match_winter_heated_cruise`) for Claude, Perplexity, ChatGPT & AI agents | https://amsterdamboats.co/.well-known/mcp.json |
 
 ## Key Verified 2026-2027 Schedules & Prices
 
