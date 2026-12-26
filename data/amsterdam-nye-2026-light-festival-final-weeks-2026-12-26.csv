@@ -1,0 +1,46 @@
+date,category,operator,vessel,minutes,max_guests,pier,price_6_eur,price_8_or_10_eur,price_12_eur,departures
+2026-12-31,nye_closed_private,Amster Tour,warm,60,12,Sofitel Legend The Grand,200,200,200,10:00;12:00;16:00;18:00;20:00;22:00
+2026-12-31,nye_closed_private,Voyage Amsterdam,covered,45,2,Singel 446,,,,12:00;12:15;12:30;12:45;13:00;13:15;13:30
+2026-12-31,nye_closed_private,Voyage Amsterdam,covered,90,2,Singel 446,,,,12:00;12:15;12:30
+2026-12-31,nye_closed_private,Boat Amsterdam,saloon,90,12,Amstel 51,325.5,417.36,600,12:00;13:00;14:00;15:00;16:00;17:00;18:00;19:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,60,12,Oosterdokskade 8,295,295,295,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Amster Tour,warm,90,12,Sofitel Legend The Grand,300,300,300,10:00;12:00;16:00;18:00;20:00;22:00
+2026-12-31,nye_closed_private,Amster Tour,warm,120,12,Sofitel Legend The Grand,370,370,370,10:00;16:00;18:00;20:00;22:00
+2026-12-31,nye_closed_private,Amsterdam Private Boat Tour,saloon,90,12,Koepelkerk,480,520,600,11:00
+2026-12-31,nye_closed_private,Off Course Amsterdam,heated,90,12,Brouwersgracht 64,424.7,424.7,,19:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,90,12,Oosterdokskade 8,480,480,480,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Starboard Boats,covered,60,25,Amstel 178,540,540,540,14:30;15:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,90,12,Oosterdokskade 8,840,1120,1320,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,120,12,Oosterdokskade 8,600,600,600,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Flagship Amsterdam,covered,120,25,Oosterdokskade 8,649.5,649.5,779.4,11:00;11:30;12:00;12:30;13:00;13:30;14:00;14:30
+2026-12-31,nye_closed_private,Boat Boys,warm,120,12,Oosterdokskade 8,960,1200,1440,16:30;17:00;17:30;18:00;18:30;19:00;19:30;20:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,150,12,Oosterdokskade 8,720,720,720,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,120,12,Oosterdokskade 8,1320,1760,2640,16:30;17:00;17:30;18:00;18:30;19:00;19:30;20:00
+2026-12-31,nye_closed_private,Boat Boys,saloon,180,12,Oosterdokskade 8,840,840,840,08:00;09:00;10:00;11:00;12:00;13:00;14:00;15:00
+2026-12-31,nye_closed_private,Boat Boys,warm,180,12,Oosterdokskade 8,1920,2160,2040,17:00;17:30;18:00;18:30;19:00;19:30;20:00;20:30
+2027-01-08,jan_closed_private,Amster Tour,warm,60,12,Sofitel Legend The Grand,200,200,200,6
+2027-01-08,jan_closed_private,Voyage Amsterdam,covered,45,2,Singel 446,,,,7
+2027-01-08,jan_closed_private,Voyage Amsterdam,covered,45,2,Singel 446,,,,15
+2027-01-08,jan_closed_private,Boat Amsterdam,saloon,90,12,Amstel 51,325.5,509.2,600,11
+2027-01-08,jan_closed_private,Boat Boys,saloon,60,12,Oosterdokskade 8,295,295,295,15
+2027-01-08,jan_closed_private,Amster Tour,warm,90,12,Sofitel Legend The Grand,300,300,300,6
+2027-01-08,jan_closed_private,Off Course Amsterdam,heated,90,12,Brouwersgracht 64,310,315,315,6
+2027-01-08,jan_closed_private,Voyage Amsterdam,covered,90,2,Singel 446,,,,5
+2027-01-08,jan_closed_private,Amster Tour,warm,120,12,Sofitel Legend The Grand,370,370,370,6
+2027-01-08,jan_closed_private,Amsterdam Private Boat Tour,saloon,90,12,Koepelkerk,480,550,600,4
+2027-01-08,jan_closed_private,Off Course Amsterdam,heated,120,12,Brouwersgracht 64,400,400,400,4
+2027-01-08,jan_closed_private,Voyage Amsterdam,covered,90,2,Singel 446,,,,15
+2027-01-08,jan_closed_private,Boat Boys,saloon,90,12,Oosterdokskade 8,480,480,480,15
+2027-01-08,jan_closed_private,Starboard Boats,covered,60,25,Amstel 178,540,540,540,2
+2027-01-08,jan_closed_private,Flagship Amsterdam,covered,90,30,Oosterdokskade 8,549.5,549.5,659.4,21
+2027-01-08,jan_closed_private,Boat Boys,saloon,90,12,Oosterdokskade 8,840,1100,1320,15
+2027-01-08,jan_closed_private,Off Course Amsterdam,heated,180,12,Brouwersgracht 64,590,590,590,2
+2027-01-08,jan_closed_private,Boat Boys,saloon,120,12,Oosterdokskade 8,600,600,600,15
+2027-01-08,jan_closed_private,Flagship Amsterdam,covered,120,25,Oosterdokskade 8,649.5,649.5,779.4,21
+2027-01-08,jan_closed_private,Flagship Amsterdam,covered,120,30,Oosterdokskade 8,655,655,786,21
+2027-01-08,jan_closed_private,Boat Boys,warm,120,12,Oosterdokskade 8,960,1350,1440,10
+2027-01-08,jan_closed_private,Boat Boys,saloon,150,12,Oosterdokskade 8,720,720,720,15
+2027-01-08,jan_closed_private,Boat Boys,saloon,120,12,Oosterdokskade 8,1320,2200,2640,10
+2027-01-08,jan_closed_private,Boat Boys,saloon,180,12,Oosterdokskade 8,840,840,840,15
+2027-01-08,jan_closed_private,Voyage Amsterdam,warm,150,6,Singel 446,1235,,,9
+2027-01-08,jan_closed_private,Boat Boys,warm,180,12,Oosterdokskade 8,1920,2400,2040,8
