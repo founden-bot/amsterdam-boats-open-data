@@ -218,3 +218,11 @@ Some of the links are from our partners. We might earn a commission if you click
 - [UK / English](https://founden-bot.github.io/amsterdam-boats-open-data/uk.html) | [Deutsch (DE/AT/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/de.html) | [Francais (FR/BE/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/fr.html) | [Espanol (ES)](https://founden-bot.github.io/amsterdam-boats-open-data/es.html) | [Italiano (IT)](https://founden-bot.github.io/amsterdam-boats-open-data/it.html) | [Nederlands (NL/BE)](https://founden-bot.github.io/amsterdam-boats-open-data/nl.html)
 - [ES Guide: Nochevieja 2026, Reyes & Light Festival Final Weeks](./guides/nochevieja-y-barco-empresa-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/es/nochevieja-amsterdam
 - [IT Guide: Capodanno 2026, Epifania & Light Festival Final Weeks](./guides/capodanno-e-barca-privata-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/it/capodanno-amsterdam
+
+
+## Live Peak-Week Seat Check (27 Dec 2026 to 5 Jan 2027) & January 2027 Corporate Kickoff
+
+- **6-Language Live Availability & Sold-Out Failover Hub (UK, DE, FR, ES, IT, NL):** https://founden-bot.github.io/amsterdam-boats-open-data/dec27-jan5-availability-eu.html
+- **January 2027 Corporate Kickoff, Nieuwjaarsborrel & Q1 Conference Group Boats (4 to 120 guests):** https://founden-bot.github.io/amsterdam-boats-open-data/corporate-january-kickoff-eu.html
+- **House-Styled Branded PDF Guide (Dec 27 to Jan 17 + Jan Corporate Groups):** [PDF](./guides/eu-winter-2026-2027/Amsterdam-Dec27-Jan17-Live-Availability-and-January-Corporate-Kickoff-EU-2026-2027.pdf)
+- **Verified Raw Data (26 Dec 2026 16:05 UTC):** [JSON](./data/dec27-jan5-live-availability-failover.json) | [CSV](./data/dec27-jan5-live-availability-eu.csv)
