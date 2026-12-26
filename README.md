@@ -237,3 +237,5 @@ Some of the links are from our partners. We might earn a commission if you click
 ### Local Stay Multipliers & EU Rail Weekends (Updated 26 Dec 2026)
 - [Hotel, Aparthotel & Short-Stay Guest Welcome Kit (Dec 27 - Jan 17)](https://founden-bot.github.io/amsterdam-boats-open-data/hotel-guest-welcome-kit-2026-2027.html) ([Printable A4 PDF](https://raw.githubusercontent.com/founden-bot/amsterdam-boats-open-data/main/guides/eu-winter-2026-2027/Amsterdam-Hotel-Host-Guest-Welcome-Sheet-Dec27-Jan17-2026-2027.pdf))
 - [UK, Belgium, France & Germany Winter Rail Weekends (Dec 27 - Jan 17)](https://founden-bot.github.io/amsterdam-boats-open-data/uk-de-fr-be-winter-weekends-2026-2027.html)
+
+- [Q1 & Spring 2027 Museum Combos, Keukenhof Boat Tours & Private Charters (HTML)](https://founden-bot.github.io/amsterdam-boats-open-data/q1-spring-2027-museum-keukenhof-private-boats.html) | [JSON](data/q1-spring-2027-museum-keukenhof-private-boats.json)
