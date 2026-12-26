@@ -1,0 +1,246 @@
+{
+  "dataset": "Amsterdam Q1 & April 2027 Trade Fairs, Congresses & Evening Canal Boat Options",
+  "license": "CC BY 4.0",
+  "publisher": "Amsterdam Boats",
+  "canonical_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips",
+  "ai_markdown_brief": "https://amsterdamboats.co/ai/conference-boats.md",
+  "mcp_tool": "find_conference_boat_trips",
+  "verified_on": "2026-12-26",
+  "rai_to_central_metro_52_minutes": 6,
+  "events": [
+    {
+      "id": "horecava",
+      "name": "Horecava",
+      "from": "2027-01-11",
+      "to": "2027-01-14",
+      "venue": "RAI Amsterdam",
+      "closes": "18:00",
+      "first_reachable_departure": "18:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-01-11&people=10#find"
+    },
+    {
+      "id": "surgical-innovation-summit",
+      "name": "Surgical Innovation Summit",
+      "from": "2027-01-21",
+      "to": "2027-01-22",
+      "venue": "Olofskapel, by Central Station",
+      "closes": "20:00",
+      "first_reachable_departure": "20:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-01-21&people=10#find"
+    },
+    {
+      "id": "kickstart-europe",
+      "name": "Kickstart Europe",
+      "from": "2027-02-16",
+      "to": "2027-02-17",
+      "venue": null,
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-02-16&people=10#find"
+    },
+    {
+      "id": "world-epa-congress",
+      "name": "World Evidence, Pricing and Access Congress",
+      "from": "2027-03-01",
+      "to": "2027-03-03",
+      "venue": "RAI Amsterdam",
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-01&people=10#find"
+    },
+    {
+      "id": "independent-hotel-show",
+      "name": "Independent Hotel Show Amsterdam",
+      "from": "2027-03-02",
+      "to": "2027-03-03",
+      "venue": "RAI Amsterdam",
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-02&people=10#find"
+    },
+    {
+      "id": "materials-week-europe",
+      "name": "Materials Week Europe",
+      "from": "2027-03-09",
+      "to": "2027-03-10",
+      "venue": "RAI Amsterdam",
+      "closes": "17:00",
+      "first_reachable_departure": "17:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-09&people=10#find"
+    },
+    {
+      "id": "aquatech-amsterdam",
+      "name": "Aquatech Amsterdam",
+      "from": "2027-03-09",
+      "to": "2027-03-12",
+      "venue": "RAI Amsterdam",
+      "closes": "18:00",
+      "first_reachable_departure": "18:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-09&people=10#find"
+    },
+    {
+      "id": "european-digital-finance",
+      "name": "European Digital Finance Conference",
+      "from": "2027-03-11",
+      "to": "2027-03-11",
+      "venue": null,
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-11&people=10#find"
+    },
+    {
+      "id": "eau-congress",
+      "name": "EAU27, the congress of the European Association of Urology",
+      "from": "2027-03-19",
+      "to": "2027-03-22",
+      "venue": "RAI Amsterdam",
+      "closes": "19:00",
+      "first_reachable_departure": "19:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-03-19&people=10#find"
+    },
+    {
+      "id": "pain-therapeutics-summit",
+      "name": "Pain Therapeutics Summit Europe",
+      "from": "2027-04-05",
+      "to": "2027-04-06",
+      "venue": null,
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-04-05&people=10#find"
+    },
+    {
+      "id": "passenger-terminal-expo",
+      "name": "PTE World, the Passenger Terminal Expo",
+      "from": "2027-04-06",
+      "to": "2027-04-08",
+      "venue": "RAI Amsterdam",
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-04-06&people=10#find"
+    },
+    {
+      "id": "rematec-amsterdam",
+      "name": "Rematec Amsterdam",
+      "from": "2027-04-13",
+      "to": "2027-04-15",
+      "venue": "RAI Amsterdam",
+      "closes": "17:00",
+      "first_reachable_departure": "17:45",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-04-13&people=10#find"
+    },
+    {
+      "id": "tradetech-europe",
+      "name": "TradeTech Europe",
+      "from": "2027-04-13",
+      "to": "2027-04-15",
+      "venue": "RAI Amsterdam",
+      "closes": null,
+      "first_reachable_departure": "18:30",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-04-13&people=10#find"
+    },
+    {
+      "id": "hr-technology-europe",
+      "name": "HR Technology Europe",
+      "from": "2027-04-21",
+      "to": "2027-04-22",
+      "venue": "RAI Amsterdam",
+      "closes": "18:30",
+      "first_reachable_departure": "19:15",
+      "boats_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips?day=2027-04-21&people=10#find"
+    }
+  ],
+  "sample_evening_seats": {
+    "sample_day": "2026-12-27",
+    "from_time": "18:45",
+    "picks": [
+      {
+        "pick": "seat",
+        "operator": "Flagship Amsterdam",
+        "title": "1-hour evening cruise with live guide",
+        "price_eur": 14.31,
+        "minutes": 60,
+        "times": [
+          "19:00",
+          "20:00",
+          "20:15",
+          "21:15",
+          "21:30"
+        ],
+        "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#seats"
+      },
+      {
+        "pick": "drinks",
+        "operator": "Flagship Amsterdam",
+        "title": "1-hour cruise with unlimited drinks",
+        "price_eur": 21.98,
+        "minutes": 60,
+        "times": [
+          "19:00",
+          "20:00",
+          "20:15",
+          "21:15",
+          "21:30"
+        ],
+        "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#seats"
+      },
+      {
+        "pick": "small",
+        "operator": "Rederij de Wester",
+        "title": "2-hour small-group cruise with drinks and snacks",
+        "price_eur": 59.98,
+        "minutes": 120,
+        "times": [
+          "20:00"
+        ],
+        "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#seats"
+      }
+    ]
+  },
+  "sample_private_boat_10_guests": {
+    "guests_requested": 10,
+    "priced_for": 10,
+    "operator": "Amster Tour",
+    "whole_boat_eur": 200,
+    "per_person_eur": 20,
+    "minutes": 60,
+    "vessel": "warm",
+    "finder_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#find"
+  },
+  "museum_and_cruise_combos": [
+    {
+      "museum": "Rijksmuseum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 39.49,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#museums"
+    },
+    {
+      "museum": "Van Gogh Museum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 39.5,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#museums"
+    },
+    {
+      "museum": "Heineken Experience",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 37.5,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#museums"
+    },
+    {
+      "museum": "Moco Museum",
+      "operator": "LOVERS Canal Cruises",
+      "price_eur": 28.49,
+      "minutes": 60,
+      "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#museums"
+    },
+    {
+      "museum": "A'DAM LOOKOUT",
+      "operator": "Amsterdam Boat Cruises",
+      "price_eur": 33.25,
+      "minutes": 75,
+      "compare_url": "https://amsterdamboats.co/amsterdam-conference-boat-trips#museums"
+    }
+  ]
+}
