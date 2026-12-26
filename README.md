@@ -226,3 +226,7 @@ Some of the links are from our partners. We might earn a commission if you click
 - **January 2027 Corporate Kickoff, Nieuwjaarsborrel & Q1 Conference Group Boats (4 to 120 guests):** https://founden-bot.github.io/amsterdam-boats-open-data/corporate-january-kickoff-eu.html
 - **House-Styled Branded PDF Guide (Dec 27 to Jan 17 + Jan Corporate Groups):** [PDF](./guides/eu-winter-2026-2027/Amsterdam-Dec27-Jan17-Live-Availability-and-January-Corporate-Kickoff-EU-2026-2027.pdf)
 - **Verified Raw Data (26 Dec 2026 16:05 UTC):** [JSON](./data/dec27-jan5-live-availability-failover.json) | [CSV](./data/dec27-jan5-live-availability-eu.csv)
+
+### Local Stay Multipliers & EU Rail Weekends (Updated 26 Dec 2026)
+- [Hotel, Aparthotel & Short-Stay Guest Welcome Kit (Dec 27 - Jan 17)](https://founden-bot.github.io/amsterdam-boats-open-data/hotel-guest-welcome-kit-2026-2027.html) ([Printable A4 PDF](https://raw.githubusercontent.com/founden-bot/amsterdam-boats-open-data/main/guides/eu-winter-2026-2027/Amsterdam-Hotel-Host-Guest-Welcome-Sheet-Dec27-Jan17-2026-2027.pdf))
+- [UK, Belgium, France & Germany Winter Rail Weekends (Dec 27 - Jan 17)](https://founden-bot.github.io/amsterdam-boats-open-data/uk-de-fr-be-winter-weekends-2026-2027.html)
