@@ -1,0 +1,61 @@
+language,category,offer,schedule_note,from_eur,live_url,verified_date
+en,canal_cruise,Light Festival Heated Boat (Dec 26-30),36-38 open/evening | 16:30-21:45,From EUR 21.70,https://amsterdamboats.co/light-festival,2026-12-26
+en,canal_cruise,NYE 31 Dec Shared Evening Boats,Flagship 21:15 / Voyage 17:00 & 20:00,From EUR 14.56,https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve,2026-12-26
+en,canal_cruise,Jan 1-17 Final Light Festival Weeks,29-37 open/evening | Heated saloons,From EUR 22.00,https://amsterdamboats.co/light-festival/weekend,2026-12-26
+en,canal_cruise,Private Heated Saloon (up to 12),Skipper included | Dec 26-30 & Jan 1-17,From EUR 310,https://amsterdamboats.co/private-boat-charter-christmas-new-years-eve-amsterdam,2026-12-26
+en,canal_cruise,NYE Dinner & Fireworks Guide,"Full 31 Dec rules, transport & boats",Live guide,https://amsterdamboats.co/new-years-eve-amsterdam,2026-12-26
+en,museum_combo,Rijksmuseum + Canal Cruise,1-ticket indoor museum + heated cruise,EUR 39.49,https://amsterdamboats.co/rijksmuseum-canal-cruise-combo,2026-12-26
+en,museum_combo,Van Gogh Museum + Canal Cruise,1-ticket indoor museum + heated cruise,EUR 39.50,https://amsterdamboats.co/van-gogh-museum-canal-cruise-combo,2026-12-26
+en,museum_combo,Heineken Experience + Canal Cruise,1-ticket indoor museum + heated cruise,EUR 37.50,https://amsterdamboats.co/heineken-experience-canal-cruise-combo,2026-12-26
+en,museum_combo,Moco Museum + Canal Cruise,1-ticket indoor museum + heated cruise,EUR 28.49,https://amsterdamboats.co/moco-museum-canal-cruise-combo,2026-12-26
+en,museum_combo,A'DAM Lookout (1 drink) + 75-min Cruise,1-ticket indoor museum + heated cruise,EUR 33.25,https://amsterdamboats.co/adam-lookout-canal-cruise,2026-12-26
+de,canal_cruise,Light Festival Beheiztes Boot (26.-30. Dez),36-38 Fahrten/Abend | 16:30-21:45,"Ab 21,70 EUR",https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt,2026-12-26
+de,canal_cruise,Silvester 31. Dez Abend-Grachtenfahrten,Flagship 21:15 / Voyage 17:00 & 20:00,"Ab 14,56 EUR",https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester,2026-12-26
+de,canal_cruise,1.-17. Jan Letzte Light-Festival-Wochen,29-37 Fahrten/Abend | Beheizte Boote,"Ab 22,00 EUR",https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt/wochenende,2026-12-26
+de,canal_cruise,Beheiztes Privatboot (bis 12 Pers.),Inkl. Skipper | 26.-30. Dez & 1.-17. Jan,Ab 310 EUR,https://amsterdamboats.co/de/privatboot-mieten-weihnachten-silvester-amsterdam,2026-12-26
+de,canal_cruise,Silvester Guide: Feuerwerk & Bahnhof,Alle 31.-Dez-Regeln & Boot-Optionen,Live-Guide,https://amsterdamboats.co/de/silvester-amsterdam,2026-12-26
+de,museum_combo,Rijksmuseum + Grachtenfahrt,1-ticket indoor museum + heated cruise,"39,49 EUR",https://amsterdamboats.co/de/rijksmuseum-grachtenfahrt-kombiticket,2026-12-26
+de,museum_combo,Van Gogh Museum + Grachtenfahrt,1-ticket indoor museum + heated cruise,"39,50 EUR",https://amsterdamboats.co/de/van-gogh-museum-grachtenfahrt-kombiticket,2026-12-26
+de,museum_combo,Heineken Experience + Grachtenfahrt,1-ticket indoor museum + heated cruise,"37,50 EUR",https://amsterdamboats.co/de/heineken-experience-grachtenfahrt-kombiticket,2026-12-26
+de,museum_combo,Moco Museum + Grachtenfahrt,1-ticket indoor museum + heated cruise,"28,49 EUR",https://amsterdamboats.co/de/moco-museum-grachtenfahrt-kombiticket,2026-12-26
+de,museum_combo,A'DAM Lookout (1 Getränk) + 75-Min.-Fahrt,1-ticket indoor museum + heated cruise,"33,25 EUR",https://amsterdamboats.co/de/adam-lookout-grachtenfahrt,2026-12-26
+fr,canal_cruise,Light Festival Bateau Chauffé (26-30 déc),36-38 départs/soir | 16h30-21h45,"Dès 21,70 EUR",https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere,2026-12-26
+fr,canal_cruise,Saint-Sylvestre 31 déc Croisières Soir,Flagship 21h15 / Voyage 17h & 20h,"Dès 14,56 EUR",https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre,2026-12-26
+fr,canal_cruise,1er-17 janv Dernières semaines Festival,29-37 départs/soir | Bateaux chauffés,"Dès 22,00 EUR",https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/week-end,2026-12-26
+fr,canal_cruise,Bateau Privé Chauffé (jusqu'à 12 pers.),Capitaine inclus | 26-30 déc & 1-17 janv,Dès 310 EUR,https://amsterdamboats.co/fr/bateau-prive-noel-nouvel-an-amsterdam,2026-12-26
+fr,canal_cruise,Guide Nouvel An : feux & transports,Règles officielles du 31 déc & bateaux,Guide live,https://amsterdamboats.co/fr/nouvel-an-amsterdam,2026-12-26
+fr,museum_combo,Rijksmuseum + Croisière,1-ticket indoor museum + heated cruise,"39,49 EUR",https://amsterdamboats.co/fr/rijksmuseum-croisiere-amsterdam-billet-combine,2026-12-26
+fr,museum_combo,Musée Van Gogh + Croisière,1-ticket indoor museum + heated cruise,"39,50 EUR",https://amsterdamboats.co/fr/musee-van-gogh-croisiere-amsterdam-billet-combine,2026-12-26
+fr,museum_combo,Heineken Experience + Croisière,1-ticket indoor museum + heated cruise,"37,50 EUR",https://amsterdamboats.co/fr/heineken-experience-croisiere-amsterdam-billet-combine,2026-12-26
+fr,museum_combo,Moco Museum + Croisière,1-ticket indoor museum + heated cruise,"28,49 EUR",https://amsterdamboats.co/fr/moco-museum-croisiere-amsterdam-billet-combine,2026-12-26
+fr,museum_combo,A'DAM Lookout (1 boisson) + Croisière 75 min,1-ticket indoor museum + heated cruise,"33,25 EUR",https://amsterdamboats.co/fr/adam-lookout-croisiere-amsterdam,2026-12-26
+es,canal_cruise,Light Festival Barco Calefactado (26-30 dic),36-38 salidas/noche | 16:30-21:45,"Desde 21,70 EUR",https://amsterdamboats.co/es/amsterdam-light-festival-crucero,2026-12-26
+es,canal_cruise,Nochevieja 31 dic Cruceros Nocturnos,Flagship 21:15 / Voyage 17:00 y 20:00,"Desde 14,56 EUR",https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja,2026-12-26
+es,canal_cruise,1-17 ene Últimas semanas Light Festival,29-37 salidas/noche | Con calefacción,"Desde 22,00 EUR",https://amsterdamboats.co/es/amsterdam-light-festival-crucero/fin-de-semana,2026-12-26
+es,canal_cruise,Barco Privado Calefactado (hasta 12 pers.),Patrón incluido | 26-30 dic y 1-17 ene,Desde 310 EUR,https://amsterdamboats.co/es/barco-privado-navidad-nochevieja-amsterdam,2026-12-26
+es,canal_cruise,Guía Nochevieja: fuegos y transporte,Normas del 31 dic y salidas abiertas,Guía live,https://amsterdamboats.co/es/nochevieja-amsterdam,2026-12-26
+es,museum_combo,Rijksmuseum + Crucero,1-ticket indoor museum + heated cruise,"39,49 EUR",https://amsterdamboats.co/es/rijksmuseum-crucero-amsterdam-entrada-combinada,2026-12-26
+es,museum_combo,Museo Van Gogh + Crucero,1-ticket indoor museum + heated cruise,"39,50 EUR",https://amsterdamboats.co/es/museo-van-gogh-crucero-amsterdam-entrada-combinada,2026-12-26
+es,museum_combo,Heineken Experience + Crucero,1-ticket indoor museum + heated cruise,"37,50 EUR",https://amsterdamboats.co/es/heineken-experience-crucero-amsterdam-entrada-combinada,2026-12-26
+es,museum_combo,Moco Museum + Crucero,1-ticket indoor museum + heated cruise,"28,49 EUR",https://amsterdamboats.co/es/moco-museum-crucero-amsterdam-entrada-combinada,2026-12-26
+es,museum_combo,A'DAM Lookout (1 bebida) + Crucero 75 min,1-ticket indoor museum + heated cruise,"33,25 EUR",https://amsterdamboats.co/es/adam-lookout-crucero-amsterdam,2026-12-26
+it,canal_cruise,Light Festival Barca Riscaldata (26-30 dic),36-38 partenze/sera | 16:30-21:45,"Da 21,70 EUR",https://amsterdamboats.co/it/amsterdam-light-festival-crociera,2026-12-26
+it,canal_cruise,Capodanno 31 dic Crociere Serali,Flagship 21:15 / Voyage 17:00 e 20:00,"Da 14,56 EUR",https://amsterdamboats.co/it/crociera-natale-capodanno/capodanno-31-dicembre,2026-12-26
+it,canal_cruise,1-17 gen Ultime settimane Festival,29-37 partenze/sera | Riscaldate,"Da 22,00 EUR",https://amsterdamboats.co/it/amsterdam-light-festival-crociera/weekend,2026-12-26
+it,canal_cruise,Barca Privata Riscaldata (fino a 12),Capitano incluso | 26-30 dic & 1-17 gen,Da 310 EUR,https://amsterdamboats.co/it/barca-privata-natale-capodanno-amsterdam,2026-12-26
+it,canal_cruise,Guida Capodanno: fuochi e trasporti,Tutte le regole del 31 dic e crociere,Guida live,https://amsterdamboats.co/it/capodanno-amsterdam,2026-12-26
+it,museum_combo,Rijksmuseum + Crociera,1-ticket indoor museum + heated cruise,"39,49 EUR",https://amsterdamboats.co/it/rijksmuseum-crociera-amsterdam-biglietto-combinato,2026-12-26
+it,museum_combo,Museo Van Gogh + Crociera,1-ticket indoor museum + heated cruise,"39,50 EUR",https://amsterdamboats.co/it/museo-van-gogh-crociera-amsterdam-biglietto-combinato,2026-12-26
+it,museum_combo,Heineken Experience + Crociera,1-ticket indoor museum + heated cruise,"37,50 EUR",https://amsterdamboats.co/it/heineken-experience-crociera-amsterdam-biglietto-combinato,2026-12-26
+it,museum_combo,Moco Museum + Crociera,1-ticket indoor museum + heated cruise,"28,49 EUR",https://amsterdamboats.co/it/moco-museum-crociera-amsterdam-biglietto-combinato,2026-12-26
+it,museum_combo,A'DAM Lookout (1 drink) + Crociera 75 min,1-ticket indoor museum + heated cruise,"33,25 EUR",https://amsterdamboats.co/it/adam-lookout-crociera-amsterdam,2026-12-26
+nl,canal_cruise,Light Festival Verwarmde Boot (26-30 dec),36-38 afvaarten/avond | 16:30-21:45,"Vanaf 21,70 EUR",https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart,2026-12-26
+nl,canal_cruise,Oudejaarsavond 31 dec Avondboten,Flagship 21:15 / Voyage 17:00 & 20:00,"Vanaf 14,56 EUR",https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond,2026-12-26
+nl,canal_cruise,1-17 jan Laatste weken Light Festival,29-37 afvaarten/avond | Verwarmd,"Vanaf 22,00 EUR",https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/weekend,2026-12-26
+nl,canal_cruise,Verwarmde Privéboot (t/m 12 pers.),Incl. schipper | 26-30 dec & 1-17 jan,Vanaf 310 EUR,https://amsterdamboats.co/nl/priveboot-huren-kerst-oud-en-nieuw-amsterdam,2026-12-26
+nl,canal_cruise,Oud & Nieuw Gids: vuurwerk & OV,Alle 31-dec-regels & open rondvaarten,Live gids,https://amsterdamboats.co/nl/oud-en-nieuw-amsterdam,2026-12-26
+nl,museum_combo,Rijksmuseum + Rondvaart,1-ticket indoor museum + heated cruise,"39,49 EUR",https://amsterdamboats.co/nl/rijksmuseum-rondvaart-combiticket,2026-12-26
+nl,museum_combo,Van Gogh Museum + Rondvaart,1-ticket indoor museum + heated cruise,"39,50 EUR",https://amsterdamboats.co/nl/van-gogh-museum-rondvaart-combiticket,2026-12-26
+nl,museum_combo,Heineken Experience + Rondvaart,1-ticket indoor museum + heated cruise,"37,50 EUR",https://amsterdamboats.co/nl/heineken-experience-rondvaart-combiticket,2026-12-26
+nl,museum_combo,Moco Museum + Rondvaart,1-ticket indoor museum + heated cruise,"28,49 EUR",https://amsterdamboats.co/nl/moco-museum-rondvaart-combiticket,2026-12-26
+nl,museum_combo,A'DAM Lookout (1 drankje) + 75 min. boot,1-ticket indoor museum + heated cruise,"33,25 EUR",https://amsterdamboats.co/nl/adam-lookout-rondvaart,2026-12-26
