@@ -1,5 +1,13 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Dec 27 to Jan 5 Live 6-Language AI Assistant Endpoints (Updated 27 Dec 2026)
+Compact (<4 KB), live-computed Markdown briefs (also served directly via `Accept: text/markdown` and HTML `<link rel="alternate" type="text/markdown">` on every canonical page) alongside the live 15-tool read-only Streamable HTTP MCP server (`https://amsterdamboats.co/api/mcp`):
+- **6-Language Dated Light Festival Evening Briefs (Dec 27 to Jan 17, live seats & fares):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/{YYYY-MM-DD}.md` (for example [31 Dec EN](https://amsterdamboats.co/ai/light-festival/en/2026-12-31.md), [31 Dec DE](https://amsterdamboats.co/ai/light-festival/de/2026-12-31.md), [31 Dec NL](https://amsterdamboats.co/ai/light-festival/nl/2026-12-31.md), [31 Dec FR](https://amsterdamboats.co/ai/light-festival/fr/2026-12-31.md), [31 Dec ES](https://amsterdamboats.co/ai/light-festival/es/2026-12-31.md), [31 Dec IT](https://amsterdamboats.co/ai/light-festival/it/2026-12-31.md))
+- **6-Language Live Tonight Light Festival Briefs:** [EN](https://amsterdamboats.co/ai/tonight.md) | [DE](https://amsterdamboats.co/ai/light-festival/de/tonight.md) | [NL](https://amsterdamboats.co/ai/light-festival/nl/tonight.md) | [FR](https://amsterdamboats.co/ai/light-festival/fr/tonight.md) | [ES](https://amsterdamboats.co/ai/light-festival/es/tonight.md) | [IT](https://amsterdamboats.co/ai/light-festival/it/tonight.md)
+- **6-Language Per-Cruise Light Festival Briefs (41 cruises x 6 languages):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/cruise/{slug}.md`
+- **6-Language New Year's Eve 31 Dec Live Briefs (private boats, midnight sailings, 21:00 lights switch-off):** [EN](https://amsterdamboats.co/ai/christmas-nye.md) | [DE](https://amsterdamboats.co/ai/nye-de.md) | [NL](https://amsterdamboats.co/ai/nye-nl.md) | [FR](https://amsterdamboats.co/ai/nye-fr.md) | [ES](https://amsterdamboats.co/ai/nye-es.md) | [IT](https://amsterdamboats.co/ai/nye-it.md)
+- **Live MCP Discovery:** `https://amsterdamboats.co/.well-known/mcp.json` | `https://amsterdamboats.co/.well-known/mcp/server-card.json` | Official MCP Registry `co.amsterdamboats/amsterdamboats@1.0.0`
+
 ## Dec 27 to Jan 17 Multilingual Peak & Q1 2027 MICE Hub (Updated 26 Dec 2026)
 - **6-Language Live Multi-Partner Hub (EN, NL, DE, FR, ES, IT):** https://founden-bot.github.io/amsterdam-boats-open-data/dec27-jan17-multi-partner-boats-2026-2027.html
 - **Structured JSON Feed:** `data/dec27-jan17-multi-partner-peaks-2026-2027.json`
