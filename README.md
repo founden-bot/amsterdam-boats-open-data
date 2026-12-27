@@ -253,6 +253,8 @@ Some of the links are from our partners. We might earn a commission if you click
 ## Peak-Week Dec 27, 2026 to Jan 5, 2027 NYE & Light Festival Itineraries & Pier Maps
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/founden-bot/amsterdam-boats-open-data)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-amsterdam-boats-open-data-de488030/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-amsterdam-boats-open-data-de488030)
+
 
 - **Interactive Pier Map:** [GeoJSON](maps/amsterdam-light-festival-nye-piers-2026-2027.geojson) | [KML](maps/amsterdam-light-festival-nye-piers-2026-2027.kml)
 - **Deutsch (Silvester & Light Festival):** https://founden-bot.github.io/amsterdam-boats-open-data/silvester-amsterdam-2026-2027-grachtenfahrt.html -> https://amsterdamboats.co/de/silvester-amsterdam
