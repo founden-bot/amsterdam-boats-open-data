@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "name": "Amsterdam Light Festival & NYE Boat Departure Piers (Dec 27, 2026 - Jan 5, 2027)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prins Hendrikkade 33A Pier (Amsterdam Centraal)",
+        "walk_from_centraal_min": 2,
+        "heated_cruises": "EUR 26.50 - EUR 42 (75 min)",
+        "languages": "EN, DE, NL, FR, ES, IT",
+        "de_silvester_url": "https://amsterdamboats.co/de/silvester-amsterdam",
+        "en_tonight_url": "https://amsterdamboats.co/light-festival/tonight",
+        "nl_nye_url": "https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart",
+        "fr_nye_url": "https://amsterdamboats.co/fr/croisiere-noel-nouvel-an",
+        "route_map_url": "https://amsterdamboats.co/light-festival/route"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.89717,
+          52.37764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Damrak Piers 4, 5 & 6 (Central Station)",
+        "walk_from_centraal_min": 3,
+        "heated_cruises": "Frequent heated saloon departures 17:00 to 21:30 CET",
+        "en_url": "https://amsterdamboats.co/canal-cruise-departure-points",
+        "de_url": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt/heute-abend"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8961,
+          52.3769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stationsplein 30 / Centraal West Piers",
+        "walk_from_centraal_min": 2,
+        "heated_cruises": "Heated electric saloon & smoke-friendly departures",
+        "en_url": "https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8988,
+          52.3782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stadhouderskade / Rijksmuseum Pier",
+        "walk_from_centraal_min": 20,
+        "heated_cruises": "Museum Quarter Light Festival & heated evening departures",
+        "en_url": "https://amsterdamboats.co/light-festival/tonight",
+        "de_url": "https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8852,
+          52.3612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anne Frank House / Westerkerk Pier (Prinsengracht)",
+        "walk_from_centraal_min": 15,
+        "heated_cruises": "Small-group heated boats & Jordaan departures",
+        "en_url": "https://amsterdamboats.co/light-festival/route",
+        "fr_url": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/ce-soir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8839,
+          52.3752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amstel / Magere Brug & Hermitage (Water Route Highlight)",
+        "note": "Core Amsterdam Light Festival Edition 15 water installation zone (lights 17:00-22:00 Sun-Thu, 17:00-23:00 Fri-Sat; off Dec 31 evening)",
+        "private_charter_url": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
+        "nl_nieuwjaarsborrel_url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9022,
+          52.3636
+        ]
+      }
+    }
+  ]
+}
