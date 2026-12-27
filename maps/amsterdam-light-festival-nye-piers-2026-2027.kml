@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Amsterdam Light Festival &amp; NYE Boat Departure Piers (Dec 27, 2026 - Jan 5, 2027)</name>
+  <description>Verified heated boat cruise boarding piers compiled by AmsterdamBoats.co. Live heated seats: https://amsterdamboats.co/light-festival/tonight | DE Silvester: https://amsterdamboats.co/de/silvester-amsterdam</description>
+  <Placemark><name>Prins Hendrikkade 33A Pier (Centraal)</name><description>2 min walk from Amsterdam Centraal. Live seats: https://amsterdamboats.co/light-festival/tonight | DE Silvester: https://amsterdamboats.co/de/silvester-amsterdam</description><Point><coordinates>4.89717,52.37764,0</coordinates></Point></Placemark>
+  <Placemark><name>Damrak Piers 4, 5 &amp; 6</name><description>3 min walk from Centraal. Pier guide: https://amsterdamboats.co/canal-cruise-departure-points</description><Point><coordinates>4.8961,52.3769,0</coordinates></Point></Placemark>
+  <Placemark><name>Stationsplein 30 Pier</name><description>NYE Dec 31 cruises: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve</description><Point><coordinates>4.8988,52.3782,0</coordinates></Point></Placemark>
+  <Placemark><name>Stadhouderskade / Rijksmuseum Pier</name><description>Museum Quarter departures: https://amsterdamboats.co/light-festival/route</description><Point><coordinates>4.8852,52.3612,0</coordinates></Point></Placemark>
+  <Placemark><name>Anne Frank House / Westerkerk Pier</name><description>Jordaan departures: https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/ce-soir</description><Point><coordinates>4.8839,52.3752,0</coordinates></Point></Placemark>
+  <Placemark><name>Amstel / Magere Brug Light Festival Zone</name><description>Festival artworks 17:00-22:00 CET (off Dec 31 evening). Private heated charters: https://amsterdamboats.co/best-private-boat-charter-amsterdam</description><Point><coordinates>4.9022,52.3636,0</coordinates></Point></Placemark>
+</Document>
+</kml>
