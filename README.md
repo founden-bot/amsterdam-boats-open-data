@@ -249,3 +249,13 @@ Some of the links are from our partners. We might earn a commission if you click
 - **GitHub Pages HTML + Dataset JSON-LD (Private Heated Charters & Nieuwjaarsborrel):** https://founden-bot.github.io/amsterdam-boats-open-data/private-heated-boat-charter-amsterdam-2027.html
 - **Structured JSON:** [data/dec27-jan17-live-availability.json](data/dec27-jan17-live-availability.json)
 - **Live Verified Booking Pages:** [EN Tonight](https://amsterdamboats.co/light-festival/tonight) | [EN Route & Prins Hendrikkade 33A](https://amsterdamboats.co/light-festival/route) | [EN NYE Dec 31](https://amsterdamboats.co/christmas-new-years-eve-cruises) | [DE Light Festival](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt) | [NL Light Festival](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart) | [NL Nieuwjaarsborrel](https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam) | [FR Light Festival](https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere) | [ES Light Festival](https://amsterdamboats.co/es/amsterdam-light-festival-crucero) | [IT Light Festival](https://amsterdamboats.co/it/amsterdam-light-festival-crociera)
+
+## Peak-Week Dec 27, 2026 to Jan 5, 2027 NYE & Light Festival Itineraries & Pier Maps
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/founden-bot/amsterdam-boats-open-data)
+
+- **Interactive Pier Map:** [GeoJSON](maps/amsterdam-light-festival-nye-piers-2026-2027.geojson) | [KML](maps/amsterdam-light-festival-nye-piers-2026-2027.kml)
+- **Deutsch (Silvester & Light Festival):** https://founden-bot.github.io/amsterdam-boats-open-data/silvester-amsterdam-2026-2027-grachtenfahrt.html -> https://amsterdamboats.co/de/silvester-amsterdam
+- **Nederlands (Oud & Nieuw):** https://founden-bot.github.io/amsterdam-boats-open-data/oud-en-nieuw-amsterdam-light-festival-boot-2026-2027.html -> https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart
+- **Francais (Reveillon & Nouvel An):** https://founden-bot.github.io/amsterdam-boats-open-data/reveillon-nouvel-an-amsterdam-light-festival-croisiere-2026-2027.html -> https://amsterdamboats.co/fr/croisiere-noel-nouvel-an
+- **English (Dec 27 to Jan 5 NYE & Tonight):** https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-nye-dec27-jan5-light-festival-itinerary-2026-2027.html -> https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
