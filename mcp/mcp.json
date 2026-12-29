@@ -2,7 +2,13 @@
   "name": "amsterdamboats",
   "version": "1.0.0",
   "description": "Live Amsterdam Light Festival canal cruises, heated private salon-boat charters (2 to 600 guests), pier-by-pier departure schedules, Christmas/NYE midnight sailings, museum + transfer bundles, and Spring 2027 King's Day & Keukenhof boat combos.",
-  "protocolVersion": "2025-03-26",
+  "protocolVersion": "2026-07-28",
+  "supportedVersions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26"
+  ],
   "transport": {
     "type": "streamable-http",
     "url": "https://amsterdamboats.co/api/mcp"
@@ -33,6 +39,14 @@
     "ai_brief_cruise_port": "https://amsterdamboats.co/ai/cruise-port.md",
     "ai_brief_operator_template": "https://amsterdamboats.co/ai/boats/{slug}.md",
     "ai_brief_cruise_template": "https://amsterdamboats.co/ai/cruises/{cruise}.md",
+    "ai_brief_festival_evening_template": "https://amsterdamboats.co/ai/light-festival/{lang}/{YYYY-MM-DD}.md",
+    "ai_brief_festival_tonight_template": "https://amsterdamboats.co/ai/light-festival/{lang}/tonight.md",
+    "ai_brief_festival_cruise_template": "https://amsterdamboats.co/ai/light-festival/{lang}/cruise/{slug}.md",
+    "ai_brief_nye_de": "https://amsterdamboats.co/ai/nye-de.md",
+    "ai_brief_nye_nl": "https://amsterdamboats.co/ai/nye-nl.md",
+    "ai_brief_nye_fr": "https://amsterdamboats.co/ai/nye-fr.md",
+    "ai_brief_nye_es": "https://amsterdamboats.co/ai/nye-es.md",
+    "ai_brief_nye_it": "https://amsterdamboats.co/ai/nye-it.md",
     "ai_brief_de": "https://amsterdamboats.co/ai/de-grachtenfahrt.md",
     "ai_brief_nl": "https://amsterdamboats.co/ai/nl-rondvaart.md",
     "ai_brief_fr": "https://amsterdamboats.co/ai/fr-croisiere.md",
@@ -48,6 +62,7 @@
     "ai_brief_winter_final_weeks_de": "https://amsterdamboats.co/ai/winter-final-weeks-de.md",
     "ai_brief_winter_final_weeks_fr": "https://amsterdamboats.co/ai/winter-final-weeks-fr.md",
     "ai_brief_winter_final_weeks_es": "https://amsterdamboats.co/ai/winter-final-weeks-es.md",
+    "ai_brief_nieuwjaarsborrel": "https://amsterdamboats.co/ai/nieuwjaarsborrel.md",
     "matcher": "https://amsterdamboats.co/matcher",
     "group_quote": "https://amsterdamboats.co/tools/group-quote",
     "cruise_finder": "https://amsterdamboats.co/tools/cruise-finder",
@@ -65,6 +80,7 @@
     "combo_tickets_hub": "https://amsterdamboats.co/canal-cruise-combo-tickets"
   },
   "tools": [
+    "plan_amsterdam_day",
     "search_light_festival_cruises",
     "find_private_charter",
     "get_pier_departures",

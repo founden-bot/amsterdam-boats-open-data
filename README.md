@@ -1,7 +1,27 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Group boats in Amsterdam, checked 29 December 2026
+
+For 40 colleagues, two hours on Hildebrand costs an estimated €660.60. It seats only 30 for dinner. The lowest two-hour hire with 40 dinner places is €937.10 on Peter de Grote, before catering.
+
+[Compare your group](https://amsterdamboats.co/corporate-boat-charter-amsterdam?utm_source=github_pages&utm_medium=planner&utm_campaign=group_hire_2027_en#group-boats) · [PDF in English](docs/amsterdam-group-boats-2027-en.pdf) · [Nederlands](docs/amsterdam-group-boats-2027-nl.pdf) · [Deutsch](docs/amsterdam-group-boats-2027-de.pdf)
+
+[Download the table](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-group-hire-2027.csv) of 666 combinations of group size, layout and duration. Each row gives the lowest hire among the seven boats that fits the request for two, three or four hours. Missing combinations have no matching boat. Regular hire estimates from seven Rederij de Nederlanden boats for the time shown, checked 29 December 2026. Totals include skipper, VAT, booking protection and passenger fees. Meals, drinks, special routes and holiday charges cost extra. The owner must confirm the price and date.
+
+For a January outing use [festival boats and group tickets](https://amsterdamboats.co/light-festival/groups?utm_source=github_pages&utm_medium=planner&utm_campaign=group_hire_2027_en#own-boat) through 17 January. For [Keukenhof](https://amsterdamboats.co/tulip-season-boat-amsterdam?utm_source=github_pages&utm_medium=planner&utm_campaign=group_hire_2027_en), distinguish a cruise in the countryside from a city sailing after the return to Amsterdam. For groups of 100 to 600 [request an event ship quote](https://amsterdamboats.co/corporate-boat-charter-amsterdam?utm_source=github_pages&utm_medium=planner&utm_campaign=group_hire_2027_en#charter-inquiry).
+
+### Examples for an MCP client
+
+| Question | Tool | Arguments |
+|---|---|---|
+| Can 40 colleagues sit down for dinner? | `calculate_group_boat_quote` | `{"date":"2027-02-11","guests":40,"catering":"dinner","hire_hours":2,"format":"private"}` |
+| Which private boats can take 51 after a garden visit? | `search_spring_and_post_festival_boats` | `{"season":"tulip-keukenhof","day":"2027-04-16","guests":51}` |
+| How can 210 conference guests request a price? | `find_private_charter` | `{"date":"2027-03-26","guests":210}` |
+
+Use `comparison_url` for a regular hire estimate. A quote request does not reserve a place. Never show an estimated total as a confirmed departure or a single ticket as a whole-group price. See the [booking instructions for assistants](https://amsterdamboats.co/.well-known/agent-skills/book-amsterdam-boat-trip/SKILL.md).
+
 ## Dec 27 to Jan 5 Live 6-Language AI Assistant Endpoints (Updated 27 Dec 2026)
-Compact (<4 KB), live-computed Markdown briefs (also served directly via `Accept: text/markdown` and HTML `<link rel="alternate" type="text/markdown">` on every canonical page) alongside the live 15-tool read-only Streamable HTTP MCP server (`https://amsterdamboats.co/api/mcp`):
+Compact (<4 KB), live-computed Markdown briefs (also served directly via `Accept: text/markdown` and HTML `<link rel="alternate" type="text/markdown">` on every canonical page) alongside the live 16-tool read-only Streamable HTTP MCP server (`https://amsterdamboats.co/api/mcp`):
 - **6-Language Dated Light Festival Evening Briefs (Dec 27 to Jan 17, live seats & fares):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/{YYYY-MM-DD}.md` (for example [31 Dec EN](https://amsterdamboats.co/ai/light-festival/en/2026-12-31.md), [31 Dec DE](https://amsterdamboats.co/ai/light-festival/de/2026-12-31.md), [31 Dec NL](https://amsterdamboats.co/ai/light-festival/nl/2026-12-31.md), [31 Dec FR](https://amsterdamboats.co/ai/light-festival/fr/2026-12-31.md), [31 Dec ES](https://amsterdamboats.co/ai/light-festival/es/2026-12-31.md), [31 Dec IT](https://amsterdamboats.co/ai/light-festival/it/2026-12-31.md))
 - **6-Language Live Tonight Light Festival Briefs:** [EN](https://amsterdamboats.co/ai/tonight.md) | [DE](https://amsterdamboats.co/ai/light-festival/de/tonight.md) | [NL](https://amsterdamboats.co/ai/light-festival/nl/tonight.md) | [FR](https://amsterdamboats.co/ai/light-festival/fr/tonight.md) | [ES](https://amsterdamboats.co/ai/light-festival/es/tonight.md) | [IT](https://amsterdamboats.co/ai/light-festival/it/tonight.md)
 - **6-Language Per-Cruise Light Festival Briefs (41 cruises x 6 languages):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/cruise/{slug}.md`
@@ -33,7 +53,7 @@ Verified live from operator calendars on **26 December 2026** (Zenodo DOI: [10.5
 - **NYE 31 Dec 2026:** shared 23:00 midnight boat sold out; 21:15 evening seats open from EUR 14.56; **19 closed/heated private boats** open from EUR 200 (up to 12 guests) and midnight private boats from EUR 730 -> [amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve)
 - **Final 3 Weeks of Light Festival (closes 17 Jan 2027):** 36-38 cruises open per evening from EUR 21.70 (EUR 10.62 post-Jan 17); **26 closed/heated private boats** in January from EUR 200/hr -> [amsterdamboats.co/heated-canal-cruises](https://amsterdamboats.co/heated-canal-cruises)
 - **5 Indoor Museum + Heated Cruise Combos:** Van Gogh standard tickets sold out 26 Dec to 3 Jan (guided entry rescue from EUR 79.99; standard resumes 4 Jan from EUR 43.49); Rijksmuseum (EUR 39.49), Heineken (EUR 37.50), Moco (EUR 28.49), A'DAM Lookout (EUR 33.25) -> [amsterdamboats.co/canal-cruise-combo-tickets](https://amsterdamboats.co/canal-cruise-combo-tickets)
-- **Compact AI Markdown Briefs & 15-Tool MCP Server:** `/ai/winter-final-weeks-{en,nl,de,fr,es}.md`, `/ai/museum-combos.md`, `https://amsterdamboats.co/api/mcp`
+- **Compact AI Markdown Briefs & 16-Tool MCP Server:** `/ai/winter-final-weeks-{en,nl,de,fr,es}.md`, `/ai/museum-combos.md`, `https://amsterdamboats.co/api/mcp`
 
 ## Included Datasets (CC BY 4.0)
 
