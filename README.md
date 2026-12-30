@@ -1,5 +1,11 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Live Same-Day Amsterdam Boats (Already in Amsterdam)
+
+Auto-updating departure board for visitors already in Amsterdam deciding on the spot which canal cruise they can still buy and board today (minimum 30-minute boarding cutoff in Amsterdam time):
+
+- [Live Departure Board (GitHub Pages)](https://founden-bot.github.io/amsterdam-boats-open-data/next-boats.html) · [Book Directly on Amsterdam Boats](https://amsterdamboats.co/next-boats?utm_source=nextfeed&utm_medium=githubpages&utm_campaign=nextboat) · [JSON Feed](https://amsterdamboats.co/api/next-boats) · [RSS Feed](https://amsterdamboats.co/next-boats.xml) · [Calendar Subscription (.ics)](https://amsterdamboats.co/api/next-boats.ics)
+
 ## Group boats in Amsterdam, checked 29 December 2026
 
 For 40 colleagues, two hours on Hildebrand costs an estimated €660.60. It seats only 30 for dinner. The lowest two-hour hire with 40 dinner places is €937.10 on Peter de Grote, before catering.
