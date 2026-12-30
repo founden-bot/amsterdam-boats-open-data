@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Next Amsterdam Canal Boats Open Today (Live Board)</title>
+  <meta name="description" content="Already in Amsterdam? Live verified canal cruises you can still buy and board today, updated on Amsterdam time with 30-minute boarding cutoffs." />
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #111827; line-height: 1.5; }
+    main { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+    .eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #4b5563; margin: 0; }
+    h1 { font-size: 26px; line-height: 1.2; margin: 8px 0 10px; }
+    .lead { color: #374151; font-size: 15px; margin: 0 0 18px; }
+    .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .pill { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px; border: 1px solid #d1d5db; color: #111827; text-decoration: none; font-size: 13px; font-weight: 600; background: #ffffff; }
+    .pill-primary { background: #1a5fe0; border-color: #1a5fe0; color: #ffffff; }
+    ul { list-style: none; padding: 0; margin: 0; border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; }
+    li { padding: 14px 16px; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    li:last-child { border-bottom: 0; }
+    .time { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 13px; background: #f3f4f6; padding: 2px 9px; border-radius: 999px; display: inline-block; }
+    .meta { font-size: 12px; color: #4b5563; margin-top: 4px; }
+    .title { font-size: 15px; font-weight: 600; margin: 6px 0 0; }
+    .cta-col { text-align: right; flex-shrink: 0; }
+    .price { font-variant-numeric: tabular-nums; font-size: 16px; font-weight: 700; margin: 0 0 6px; }
+    .btn { display: inline-block; background: #1a5fe0; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 13px; padding: 8px 14px; border-radius: 999px; }
+    footer { margin-top: 22px; font-size: 12px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow" id="clock">Live Amsterdam Canal Departures</p>
+    <h1>Next Amsterdam boats you can still board</h1>
+    <p class="lead" id="summary">Loading verified departures still open to buy and board today (minimum 30-minute boarding cutoff in Amsterdam time)...</p>
+    <div class="bar">
+      <a class="pill pill-primary" href="https://amsterdamboats.co/next-boats?utm_source=nextfeed&utm_medium=githubpages&utm_campaign=nextboat">Open full live board &amp; book</a>
+      <a class="pill" href="https://amsterdamboats.co/api/next-boats.ics">Subscribe (.ics calendar)</a>
+      <a class="pill" href="https://amsterdamboats.co/next-boats.xml">RSS feed</a>
+      <a class="pill" href="https://amsterdamboats.co/next-boats/desk">Shop / tour desk QR card</a>
+    </div>
+    <ul id="list">
+      <li><span>Fetching live verified departures from amsterdamboats.co/api/next-boats...</span></li>
+    </ul>
+    <footer>
+      Live timetable feed powered by <a href="https://amsterdamboats.co/next-boats?utm_source=nextfeed&utm_medium=githubpages&utm_campaign=nextboat">Amsterdam Boats</a>. All departures enforce at least a 30-minute booking cutoff in Europe/Amsterdam time.
+    </footer>
+  </main>
+  <script>
+    const BOARD = "https://amsterdamboats.co/next-boats?utm_source=nextfeed&utm_medium=githubpages&utm_campaign=nextboat";
+    fetch("https://amsterdamboats.co/api/next-boats")
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(data => {
+        document.getElementById("clock").textContent = data.today + " · " + data.clock_cet + " Amsterdam time";
+        document.getElementById("summary").textContent = data.rolled_to_tomorrow
+          ? "Today's last booking cutoff has passed. Showing " + data.count + " verified departures open for " + data.showing_day + "."
+          : data.count + " verified cruises still open to buy and board today (" + data.showing_day + "), sorted soonest first.";
+        const ul = document.getElementById("list");
+        ul.innerHTML = "";
+        (data.departures || []).slice(0, 12).forEach(d => {
+          const li = document.createElement("li");
+          const left = document.createElement("div");
+          const t = document.createElement("span");
+          t.className = "time";
+          t.textContent = d.next_departure + " (book by " + d.book_by + ")";
+          const h = document.createElement("p");
+          h.className = "title";
+          h.textContent = d.operator + ": " + d.title;
+          const m = document.createElement("p");
+          m.className = "meta";
+          m.textContent = "Boards at " + d.pier + " · " + d.minutes + " min" + (d.boat ? " · " + d.boat : "");
+          left.append(t, h, m);
+          const right = document.createElement("div");
+          right.className = "cta-col";
+          const p = document.createElement("p");
+          p.className = "price";
+          p.textContent = "€" + Number(d.price_eur).toFixed(2);
+          const a = document.createElement("a");
+          a.className = "btn";
+          a.href = BOARD + "&utm_content=" + encodeURIComponent(d.id);
+          a.textContent = "Check & book";
+          right.append(p, a);
+          li.append(left, right);
+          ul.appendChild(li);
+        });
+      })
+      .catch(() => {
+        document.getElementById("summary").textContent = "Open the full live board on Amsterdam Boats to see departures still open right now.";
+      });
+  </script>
+</body>
+</html>
