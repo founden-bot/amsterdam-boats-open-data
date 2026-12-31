@@ -7,7 +7,7 @@
 - **Live keyless 15-tool MCP server:** `https://amsterdamboats.co/api/mcp` ([AI index `llms.txt`](https://amsterdamboats.co/llms.txt) · [full dossier `llms-full.txt`](https://amsterdamboats.co/llms-full.txt))
 - **Direct-partner heated private boats (verified fixed operator fares, 2 to 600 guests):**
   - **Off Course Amsterdam:** EUR 310 (up to 8) / EUR 315 (up to 12), 75 min heated electric saloon from Kloveniersburgwal 89 -> [Live details](https://amsterdamboats.co/boats/offcourse-amsterdam)
-  - **Prestige Boats Amsterdam:** Salon Boat Venice heated cabin up to 12 guests from Oudeschans 2, EUR 360 (2) / EUR 480 (8) / EUR 560 (12) through 17 Jan -> [Live calendar](https://amsterdamboats.co/boats/prestige-boats-amsterdam)
+  - **Prestige Boats Amsterdam:** Salon Boat Venice heated cabin up to 12 guests from Apollo Hotel Marina (Apollolaan 2), 120 min Light Festival EUR 565 (2) / EUR 655 (8) / EUR 715 (12) through 10 Jan (60 min private canal from EUR 301.70) -> [Live calendar](https://amsterdamboats.co/boats/prestige-boats-amsterdam)
   - **Private Holland Tours:** Private boat evening + Mercedes hotel chauffeur pickup & restaurant drop-off (Classic 1h private boat; Premium & Ultimate 1.5h covered heated salon boat; code `AMSBOATS`) -> [Compare & request quote](https://amsterdamboats.co/best-private-boat-charter-amsterdam)
   - **Amsterdam Boat Adventures:** Heated private canal & Light Festival boat up to 12 guests -> [Live FareHarbor calendar](https://amsterdamboats.co/boats/amsterdam-boat-adventures)
   - **Eivissa Events:** Heated private event ship for 100 to 600 guests (code `AMSTERDAMBOATS`) -> [Group details](https://amsterdamboats.co/corporate-boat-charter-amsterdam)
