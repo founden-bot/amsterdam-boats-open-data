@@ -2,7 +2,7 @@
   "dataset": "Amsterdam Light Festival Final 17 Nights (1-17 January 2027): Heated Shared Cruises & Direct Private Saloon Boats",
   "license": "CC BY 4.0",
   "source": "https://amsterdamboats.co",
-  "updated_at": "2026-12-31T21:45:00Z",
+  "updated_at": "2026-12-31T23:00:00Z",
   "festival_window": {
     "edition": 15,
     "start_date": "2026-11-26",
@@ -27,9 +27,9 @@
   "direct_private_heated_operators": [
     {
       "operator": "Off Course Amsterdam",
-      "vessel": "Heated enclosed electric saloon boats (Diana up to 8, Curacao up to 12)",
+      "vessel": "Covered, heated electric boats (Diana up to 8, Curaçao up to 12)",
       "boarding_pier": "Kloveniersburgwal 89, Amsterdam",
-      "duration_minutes": 75,
+      "duration_minutes": 90,
       "typical_evening_departures_cet": [
         "17:00",
         "19:00",
@@ -75,9 +75,11 @@
     },
     {
       "operator": "Amsterdam Boat Adventures",
-      "vessel": "Heated private canal and Light Festival boat (up to 12 guests)",
+      "vessel": "Electric boat with a rain canopy and heated cushions (up to 12 guests)",
       "booking_channel": "Direct FareHarbor operator calendar",
-      "operator_page": "https://amsterdamboats.co/boats/amsterdam-boat-adventures"
+      "operator_page": "https://amsterdamboats.co/boats/amsterdam-boat-adventures",
+      "valid_through": "2027-01-03",
+      "season_note": "No departures from 4 January; its calendar opens again in mid-March 2027."
     },
     {
       "operator": "Eivissa Events",
@@ -89,8 +91,8 @@
   "heated_shared_cruise_benchmarks_eur": {
     "standard_heated_75min_per_adult": "22.29 to 29.75",
     "heated_with_unlimited_drinks_per_adult": "26.75 to 39.50",
-    "heated_dinner_cruise_per_adult": "69.00 to 119.00",
-    "group_break_even_note": "For 6 to 12 adults comparing shared cruises with drinks (EUR 35 to 45 per person = EUR 210 to 540 total), a fixed-rate heated private boat (from EUR 310 to EUR 395 whole boat) often matches or beats individual tickets."
+    "heated_dinner_cruise_per_adult": "89.00 to 153.21",
+    "group_break_even_note": "Against unlimited-drinks tickets (about EUR 28 to 34 per adult), a EUR 310 to 315 heated private boat costs about EUR 39 per person with 8 people, EUR 32 with 10 and EUR 26 with 12. Below about 10 people, shared tickets cost less."
   },
   "live_multilingual_pages": {
     "en": {
