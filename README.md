@@ -6,10 +6,10 @@
 - **Structured CC BY 4.0 dataset (JSON):** [`data/jan1-17-2027-direct-private-and-heated-boats.json`](data/jan1-17-2027-direct-private-and-heated-boats.json)
 - **Live keyless 15-tool MCP server:** `https://amsterdamboats.co/api/mcp` ([AI index `llms.txt`](https://amsterdamboats.co/llms.txt) · [full dossier `llms-full.txt`](https://amsterdamboats.co/llms-full.txt))
 - **Direct-partner heated private boats (verified fixed operator fares, 2 to 600 guests):**
-  - **Off Course Amsterdam:** EUR 310 (up to 8) / EUR 315 (up to 12), 75 min heated electric saloon from Kloveniersburgwal 89 -> [Live details](https://amsterdamboats.co/boats/offcourse-amsterdam)
+  - **Off Course Amsterdam:** EUR 310 (up to 8) / EUR 315 (up to 12), 90 min on a covered, heated electric boat from Kloveniersburgwal 89 -> [Live details](https://amsterdamboats.co/boats/offcourse-amsterdam)
   - **Prestige Boats Amsterdam:** Salon Boat Venice heated cabin up to 12 guests from Apollo Hotel Marina (Apollolaan 2), 120 min Light Festival EUR 565 (2) / EUR 655 (8) / EUR 715 (12) through 10 Jan (60 min private canal from EUR 301.70) -> [Live calendar](https://amsterdamboats.co/boats/prestige-boats-amsterdam)
   - **Private Holland Tours:** Private boat evening + Mercedes hotel chauffeur pickup & restaurant drop-off (Classic 1h private boat; Premium & Ultimate 1.5h covered heated salon boat; code `AMSBOATS`) -> [Compare & request quote](https://amsterdamboats.co/best-private-boat-charter-amsterdam)
-  - **Amsterdam Boat Adventures:** Heated private canal & Light Festival boat up to 12 guests -> [Live FareHarbor calendar](https://amsterdamboats.co/boats/amsterdam-boat-adventures)
+  - **Amsterdam Boat Adventures:** private boat with rain canopy and heated cushions, up to 12 guests, to 3 January 2027 and again from mid-March -> [Live FareHarbor calendar](https://amsterdamboats.co/boats/amsterdam-boat-adventures)
   - **Eivissa Events:** Heated private event ship for 100 to 600 guests (code `AMSTERDAMBOATS`) -> [Group details](https://amsterdamboats.co/corporate-boat-charter-amsterdam)
 - **6-language private vs shared break-even calculator (2 to 8 adults):** [EN](https://amsterdamboats.co/private-boat-vs-canal-cruise-tickets) | [DE](https://amsterdamboats.co/de/privatboot-oder-einzeltickets-amsterdam) | [NL](https://amsterdamboats.co/nl/priveboot-of-losse-tickets-amsterdam) | [FR](https://amsterdamboats.co/fr/bateau-prive-ou-billets-amsterdam) | [ES](https://amsterdamboats.co/es/barco-privado-o-billetes-amsterdam) | [IT](https://amsterdamboats.co/it/barca-privata-o-biglietti-amsterdam)
 
@@ -295,7 +295,7 @@ Some of the links are from our partners. We might earn a commission if you click
 ## Live 6-Language European Winter Hub (GitHub Pages)
 
 - Hub: [Amsterdam Light Festival & NYE 2026-2027 (UK, DE, FR, ES, IT, NL)](https://founden-bot.github.io/amsterdam-boats-open-data/)
-- [UK / English](https://founden-bot.github.io/amsterdam-boats-open-data/uk.html) | [Deutsch (DE/AT/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/de.html) | [Francais (FR/BE/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/fr.html) | [Espanol (ES)](https://founden-bot.github.io/amsterdam-boats-open-data/es.html) | [Italiano (IT)](https://founden-bot.github.io/amsterdam-boats-open-data/it.html) | [Nederlands (NL/BE)](https://founden-bot.github.io/amsterdam-boats-open-data/nl.html)
+- [UK / English](https://founden-bot.github.io/amsterdam-boats-open-data/uk.html) | [Deutsch (DE/AT/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/de.html) | [Français (FR/BE/CH)](https://founden-bot.github.io/amsterdam-boats-open-data/fr.html) | [Español (ES)](https://founden-bot.github.io/amsterdam-boats-open-data/es.html) | [Italiano (IT)](https://founden-bot.github.io/amsterdam-boats-open-data/it.html) | [Nederlands (NL/BE)](https://founden-bot.github.io/amsterdam-boats-open-data/nl.html)
 - [ES Guide: Nochevieja 2026, Reyes & Light Festival Final Weeks](./guides/nochevieja-y-barco-empresa-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/es/nochevieja-amsterdam
 - [IT Guide: Capodanno 2026, Epifania & Light Festival Final Weeks](./guides/capodanno-e-barca-privata-amsterdam-2026-2027.md) -> Live finder: https://amsterdamboats.co/it/capodanno-amsterdam
 
@@ -330,5 +330,5 @@ Some of the links are from our partners. We might earn a commission if you click
 - **Interactive Pier Map:** [GeoJSON](maps/amsterdam-light-festival-nye-piers-2026-2027.geojson) | [KML](maps/amsterdam-light-festival-nye-piers-2026-2027.kml)
 - **Deutsch (Silvester & Light Festival):** https://founden-bot.github.io/amsterdam-boats-open-data/silvester-amsterdam-2026-2027-grachtenfahrt.html -> https://amsterdamboats.co/de/silvester-amsterdam
 - **Nederlands (Oud & Nieuw):** https://founden-bot.github.io/amsterdam-boats-open-data/oud-en-nieuw-amsterdam-light-festival-boot-2026-2027.html -> https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart
-- **Francais (Reveillon & Nouvel An):** https://founden-bot.github.io/amsterdam-boats-open-data/reveillon-nouvel-an-amsterdam-light-festival-croisiere-2026-2027.html -> https://amsterdamboats.co/fr/croisiere-noel-nouvel-an
+- **Français (Réveillon et Nouvel An) :** https://founden-bot.github.io/amsterdam-boats-open-data/reveillon-nouvel-an-amsterdam-light-festival-croisiere-2026-2027.html -> https://amsterdamboats.co/fr/croisiere-noel-nouvel-an
 - **English (Dec 27 to Jan 5 NYE & Tonight):** https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-nye-dec27-jan5-light-festival-itinerary-2026-2027.html -> https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
