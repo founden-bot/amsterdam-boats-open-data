@@ -1,5 +1,18 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Jan 1 to 17, 2027: Heated Canal Cruises & Direct Private Saloon Boats (Final 17 Nights of Amsterdam Light Festival)
+
+- **6-language comparison page (HTML):** [Jan 1 to 17 Direct Private & Heated Boats (EN/DE/NL/FR/ES/IT)](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-direct-private-heated-boats.html)
+- **Structured CC BY 4.0 dataset (JSON):** [`data/jan1-17-2027-direct-private-and-heated-boats.json`](data/jan1-17-2027-direct-private-and-heated-boats.json)
+- **Live keyless 15-tool MCP server:** `https://amsterdamboats.co/api/mcp` ([AI index `llms.txt`](https://amsterdamboats.co/llms.txt) · [full dossier `llms-full.txt`](https://amsterdamboats.co/llms-full.txt))
+- **Direct-partner heated private boats (verified fixed operator fares, 2 to 600 guests):**
+  - **Off Course Amsterdam:** EUR 310 (up to 8) / EUR 315 (up to 12), 75 min heated electric saloon from Kloveniersburgwal 89 -> [Live details](https://amsterdamboats.co/boats/offcourse-amsterdam)
+  - **Prestige Boats Amsterdam:** Salon Boat Venice heated cabin up to 12 guests from Oudeschans 2, EUR 360 (2) / EUR 480 (8) / EUR 560 (12) through 17 Jan -> [Live calendar](https://amsterdamboats.co/boats/prestige-boats-amsterdam)
+  - **Private Holland Tours:** Private boat evening + Mercedes hotel chauffeur pickup & restaurant drop-off (Classic 1h private boat; Premium & Ultimate 1.5h covered heated salon boat; code `AMSBOATS`) -> [Compare & request quote](https://amsterdamboats.co/best-private-boat-charter-amsterdam)
+  - **Amsterdam Boat Adventures:** Heated private canal & Light Festival boat up to 12 guests -> [Live FareHarbor calendar](https://amsterdamboats.co/boats/amsterdam-boat-adventures)
+  - **Eivissa Events:** Heated private event ship for 100 to 600 guests (code `AMSTERDAMBOATS`) -> [Group details](https://amsterdamboats.co/corporate-boat-charter-amsterdam)
+- **6-language private vs shared break-even calculator (2 to 8 adults):** [EN](https://amsterdamboats.co/private-boat-vs-canal-cruise-tickets) | [DE](https://amsterdamboats.co/de/privatboot-oder-einzeltickets-amsterdam) | [NL](https://amsterdamboats.co/nl/priveboot-of-losse-tickets-amsterdam) | [FR](https://amsterdamboats.co/fr/bateau-prive-ou-billets-amsterdam) | [ES](https://amsterdamboats.co/es/barco-privado-o-billetes-amsterdam) | [IT](https://amsterdamboats.co/it/barca-privata-o-biglietti-amsterdam)
+
 ## Amsterdam Light Festival by boat through 17 January 2027
 
 **Departures, boarding points and group prices for 1 to 17 January**
