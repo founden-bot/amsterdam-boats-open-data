@@ -1,0 +1,22 @@
+{
+  "name": "amsterdam-boats",
+  "version": "1.0.0",
+  "description": "Keyless read-only MCP server with 16 live tools comparing Amsterdam canal cruises, Light Festival sailings, heated private boat charters (2-600 guests), pier schedules, and museum + cruise combos with live EUR fares and direct booking links.",
+  "author": {
+    "name": "O-mega Enterprise, Inc.",
+    "email": "hello@amsterdamboats.co"
+  },
+  "homepage": "https://amsterdamboats.co",
+  "repository": "https://github.com/founden-bot/amsterdam-boats-open-data",
+  "license": "MIT",
+  "keywords": [
+    "amsterdam",
+    "canal-cruise",
+    "travel",
+    "boat-charter",
+    "amsterdam-light-festival",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
