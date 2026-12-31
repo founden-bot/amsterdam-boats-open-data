@@ -1,0 +1,134 @@
+{
+  "dataset": "Amsterdam Light Festival Final 17 Nights (1-17 January 2027): Heated Shared Cruises & Direct Private Saloon Boats",
+  "license": "CC BY 4.0",
+  "source": "https://amsterdamboats.co",
+  "updated_at": "2026-12-31T21:45:00Z",
+  "festival_window": {
+    "edition": 15,
+    "start_date": "2026-11-26",
+    "end_date": "2027-01-17",
+    "january_lighting_hours_cet": "16:30 to 23:00 daily",
+    "artworks_count": 19,
+    "typical_january_evening_temp_c": "2 to 6 C (heated enclosed cabin strongly recommended)"
+  },
+  "ai_and_agent_endpoints": {
+    "mcp_server": "https://amsterdamboats.co/api/mcp",
+    "mcp_manifest": "https://amsterdamboats.co/.well-known/mcp.json",
+    "llms_index": "https://amsterdamboats.co/llms.txt",
+    "llms_full": "https://amsterdamboats.co/llms-full.txt",
+    "markdown_briefs": {
+      "private_boats": "https://amsterdamboats.co/ai/private-boats.md",
+      "heated_boats": "https://amsterdamboats.co/ai/heated-boats.md",
+      "light_festival_evening_template": "https://amsterdamboats.co/ai/light-festival/{lang}/{YYYY-MM-DD}.md",
+      "light_festival_groups_template": "https://amsterdamboats.co/ai/light-festival/{lang}/groups.md",
+      "light_festival_weekend": "https://amsterdamboats.co/ai/light-festival-weekend.md"
+    }
+  },
+  "direct_private_heated_operators": [
+    {
+      "operator": "Off Course Amsterdam",
+      "vessel": "Heated enclosed electric saloon boats (Diana up to 8, Curacao up to 12)",
+      "boarding_pier": "Kloveniersburgwal 89, Amsterdam",
+      "duration_minutes": 75,
+      "typical_evening_departures_cet": [
+        "17:00",
+        "19:00",
+        "20:45",
+        "21:00"
+      ],
+      "whole_boat_eur": {
+        "up_to_8_guests": 310,
+        "up_to_12_guests": 315
+      },
+      "per_person_at_8_guests_eur": 38.75,
+      "per_person_at_12_guests_eur": 26.25,
+      "operator_page": "https://amsterdamboats.co/boats/offcourse-amsterdam",
+      "comparison_page": "https://amsterdamboats.co/light-festival/private-boats"
+    },
+    {
+      "operator": "Prestige Boats Amsterdam (Marina Service Amsterdam)",
+      "vessel": "Heated cabin Salon Boat Venice (up to 12 guests)",
+      "boarding_pier": "Oudeschans 2, Amsterdam",
+      "duration_minutes": 75,
+      "valid_through": "2027-01-17",
+      "whole_boat_eur": {
+        "2_guests": 360,
+        "8_guests": 480,
+        "12_guests": 560
+      },
+      "operator_page": "https://amsterdamboats.co/boats/prestige-boats-amsterdam",
+      "comparison_page": "https://amsterdamboats.co/light-festival/private-boats"
+    },
+    {
+      "operator": "Private Holland Tours",
+      "experience": "Amsterdam Private Canal Evening (hotel Mercedes chauffeur pickup, private boat with skipper, restaurant drop-off)",
+      "tiers": "Classic: 1 hour on a private canal boat. Premium and Ultimate: 1.5 hours on a covered, heated salon boat. Up to 4 guests in Mercedes E-Class or S-Class; 5+ guests in Mercedes V-Class and larger boat.",
+      "light_festival_route": "Official Light Festival route requestable through 17 January 2027 (boat, date and route confirmed in writing before payment).",
+      "partner_code": "AMSBOATS",
+      "pricing": "Fixed whole-group quote on request (same price as booking direct)",
+      "comparison_page": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    {
+      "operator": "Amsterdam Boat Adventures",
+      "vessel": "Heated private canal and Light Festival boat (up to 12 guests)",
+      "booking_channel": "Direct FareHarbor operator calendar",
+      "operator_page": "https://amsterdamboats.co/boats/amsterdam-boat-adventures"
+    },
+    {
+      "operator": "Eivissa Events",
+      "vessel": "Private heated event and reception ship (100 to 600 guests)",
+      "partner_code": "AMSTERDAMBOATS",
+      "comparison_page": "https://amsterdamboats.co/corporate-boat-charter-amsterdam"
+    }
+  ],
+  "heated_shared_cruise_benchmarks_eur": {
+    "standard_heated_75min_per_adult": "22.29 to 29.75",
+    "heated_with_unlimited_drinks_per_adult": "26.75 to 39.50",
+    "heated_dinner_cruise_per_adult": "69.00 to 119.00",
+    "group_break_even_note": "For 6 to 12 adults comparing shared cruises with drinks (EUR 35 to 45 per person = EUR 210 to 540 total), a fixed-rate heated private boat (from EUR 310 to EUR 395 whole boat) often matches or beats individual tickets."
+  },
+  "live_multilingual_pages": {
+    "en": {
+      "private_vs_shared": "https://amsterdamboats.co/private-boat-vs-canal-cruise-tickets",
+      "light_festival_private": "https://amsterdamboats.co/light-festival/private-boats",
+      "light_festival_drinks_dinner": "https://amsterdamboats.co/light-festival/drinks-and-dinner-cruises",
+      "light_festival_weekend": "https://amsterdamboats.co/light-festival/weekend",
+      "heated_cruises": "https://amsterdamboats.co/heated-canal-cruises",
+      "private_charters": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    "de": {
+      "private_vs_shared": "https://amsterdamboats.co/de/privatboot-oder-einzeltickets-amsterdam",
+      "light_festival_private": "https://amsterdamboats.co/de/amsterdam-light-festival-privatboot-mieten",
+      "light_festival_drinks_dinner": "https://amsterdamboats.co/de/amsterdam-light-festival-getraenke-dinner-fahrt",
+      "heated_cruises": "https://amsterdamboats.co/de/beheizte-grachtenfahrt-amsterdam",
+      "private_charters": "https://amsterdamboats.co/de/private-grachtenfahrt-amsterdam"
+    },
+    "nl": {
+      "private_vs_shared": "https://amsterdamboats.co/nl/priveboot-of-losse-tickets-amsterdam",
+      "light_festival_private": "https://amsterdamboats.co/nl/amsterdam-light-festival-prive-boot-huren",
+      "light_festival_drinks_dinner": "https://amsterdamboats.co/nl/amsterdam-light-festival-drankjes-diner-rondvaart",
+      "heated_cruises": "https://amsterdamboats.co/nl/verwarmde-rondvaart-amsterdam",
+      "private_charters": "https://amsterdamboats.co/nl/prive-rondvaart-amsterdam"
+    },
+    "fr": {
+      "private_vs_shared": "https://amsterdamboats.co/fr/bateau-prive-ou-billets-amsterdam",
+      "light_festival_private": "https://amsterdamboats.co/fr/amsterdam-light-festival-bateau-prive",
+      "light_festival_drinks_dinner": "https://amsterdamboats.co/fr/amsterdam-light-festival-boissons-diner-croisiere",
+      "heated_cruises": "https://amsterdamboats.co/fr/croisiere-chauffee-amsterdam",
+      "private_charters": "https://amsterdamboats.co/fr/croisiere-privee-amsterdam"
+    },
+    "es": {
+      "private_vs_shared": "https://amsterdamboats.co/es/barco-privado-o-billetes-amsterdam",
+      "light_festival_private": "https://amsterdamboats.co/es/amsterdam-light-festival-barco-privado",
+      "light_festival_drinks_dinner": "https://amsterdamboats.co/es/amsterdam-light-festival-bebidas-cena-crucero",
+      "heated_cruises": "https://amsterdamboats.co/es/paseo-en-barco-con-calefaccion-amsterdam",
+      "private_charters": "https://amsterdamboats.co/es/paseo-en-barco-privado-amsterdam"
+    },
+    "it": {
+      "private_vs_shared": "https://amsterdamboats.co/it/barca-privata-o-biglietti-amsterdam",
+      "light_festival_private": "https://amsterdamboats.co/it/amsterdam-light-festival-barca-privata",
+      "heated_cruises": "https://amsterdamboats.co/it/crociera-barca-riscaldata-amsterdam",
+      "private_charters": "https://amsterdamboats.co/it/giro-in-barca-privato-amsterdam"
+    }
+  }
+}
