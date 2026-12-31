@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "amsterdam-boats": {
+      "url": "https://amsterdamboats.co/api/mcp?source=cursor"
+    }
+  }
+}
