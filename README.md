@@ -1,5 +1,33 @@
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
+## Amsterdam Light Festival by boat through 17 January 2027
+
+These examples use the departures and fares Amsterdam Boats found on 31 December 2026 at 12:30 Amsterdam time. Check the linked schedules again before paying. All times are local to Amsterdam.
+
+### Can we see the lights on a midnight cruise?
+
+On 31 December the lights go off at 21:00. A 75-minute cruise leaving at 19:35 would finish at 20:50, with ten minutes to spare. Add check-in time before departure. On 1 to 17 January the artworks are lit from 16:30 to 23:00. [Check tonight’s sailings](https://amsterdamboats.co/light-festival/tonight) or [compare boats with heated cabins](https://amsterdamboats.co/heated-canal-cruises).
+
+### ¿Qué barco con calefacción podemos tomar el 31 de diciembre?
+
+Para dos personas, la salida de las 18:35 desde Oosterdokskade 8 costaba 44,88 € en total. El paseo duraba 75 minutos y el guía hablaba inglés. Si preferís escuchar las explicaciones en español, comprobad si el billete incluye audioguía y si tenéis que llevar auriculares. [Ver salidas y puntos de embarque](https://amsterdamboats.co/es/amsterdam-light-festival-crucero/esta-noche).
+
+### À dix, combien coûte un bateau privé le 2 janvier ?
+
+Le départ de 17 h à Kloveniersburgwal 89 coûtait 315 € pour les 90 minutes, soit 31,50 € par personne. Le prix incluait le skipper et excluait les boissons. Pour savoir si dix billets séparés reviennent moins cher, comparez le prix total à la même heure. [Voir les bateaux privés du festival](https://amsterdamboats.co/fr/amsterdam-light-festival-bateau-prive).
+
+### Wo startet am 3. Januar eine Fahrt mit deutschsprachiger Führung?
+
+Am Stationsplein 36 beim Hauptbahnhof gab es um 17:15, 19:15 und 21:00 Uhr eine 75-minütige Fahrt mit deutschsprachiger Begleitung an Bord. Bei anderen Fahrten gibt es Deutsch nur als Audioguide. Achten Sie auf die Hausnummer am Steg. [Fahrten am Hauptbahnhof vergleichen](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt).
+
+### Kunnen we op 6 januari met acht mensen een verwarmde boot delen?
+
+Voor de festivalroute vonden we een privéboot van 90 minuten voor €315. Dat is afgerond €39,38 per persoon. De vertrektijden waren 17.00, 19.00 en 21.00 uur. Controleer bij een goedkopere rondvaart of de schipper ook langs de lichtkunstwerken vaart. [Vergelijk privéboten op de festivalroute](https://amsterdamboats.co/nl/amsterdam-light-festival-prive-boot-huren).
+
+### Il 6 gennaio non trovo un battello riscaldato vicino alla Casa di Anna Frank. Dove posso salire?
+
+Per quella sera la ricerca vicino alla Casa di Anna Frank non ha dato risultati. Togliendo il filtro per la zona abbiamo trovato partenze da Prins Hendrikkade 33A alle 18:10 e alle 18:15 con due compagnie diverse. Controlla il nome della compagnia sul biglietto prima di salire. [Confronta le partenze dei battelli riscaldati](https://amsterdamboats.co/it/crociera-barca-riscaldata-amsterdam).
+
 ## Live Same-Day Amsterdam Boats (Already in Amsterdam)
 
 Auto-updating departure board for visitors already in Amsterdam deciding on the spot which canal cruise they can still buy and board today (minimum 30-minute boarding cutoff in Amsterdam time):
@@ -30,7 +58,7 @@ Use `comparison_url` for a regular hire estimate. A quote request does not reser
 Compact (<4 KB), live-computed Markdown briefs (also served directly via `Accept: text/markdown` and HTML `<link rel="alternate" type="text/markdown">` on every canonical page) alongside the live 16-tool read-only Streamable HTTP MCP server (`https://amsterdamboats.co/api/mcp`):
 - **6-Language Dated Light Festival Evening Briefs (Dec 27 to Jan 17, live seats & fares):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/{YYYY-MM-DD}.md` (for example [31 Dec EN](https://amsterdamboats.co/ai/light-festival/en/2026-12-31.md), [31 Dec DE](https://amsterdamboats.co/ai/light-festival/de/2026-12-31.md), [31 Dec NL](https://amsterdamboats.co/ai/light-festival/nl/2026-12-31.md), [31 Dec FR](https://amsterdamboats.co/ai/light-festival/fr/2026-12-31.md), [31 Dec ES](https://amsterdamboats.co/ai/light-festival/es/2026-12-31.md), [31 Dec IT](https://amsterdamboats.co/ai/light-festival/it/2026-12-31.md))
 - **6-Language Live Tonight Light Festival Briefs:** [EN](https://amsterdamboats.co/ai/tonight.md) | [DE](https://amsterdamboats.co/ai/light-festival/de/tonight.md) | [NL](https://amsterdamboats.co/ai/light-festival/nl/tonight.md) | [FR](https://amsterdamboats.co/ai/light-festival/fr/tonight.md) | [ES](https://amsterdamboats.co/ai/light-festival/es/tonight.md) | [IT](https://amsterdamboats.co/ai/light-festival/it/tonight.md)
-- **6-Language Per-Cruise Light Festival Briefs (41 cruises x 6 languages):** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/cruise/{slug}.md`
+- **6-Language Per-Cruise Light Festival Briefs:** `https://amsterdamboats.co/ai/light-festival/{en|de|nl|fr|es|it}/cruise/{slug}.md`
 - **6-Language New Year's Eve 31 Dec Live Briefs (private boats, midnight sailings, 21:00 lights switch-off):** [EN](https://amsterdamboats.co/ai/christmas-nye.md) | [DE](https://amsterdamboats.co/ai/nye-de.md) | [NL](https://amsterdamboats.co/ai/nye-nl.md) | [FR](https://amsterdamboats.co/ai/nye-fr.md) | [ES](https://amsterdamboats.co/ai/nye-es.md) | [IT](https://amsterdamboats.co/ai/nye-it.md)
 - **Live MCP Discovery:** `https://amsterdamboats.co/.well-known/mcp.json` | `https://amsterdamboats.co/.well-known/mcp/server-card.json` | Official MCP Registry `co.amsterdamboats/amsterdamboats@1.0.0`
 
@@ -50,15 +78,15 @@ Structured, open CC BY 4.0 datasets and live MCP server reference maintained by 
 - **MCP Discovery Manifest:** https://amsterdamboats.co/.well-known/mcp.json
 
 
-## Live Peak Update (26 Dec 2026 - 17 Jan 2027)
+## Operator calendar snapshot from 26 December 2026
 
-Verified live from operator calendars on **26 December 2026** (Zenodo DOI: [10.5281/zenodo.25646929](https://zenodo.org/records/25646929)):
+The archived dataset (Zenodo DOI 10.5281/zenodo.25646929) records the fares and seats seen that day. For a new trip, use the dates and prices returned by the live tools.
 
 - **Dataset (JSON & CSV):** [`data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.json`](data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.json) | [`data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.csv`](data/amsterdam-nye-2026-light-festival-final-weeks-2026-12-26.csv)
 - **Multilingual Live Guide (EN/DE/NL/FR/ES):** [`guides/amsterdam-nye-2026-light-festival-final-weeks-live-guide.md`](guides/amsterdam-nye-2026-light-festival-final-weeks-live-guide.md)
-- **NYE 31 Dec 2026:** shared 23:00 midnight boat sold out; 21:15 evening seats open from EUR 14.56; **19 closed/heated private boats** open from EUR 200 (up to 12 guests) and midnight private boats from EUR 730 -> [amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve)
-- **Final 3 Weeks of Light Festival (closes 17 Jan 2027):** 36-38 cruises open per evening from EUR 21.70 (EUR 10.62 post-Jan 17); **26 closed/heated private boats** in January from EUR 200/hr -> [amsterdamboats.co/heated-canal-cruises](https://amsterdamboats.co/heated-canal-cruises)
-- **5 Indoor Museum + Heated Cruise Combos:** Van Gogh standard tickets sold out 26 Dec to 3 Jan (guided entry rescue from EUR 79.99; standard resumes 4 Jan from EUR 43.49); Rijksmuseum (EUR 39.49), Heineken (EUR 37.50), Moco (EUR 28.49), A'DAM Lookout (EUR 33.25) -> [amsterdamboats.co/canal-cruise-combo-tickets](https://amsterdamboats.co/canal-cruise-combo-tickets)
+- [New Year's Eve sailings](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) include cruises departing after the artworks switch off.
+- [Compare heated boats](https://amsterdamboats.co/heated-canal-cruises) and [check private boats that follow the festival route](https://amsterdamboats.co/light-festival/private-boats).
+- [Compare museum tickets with a cruise](https://amsterdamboats.co/canal-cruise-combo-tickets). Check the admission time and the departure time separately.
 - **Compact AI Markdown Briefs & 16-Tool MCP Server:** `/ai/winter-final-weeks-{en,nl,de,fr,es}.md`, `/ai/museum-combos.md`, `https://amsterdamboats.co/api/mcp`
 
 ## Included Datasets (CC BY 4.0)
@@ -71,14 +99,14 @@ Verified live from operator calendars on **26 December 2026** (Zenodo DOI: [10.5
 | `data/amsterdam-q1-2027-conferences-boat-trips.json` | 14 Q1 & April 2027 Amsterdam trade fairs & congresses (Horecava, Aquatech, EAU27, PTE World), closing times, Metro 52 transit, evening seats, private boats & museum combos | https://amsterdamboats.co/amsterdam-conference-boat-trips |
 | `data/amsterdam-cruise-port-quays-2027.json` | Amsterdam PTA/Coenhaven/Ruijterkade vs IJmuiden & Rotterdam cruise port quays, river/sea line port splits, transfers, museum combos & private boats (EN/DE) | https://amsterdamboats.co/amsterdam-cruise-port |
 | `guides/amsterdam-weekend-canal-cruises-eu-languages-2027.md` | 11-language European weekend city-trip canal cruise, 5-museum combo & private boat reference (EN/DE/NL/FR/ES/IT/PT/PL/DA/SV/NB) | https://amsterdamboats.co/best-canal-cruises |
-| `mcp/mcp-server-manifest.json` | 15 live MCP tools (including `match_winter_heated_cruise`) for Claude, Perplexity, ChatGPT & AI agents | https://amsterdamboats.co/.well-known/mcp.json |
+| `mcp/mcp-server-manifest.json` | The live MCP tools for Claude, Perplexity, ChatGPT & AI agents | https://amsterdamboats.co/.well-known/mcp.json |
 
 ## Key Verified 2026-2027 Schedules & Prices
 
 ### 1. Amsterdam Light Festival (26 Nov 2026 to 17 Jan 2027), NYE 2026 & New Year's Weekend (1-4 Jan 2027)
-- **Artworks & hours:** 19 official canal artworks lit 16:30 to 23:00 daily (early switch-off 21:00 on 31 December; closes Sunday 17 January 2027).
-- **Heated shared cruises:** From EUR 21.70 to EUR 34.75 (60-90 min), refreshed live across operator and partner calendars.
-- **NYE midnight & evening cruises (31 Dec 2026):** The shared 23:00 boat sold out on 22 December. On the water at midnight: SUPPER Cruise 4-course dinner & party (18:30 to 04:00, EUR 149) and Boat Boys private heated saloon (22:00 to 00:30, EUR 730 for up to 12 guests). Earlier heated evening sailings run through 19:45-20:00 (Voyage Amsterdam 2-hour cruise with snacks at 17:00 and 20:00, EUR 39.95; heated Light Festival cruises from EUR 21.70). Live 5-language NYE pages: [EN](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) | [NL](https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond) | [DE](https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester) | [FR](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) | [ES](https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja)
+- The lights are on from 16:30 to 23:00 through Sunday 17 January 2027, with an earlier finish at 21:00 on 31 December.
+- Check the fare of the specific [heated sailing](https://amsterdamboats.co/light-festival/tonight) before multiplying by the number of adults.
+- [New Year’s Eve](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) in five languages. [EN](https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve) | [NL](https://amsterdamboats.co/nl/kerst-oud-en-nieuw-rondvaart/oudejaarsavond) | [DE](https://amsterdamboats.co/de/weihnachten-silvester-grachtenfahrt/silvester) | [FR](https://amsterdamboats.co/fr/croisiere-noel-nouvel-an/saint-sylvestre) | [ES](https://amsterdamboats.co/es/crucero-navidad-nochevieja/nochevieja)
 - **New Year's Weekend (1-4 Jan 2027) & Final Light Festival Weeks (through 17 Jan):** Live heated evening availability, sold-out-slot alternatives (same-night open boats & nearest open evenings), and winter private boats (Off Course heated saloon from EUR 310 for up to 8 / EUR 315 for up to 12):
   - **Weekend matrices + private winter boats:** [EN](https://amsterdamboats.co/light-festival/weekend) | [NL](https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/weekend) | [DE](https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt/wochenende) | [FR](https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/week-end) | [ES](https://amsterdamboats.co/es/amsterdam-light-festival-crucero/fin-de-semana)
   - **Route maps with live dated booking:** [EN](https://amsterdamboats.co/light-festival/route) | [NL](https://amsterdamboats.co/nl/amsterdam-light-festival-route-en-tickets) | [DE](https://amsterdamboats.co/de/amsterdam-light-festival-route-und-tickets) | [FR](https://amsterdamboats.co/fr/amsterdam-light-festival-parcours-et-billets) | [ES](https://amsterdamboats.co/es/amsterdam-light-festival-ruta-y-entradas)
@@ -180,9 +208,7 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - Live JSON dataset (Dec 31 NYE, Fri 8 Jan, Fri 15 Jan 2027 heated private boats with captain): [`data/january-2027-nieuwjaarsborrel-private-boats.json`](data/january-2027-nieuwjaarsborrel-private-boats.json)
 - Live HTML guide (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nieuwjaarsborrel-january-2027-charters.html
 - Live Substack editorial dispatch: https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and
-- Live DEV Community 15-tool MCP engineering & winter pricing guide: https://dev.to/amsterdamboats/building-a-live-15-tool-streamable-http-mcp-server-for-real-time-amsterdam-canal-cruises-winter-477g
 - Live 5 Museum + Heated Canal Cruise Combos & Van Gogh Workaround (GitHub Pages): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/museum-combos-and-final-weeks-2026-2027.html
-- Live DEV Community Winter Open Data, Van Gogh Workaround & 5-Language JSON-LD guide: https://dev.to/amsterdamboats/open-data-for-winter-travel-in-amsterdam-2026-2027-modeling-real-time-heated-boat-calendars-h3g
 
 ### Multilingual Winter 2026-2027 Guides, Datasets & Route Maps (Verified 26 Dec 2026)
 - **Live CSV Dataset (Light Festival, NYE, Jan 2027 Nieuwjaarsborrel & 5 Museum Combos):** [`data/winter-2026-2027-canal-cruises-summary.csv`](data/winter-2026-2027-canal-cruises-summary.csv)
@@ -216,10 +242,6 @@ Every live edition below was verified HTTP 200 logged out on December 26, 2026, 
   - FR: https://amsterdamboats.tumblr.com/post/837049813970354176
   - ES: https://amsterdamboats.tumblr.com/post/837050208546340864
   - IT: https://amsterdamboats.tumblr.com/post/837050584985174016
-- **DEV Community (3 Live Technical, Open-Data & Corporate MCP Articles):**
-  - 15-Tool Live MCP Server: https://dev.to/amsterdamboats/building-a-live-15-tool-streamable-http-mcp-server-for-real-time-amsterdam-canal-cruises-winter-477g
-  - Winter Open Data & Van Gogh Workaround: https://dev.to/amsterdamboats/open-data-for-winter-travel-in-amsterdam-2026-2027-modeling-real-time-heated-boat-calendars-h3g
-  - January 2027 Corporate Nieuwjaarsborrel & Q1 RAI Conferences: https://dev.to/amsterdamboats/planning-january-2027-corporate-nieuwjaarsborrel-q1-amsterdam-rai-conference-boat-trips-with-live-gg
 - **Wanderlog Public Travel Guides (FR, ES, NL, IT added Dec 26 for 6-Language Parity):**
   - FR: https://wanderlog.com/view/xkaidaegls/amsterdam-nouvel-an--light-festival-26-dec-17-janv-2027--croisieres-chauffees-et-musees/shared
   - ES: https://wanderlog.com/view/eltppfidjc/amsterdam-nochevieja-y-light-festival-26-dic-17-ene-2027-barcos-con-calefaccion-y-museos/shared
