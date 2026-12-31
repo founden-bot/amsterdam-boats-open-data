@@ -2,6 +2,10 @@
 
 ## Amsterdam Light Festival by boat through 17 January 2027
 
+**Departures, boarding points and group prices for 1 to 17 January**
+
+[EN](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-en.html) | [NL](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-nl.html) | [DE](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-de.html) | [FR](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-fr.html) | [IT](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-it.html) | [ES](https://founden-bot.github.io/amsterdam-boats-open-data/jan1-17-light-festival-es.html)
+
 These examples use the departures and fares Amsterdam Boats found on 31 December 2026 at 12:30 Amsterdam time. Check the linked schedules again before paying. All times are local to Amsterdam.
 
 ### Can we see the lights on a midnight cruise?
@@ -216,7 +220,7 @@ Live GPS files (all 17 verified boarding piers with live cruise counts, heated/o
 - **Substack Dispatches (EN / NL / DE):** [EN NYE & Final Weeks](https://amsterdamboats.substack.com/p/amsterdam-new-years-eve-2026-and) | [NL Nieuwjaarsborrel](https://amsterdamboats.substack.com/p/nieuwjaarsborrel-op-een-verwarmde) | [DE Silvester & Light Festival](https://amsterdamboats.substack.com/p/silvester-2026-and-amsterdam-light)
 - **Wanderlog Public Itineraries (FR / ES / NL / IT):** [FR Nouvel An & Light Festival](https://wanderlog.com/view/xkaidaegls/amsterdam-nouvel-an--light-festival-26-dec-17-janv-2027--croisieres-chauffees-et-musees/shared) | [ES Nochevieja & Light Festival](https://wanderlog.com/view/eltppfidjc/amsterdam-nochevieja-y-light-festival-26-dic-17-ene-2027-barcos-con-calefaccion-y-museos/shared) | [NL Laatste Weken & Nieuwjaarsborrel](https://wanderlog.com/view/qrydkixnsr/amsterdam-light-festival-laatste-weken--nieuwjaarsborrel-op-het-water-januari-2027/shared) | [IT Capodanno & 5 Musei](https://wanderlog.com/view/qopzxonejn/amsterdam-capodanno-2026--ultime-settimane-light-festival-fino-al-17-gen-2027-barche-riscaldate-e-5-musei/shared)
 - **Komoot Museum-to-Heated-Piers Public Walk (Jan 2027):** https://www.komoot.com/tour/3436488250
-- **Telegraph Multilingual Winter Guides (EN / NL / DE / FR / ES / IT):** [EN Museum Combos & Van Gogh Workaround](https://telegra.ph/Amsterdam-Museum--Heated-Canal-Cruise-Combos--Van-Gogh-Workaround-26-Dec-2026-to-17-Jan-2027-12-26) | [NL Nieuwjaarsborrel](https://telegra.ph/Nieuwjaarsborrel-op-een-Verwarmde-Boot-in-Amsterdam-Januari-2027-Live-Prijzen-12-26) | [DE Silvester](https://telegra.ph/Silvester-2026--Amsterdam-Light-Festival-Endspurt-bis-17-Januar-2027-Live-Preise-12-26) | [FR Nouvel An](https://telegra.ph/Nouvel-An-2026--Dernieres-Semaines-Amsterdam-Light-Festival-26-Dec-au-17-Janv-2027-12-26) | [ES Nochevieja](https://telegra.ph/Nochevieja-2026-y-Ultimas-Semanas-Amsterdam-Light-Festival-26-Dic-al-17-Ene-2027-12-26) | [IT Capodanno](https://telegra.ph/Capodanno-2026-e-Ultime-Settimane-Amsterdam-Light-Festival-26-Dic-2026---17-Gen-2027-12-26)
+- **Telegraph Multilingual Winter Guides (EN / DE / FR / ES / IT):** [EN Museum Combos & Van Gogh Workaround](https://telegra.ph/Amsterdam-Museum--Heated-Canal-Cruise-Combos--Van-Gogh-Workaround-26-Dec-2026-to-17-Jan-2027-12-26) | [DE Silvester](https://telegra.ph/Silvester-2026--Amsterdam-Light-Festival-Endspurt-bis-17-Januar-2027-Live-Preise-12-26) | [FR Nouvel An](https://telegra.ph/Nouvel-An-2026--Dernieres-Semaines-Amsterdam-Light-Festival-26-Dec-au-17-Janv-2027-12-26) | [ES Nochevieja](https://telegra.ph/Nochevieja-2026-y-Ultimas-Semanas-Amsterdam-Light-Festival-26-Dic-al-17-Ene-2027-12-26) | [IT Capodanno](https://telegra.ph/Capodanno-2026-e-Ultime-Settimane-Amsterdam-Light-Festival-26-Dic-2026---17-Gen-2027-12-26)
 - **Substack FR & ES Dispatches:** [FR Nouvel An & Light Festival](https://amsterdamboats.substack.com/p/nouvel-an-2026-and-dernieres-semaines) | [ES Nochevieja & Light Festival](https://amsterdamboats.substack.com/p/nochevieja-2026-y-ultimas-semanas)
 - **Mataroa Blog Jan 2027 Corporate & Van Gogh Guides:** [NL Nieuwjaarsborrel Boot](https://amsterdamboats.mataroa.blog/blog/nieuwjaarsborrel-op-een-verwarmde-boot-in-amsterdam-januari-2027-priveboten-vanaf-200-euruur-open-bar-75-korting/) | [EN Q1 Conferences & Van Gogh Workaround](https://amsterdamboats.mataroa.blog/blog/amsterdam-january-2027-corporate-conference-boat-trips-light-festival-final-weeks-van-gogh-museum-sold-out-workaround/)
 - **Tumblr Winter & Nieuwjaarsborrel Dispatches (EN / NL):** [EN NYE & 5 Museum Combos](https://amsterdamboats.tumblr.com/post/837047881927196672) | [NL Nieuwjaarsborrel Boot](https://amsterdamboats.tumblr.com/post/837048356357472256)
@@ -254,11 +258,11 @@ Every live edition below was verified HTTP 200 logged out on December 26, 2026, 
 - **Komoot Public Walking Route (Jan 2027):** https://www.komoot.com/tour/3436488250
 - **Zenodo Permanent DOI Dataset (CC BY 4.0):** https://zenodo.org/records/25650840 (DOI: `10.5281/zenodo.25650840`)
 - **GitHub Pages Hub (with sitemap.xml, robots.txt, llms.txt):** https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/
-- **Rentry Live Reference Sheets (Jan 2027 Corporate + 11-Language Final Weeks):**
-  - https://rentry.co/amsterdam-nieuwjaarsborrel-boot-2027
+- [Nieuwjaarsborrel in Amsterdam, per groepsgrootte](https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam). Bij De Eivissa bepaalt de rederij de prijs in de offerte. AMSTERDAMBOATS is een boekingsreferentie en verandert de prijs niet.
+- **Rentry winter reference sheet in 11 languages**
   - https://rentry.co/amsterdam-light-festival-2026-2027-eu
 - **Pinterest (`@amsterdamboats`):** 23 new live winter/corporate/museum-combo pins across all 11 European languages (EN, NL, DE, FR, ES, IT, PT, PL, DA, SV, NO).
-- **Telegraph:** 11 live localized winter guides across EN, NL, DE, FR, ES, IT, PT, PL, DA, SV, NO.
+- **Telegraph winter guides** cover museums, canal boats and the final festival evenings. [Compare shared tickets and private boats for a group](https://amsterdamboats.mataroa.blog/light-festival-group-prices-january-2027/).
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
