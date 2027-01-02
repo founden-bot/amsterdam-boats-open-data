@@ -1,0 +1,208 @@
+{
+  "dataset": "Amsterdam Light Festival Edition 15 Final Two Weeks & Heated Winter Saloon Cruises (Jan 2 to 17, 2027)",
+  "source": "https://amsterdamboats.co",
+  "license": "CC BY 4.0 (https://amsterdamboats.co/legal/terms)",
+  "updated_at": "2027-01-02",
+  "timezone": "Europe/Amsterdam",
+  "edition_15": {
+    "final_night": "2027-01-17",
+    "final_weekends": [
+      "2027-01-02..2027-01-04",
+      "2027-01-08..2027-01-10",
+      "2027-01-15..2027-01-17"
+    ],
+    "artworks_count": 19,
+    "illumination_hours": "16:30-23:00 daily",
+    "dark_from": "17:05",
+    "live_evening_pages_pattern": "https://amsterdamboats.co/light-festival/evening/{YYYY-MM-DD}",
+    "markdown_brief": "https://amsterdamboats.co/ai/light-festival-january-2027.md",
+    "mcp_server": "https://amsterdamboats.co/api/mcp"
+  },
+  "heated_shared_cruises": [
+    {
+      "operator": "Stromma",
+      "product": "Light Festival Heated Cruise",
+      "boat": "heated_covered",
+      "duration_min": 75,
+      "pier": "Damrak Pier 4",
+      "adult_eur": 22.49,
+      "sellers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/stromma-light-festival-canal-cruise"
+    },
+    {
+      "operator": "Amsterdam Circle Line",
+      "product": "Light Festival Canal Cruise",
+      "boat": "heated_glass_roof",
+      "duration_min": 75,
+      "pier": "Stationsplein 36",
+      "adult_eur_range": [
+        22.31,
+        26.0
+      ],
+      "sellers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/amsterdam-circle-line-light-festival-canal-cruise"
+    },
+    {
+      "operator": "LOVERS Canal Cruises",
+      "product": "Light Festival Boat Tour",
+      "boat": "heated_covered",
+      "duration_min": 75,
+      "pier": "Prins Hendrikkade 25",
+      "adult_eur_range": [
+        22.49,
+        32.5
+      ],
+      "sellers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/lovers-canal-cruises-light-festival-boat-tour"
+    },
+    {
+      "operator": "Flagship Amsterdam",
+      "product": "Light Festival cruise on a salon boat",
+      "boat": "heated_saloon",
+      "duration_min": 75,
+      "pier": "Prins Hendrikkade 33A / Oosterdokskade 8",
+      "adult_eur_range": [
+        23.43,
+        30.75
+      ],
+      "sellers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/flagship-amsterdam-light-festival-cruise-on-a-salon-boat"
+    },
+    {
+      "operator": "Eco Boats Amsterdam",
+      "product": "Light Festival Cruise",
+      "boat": "heated_covered_electric",
+      "duration_min": 75,
+      "pier": "Stationsplein 18",
+      "adult_eur_range": [
+        24.45,
+        31.2
+      ],
+      "sellers": [
+        "Viator",
+        "GetYourGuide"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/eco-boats-amsterdam-light-festival-cruise"
+    },
+    {
+      "operator": "Blue Boat Company",
+      "product": "Light Festival Cruise",
+      "boat": "heated_enclosed",
+      "duration_min": 90,
+      "pier": "Stadhouderskade 550",
+      "adult_eur_range": [
+        24.99,
+        29.75
+      ],
+      "sellers": [
+        "GetYourGuide",
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/blue-boat-company-light-festival-cruise"
+    },
+    {
+      "operator": "Captain Jack Amsterdam",
+      "product": "Light Festival Heated Saloon Cruise",
+      "boat": "heated_classic_saloon",
+      "duration_min": 75,
+      "pier": "Damrak / Victoria Hotel",
+      "adult_eur_range": [
+        27.5,
+        28.5
+      ],
+      "sellers": [
+        "Viator"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/captain-jack-amsterdam-light-festival-christmas-cruise-on-a-heated-saloon-boat"
+    },
+    {
+      "operator": "Boat Amsterdam",
+      "product": "Light Festival Cruise with Mulled Wine",
+      "boat": "heated_covered",
+      "duration_min": 75,
+      "pier": "Amstel 51F (H'ART Museum)",
+      "adult_eur_range": [
+        24.0,
+        31.8
+      ],
+      "sellers": [
+        "Viator",
+        "GetYourGuide"
+      ],
+      "page": "https://amsterdamboats.co/light-festival/boat-amsterdam-light-festival-cruise-with-mulled-wine"
+    }
+  ],
+  "direct_private_heated_saloons": [
+    {
+      "operator": "Off Course Amsterdam",
+      "boat": "Heated private Light Festival boat",
+      "max_guests": 12,
+      "duration_min": 90,
+      "pier": "Kloveniersburgwal 89",
+      "whole_boat_eur": {
+        "up_to_8": 310,
+        "up_to_12": 315
+      },
+      "sails_through": "2027-01-17 (and year-round)",
+      "page": "https://amsterdamboats.co/boats/offcourse-amsterdam"
+    },
+    {
+      "operator": "Prestige Boats Amsterdam",
+      "boat": "Salon Boat Venice (heated cabin)",
+      "max_guests": 12,
+      "duration_min": 120,
+      "pier": "Apollo Hotel Marina, Apollolaan 2",
+      "whole_boat_eur": {
+        "guests_2": 565,
+        "guests_8": 655,
+        "guests_12": 715
+      },
+      "sails_through": "2027-01-10",
+      "page": "https://amsterdamboats.co/boats/prestige-boats-amsterdam"
+    },
+    {
+      "operator": "Private Holland Tours",
+      "boat": "Covered heated salon boat + hotel Mercedes pickup (Premium/Ultimate)",
+      "max_guests": 6,
+      "duration_min": 90,
+      "sails_through": "2027-01-17 (and year-round)",
+      "page": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    {
+      "operator": "Amsterdam Boat Adventures",
+      "boat": "Private boat with rain canopy and heated cushions",
+      "max_guests": 12,
+      "sails_through": "2027-01-03 (reopens mid-March)",
+      "page": "https://amsterdamboats.co/boats/amsterdam-boat-adventures"
+    }
+  ],
+  "multilingual_hubs": {
+    "en": "https://amsterdamboats.co/light-festival/weekend",
+    "nl": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart/weekend",
+    "de": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt/wochenende",
+    "fr": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere/week-end",
+    "es": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero/fin-de-semana",
+    "it": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera/weekend"
+  },
+  "ai_markdown_briefs": [
+    "https://amsterdamboats.co/ai/light-festival-january-2027.md",
+    "https://amsterdamboats.co/ai/heated-canal-cruises.md",
+    "https://amsterdamboats.co/ai/evening-canal-cruises.md",
+    "https://amsterdamboats.co/ai/light-festival.md",
+    "https://amsterdamboats.co/ai/light-festival-weekend.md",
+    "https://amsterdamboats.co/ai/private-boats.md",
+    "https://amsterdamboats.co/llms.txt"
+  ]
+}
