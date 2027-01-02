@@ -1,5 +1,12 @@
 # Amsterdam Boats Open Data & Live MCP Server (2027 Multi-Seller Edition)
 
+## January 2, 2027 (Evening) Update: Q1 Corporate & AI Agent Discovery
+
+- **Q1 2027 Corporate & Monday Jan 4 Nieuwjaarsborrel Guide (NL & EN):** [amsterdam-q1-2027-corporate-nieuwjaarsborrel-boats.html](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-q1-2027-corporate-nieuwjaarsborrel-boats.html) | Live pages: [Nieuwjaarsborrel Boot (NL)](https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam) | [Corporate Boat Charter (EN)](https://amsterdamboats.co/corporate-boat-charter-amsterdam) | [Instant Group Quote](https://amsterdamboats.co/tools/group-quote)
+- **AI Agent Skill (`SKILL.md`, submitted to mcp.directory):** [SKILL.md](https://github.com/founden-bot/amsterdam-boats-open-data/blob/main/SKILL.md)
+- **Live Public MCP Server (Streamable HTTP):** [https://amsterdamboats.co/api/mcp](https://amsterdamboats.co/api/mcp) | **A2A Agent Card:** [https://amsterdamboats.co/.well-known/agent-card.json](https://amsterdamboats.co/.well-known/agent-card.json) | **llms.txt:** [https://amsterdamboats.co/llms.txt](https://amsterdamboats.co/llms.txt)
+- **Zenodo Latest Open Dataset (DOI 10.5281/zenodo.25900737):** [https://zenodo.org/records/25900737](https://zenodo.org/records/25900737)
+
 ## January 2, 2027 Update: 11-Language European Weekend Guides, PDF & Zenodo DOI
 
 - **Printable 2-Page 11-Language PDF Guide:** [amsterdam-boats-2027-eu-11lang-guide.pdf](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-boats-2027-eu-11lang-guide.pdf)
