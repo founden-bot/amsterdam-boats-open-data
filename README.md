@@ -1,5 +1,16 @@
 # Amsterdam Boats Open Data & Live MCP Server (2027 Multi-Seller Edition)
 
+## January 2, 2027 Update: 11-Language European Weekend Guides, PDF & Zenodo DOI
+
+- **Printable 2-Page 11-Language PDF Guide:** [amsterdam-boats-2027-eu-11lang-guide.pdf](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-boats-2027-eu-11lang-guide.pdf)
+- **Zenodo Open Dataset & PDF (DOI 10.5281/zenodo.25900425):** [https://zenodo.org/records/25900425](https://zenodo.org/records/25900425)
+- **Portuguese Weekend Hub (PT):** [Cruzeiro Light Festival Fim de Semana](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-cruzeiro-light-festival-fim-de-semana-pt.html) | Live comparison: [amsterdamboats.co/pt/amsterdam-light-festival-cruzeiro/fim-de-semana](https://amsterdamboats.co/pt/amsterdam-light-festival-cruzeiro/fim-de-semana)
+- **Swedish Weekend Hub (SV):** [Light Festival Battur Helg](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-light-festival-battur-helg-sv.html) | Live comparison: [amsterdamboats.co/sv/amsterdam-light-festival-battur/helg](https://amsterdamboats.co/sv/amsterdam-light-festival-battur/helg)
+- **Danish Weekend Hub (DA):** [Light Festival Kanalrundfart Weekend](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-light-festival-kanalrundfart-weekend-da.html) | Live comparison: [amsterdamboats.co/da/amsterdam-light-festival-kanalrundfart/weekend](https://amsterdamboats.co/da/amsterdam-light-festival-kanalrundfart/weekend)
+- **Norwegian Weekend Hub (NO):** [Light Festival Kanaltur Helg](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-light-festival-kanaltur-helg-no.html) | Live comparison: [amsterdamboats.co/no/amsterdam-light-festival-kanaltur/helg](https://amsterdamboats.co/no/amsterdam-light-festival-kanaltur/helg)
+- **Polish Weekend Hub (PL):** [Light Festival Rejs Weekend](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-light-festival-rejs-weekend-pl.html) | Live comparison: [amsterdamboats.co/pl/amsterdam-light-festival-rejs/weekend](https://amsterdamboats.co/pl/amsterdam-light-festival-rejs/weekend)
+- **Italian Drinks & Dinner Route (IT):** [amsterdamboats.co/it/amsterdam-light-festival-crociera/bevande-e-cena](https://amsterdamboats.co/it/amsterdam-light-festival-crociera/bevande-e-cena)
+
 ## 2027 Winter Heated Saloons, Corporate Group Charters (8 to 600 Guests), Keukenhof & King's Day Multi-Seller Benchmark (Updated 2 January 2027)
 
 - **6-language HTML hub (Dataset + FAQPage JSON-LD):** [Amsterdam 2027 Canal Cruises & Group Charters](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-spring-group-charters-and-canal-cruises.html)
