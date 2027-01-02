@@ -1,3 +1,14 @@
+# Amsterdam Boats Open Data & Live MCP Server (2027 Multi-Seller Edition)
+
+## 2027 Winter Heated Saloons, Corporate Group Charters (8 to 600 Guests), Keukenhof & King's Day Multi-Seller Benchmark (Updated 2 January 2027)
+
+- **6-language HTML hub (Dataset + FAQPage JSON-LD):** [Amsterdam 2027 Canal Cruises & Group Charters](https://founden-bot.github.io/amsterdam-boats-open-data/amsterdam-2027-spring-group-charters-and-canal-cruises.html)
+- **Permanent Zenodo DOI (CC BY 4.0, OpenAIRE indexed):** [10.5281/zenodo.25888464](https://zenodo.org/records/25888464)
+- **Structured CC BY 4.0 files:** [`data/amsterdam-2027-winter-spring-group-cruises-multi-seller.csv`](data/amsterdam-2027-winter-spring-group-cruises-multi-seller.csv) (28 multi-seller rows across Viator, Tiqets, Direct FareHarbor/Operator codes, SamBoat & GetYourGuide) · [`data/amsterdam-2027-spring-group-charters-6lang.json`](data/amsterdam-2027-spring-group-charters-6lang.json) (EN/NL/DE/FR/ES/IT hubs)
+- **Live Markdown AI briefs & keyless MCP server:** [`llms.txt`](https://amsterdamboats.co/llms.txt) · [`/ai/light-festival-january-2027.md`](https://amsterdamboats.co/ai/light-festival-january-2027.md) · [`/ai/corporate-boats.md`](https://amsterdamboats.co/ai/corporate-boats.md) · [`/ai/tulip-keukenhof.md`](https://amsterdamboats.co/ai/tulip-keukenhof.md) · [`/ai/kings-day.md`](https://amsterdamboats.co/ai/kings-day.md) · [`/ai/easter.md`](https://amsterdamboats.co/ai/easter.md) · MCP: `https://amsterdamboats.co/api/mcp/claude`
+
+---
+
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
 
 ## Jan 1 to 17, 2027: Heated Canal Cruises & Direct Private Saloon Boats (Final 17 Nights of Amsterdam Light Festival)
