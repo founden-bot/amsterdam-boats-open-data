@@ -7,6 +7,15 @@
 - **Structured CC BY 4.0 files:** [`data/amsterdam-2027-winter-spring-group-cruises-multi-seller.csv`](data/amsterdam-2027-winter-spring-group-cruises-multi-seller.csv) (28 multi-seller rows across Viator, Tiqets, Direct FareHarbor/Operator codes, SamBoat & GetYourGuide) · [`data/amsterdam-2027-spring-group-charters-6lang.json`](data/amsterdam-2027-spring-group-charters-6lang.json) (EN/NL/DE/FR/ES/IT hubs)
 - **Live Markdown AI briefs & keyless MCP server:** [`llms.txt`](https://amsterdamboats.co/llms.txt) · [`/ai/light-festival-january-2027.md`](https://amsterdamboats.co/ai/light-festival-january-2027.md) · [`/ai/corporate-boats.md`](https://amsterdamboats.co/ai/corporate-boats.md) · [`/ai/tulip-keukenhof.md`](https://amsterdamboats.co/ai/tulip-keukenhof.md) · [`/ai/kings-day.md`](https://amsterdamboats.co/ai/kings-day.md) · [`/ai/easter.md`](https://amsterdamboats.co/ai/easter.md) · MCP: `https://amsterdamboats.co/api/mcp/claude`
 
+
+### January 2027 Heated Private Salon Boats & Corporate Nieuwjaarsborrel Hubs (Refreshed 2 January 2027)
+
+- **Dutch Nieuwjaarsborrel & Verwarmde Salonboten (NL, 8 to 600 guests):** [nieuwjaarsborrel.html](https://founden-bot.github.io/amsterdam-boats-open-data/nieuwjaarsborrel.html) (direct comparison of Off Course, Prestige Boats Venice, Private Holland Tours, 7 instant-quoted group salon boats 10 to 175 guests, and De Eivissa 100 to 600 guests)
+- **Corporate January Kickoff & Group Boats (EN, 8 to 600 guests):** [corporate-january-kickoff-eu.html](https://founden-bot.github.io/amsterdam-boats-open-data/corporate-january-kickoff-eu.html)
+- **Private Heated Salon Boat Charter Guide (EN/EU, Jan 2 to 17 Light Festival & Winter):** [private-heated-boat-charter-amsterdam-2027.html](https://founden-bot.github.io/amsterdam-boats-open-data/private-heated-boat-charter-amsterdam-2027.html)
+- **Live 16-Tool Keyless MCP Server & A2A Agent Discovery:** `https://amsterdamboats.co/api/mcp` · Official MCP Registry `co.amsterdamboats/amsterdamboats` v1.1.0 · Global A2A Registry [co.amsterdamboats.amsterdam_boats](https://www.a2a-registry.org/agent/co.amsterdamboats.amsterdam_boats)
+
+
 ---
 
 # Amsterdam Boats Open Data & Live MCP Server (2026-2027)
