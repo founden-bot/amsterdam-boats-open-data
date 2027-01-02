@@ -56,35 +56,35 @@
     "nl": {
       "corporate_charters": "https://amsterdamboats.co/nl/bedrijfsuitje-boot-amsterdam",
       "tulips_keukenhof": "https://amsterdamboats.co/nl/keukenhof-tulpen-rondvaart-amsterdam",
-      "private_vip_keukenhof": "https://amsterdamboats.co/nl/prive-keukenhof-en-boot-amsterdam",
+      "private_vip_keukenhof": "https://amsterdamboats.co/nl/prive-keukenhof-en-boottocht-amsterdam",
       "easter": "https://amsterdamboats.co/nl/pasen-rondvaart-amsterdam",
       "kings_day": "https://amsterdamboats.co/nl/boot-huren-koningsdag-amsterdam"
     },
     "de": {
       "corporate_charters": "https://amsterdamboats.co/de/firmenevent-boot-amsterdam",
       "tulips_keukenhof": "https://amsterdamboats.co/de/keukenhof-ab-amsterdam-mit-boot",
-      "private_vip_keukenhof": "https://amsterdamboats.co/de/private-keukenhof-tour-und-boot-amsterdam",
+      "private_vip_keukenhof": "https://amsterdamboats.co/de/private-keukenhof-tour-und-bootsfahrt-amsterdam",
       "easter": "https://amsterdamboats.co/de/ostern-grachtenfahrt-amsterdam",
       "kings_day": "https://amsterdamboats.co/de/koenigstag-amsterdam-boot"
     },
     "fr": {
-      "corporate_charters": "https://amsterdamboats.co/fr/bateau-entreprise-amsterdam",
+      "corporate_charters": "https://amsterdamboats.co/fr/croisiere-entreprise-bateau-amsterdam",
       "tulips_keukenhof": "https://amsterdamboats.co/fr/keukenhof-depuis-amsterdam-en-bateau",
-      "private_vip_keukenhof": "https://amsterdamboats.co/fr/keukenhof-prive-et-bateau-amsterdam",
+      "private_vip_keukenhof": "https://amsterdamboats.co/fr/visite-privee-keukenhof-et-bateau-amsterdam",
       "easter": "https://amsterdamboats.co/fr/paques-croisiere-amsterdam",
       "kings_day": "https://amsterdamboats.co/fr/fete-du-roi-amsterdam-bateau"
     },
     "es": {
-      "corporate_charters": "https://amsterdamboats.co/es/barco-evento-empresa-amsterdam",
+      "corporate_charters": "https://amsterdamboats.co/es/barco-eventos-empresa-amsterdam",
       "tulips_keukenhof": "https://amsterdamboats.co/es/keukenhof-desde-amsterdam-en-barco",
-      "private_vip_keukenhof": "https://amsterdamboats.co/es/keukenhof-privado-y-barco-amsterdam",
+      "private_vip_keukenhof": "https://amsterdamboats.co/es/tour-privado-keukenhof-y-barco-amsterdam",
       "easter": "https://amsterdamboats.co/es/semana-santa-crucero-amsterdam",
       "kings_day": "https://amsterdamboats.co/es/dia-del-rey-amsterdam-barco"
     },
     "it": {
       "corporate_charters": "https://amsterdamboats.co/it/barca-eventi-aziendali-amsterdam",
       "tulips_keukenhof": "https://amsterdamboats.co/it/keukenhof-da-amsterdam-in-barca",
-      "private_vip_keukenhof": "https://amsterdamboats.co/it/keukenhof-privato-e-barca-amsterdam",
+      "private_vip_keukenhof": "https://amsterdamboats.co/it/tour-privato-keukenhof-e-barca-amsterdam",
       "easter": "https://amsterdamboats.co/it/pasqua-crociera-amsterdam",
       "kings_day": "https://amsterdamboats.co/it/giorno-del-re-amsterdam-barca"
     }
