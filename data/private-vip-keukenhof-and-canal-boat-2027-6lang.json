@@ -1,0 +1,82 @@
+{
+  "dataset": "Amsterdam Private VIP Keukenhof + Private Canal Boat & Heated Winter Saloon Cruises (2027)",
+  "updated_at": "2027-01-02",
+  "source": "https://amsterdamboats.co",
+  "license": "https://amsterdamboats.co/legal/terms",
+  "languages": [
+    "en",
+    "nl",
+    "de",
+    "fr",
+    "es",
+    "it"
+  ],
+  "winter_light_festival_rain_proof_hubs": {
+    "route_map_en": "https://amsterdamboats.co/light-festival/route",
+    "heated_cruises_en": "https://amsterdamboats.co/heated-canal-cruises",
+    "evening_cruises_en": "https://amsterdamboats.co/evening-canal-cruises",
+    "light_festival_nl": "https://amsterdamboats.co/nl/amsterdam-light-festival-rondvaart",
+    "light_festival_de": "https://amsterdamboats.co/de/amsterdam-light-festival-grachtenfahrt",
+    "light_festival_fr": "https://amsterdamboats.co/fr/amsterdam-light-festival-croisiere",
+    "light_festival_es": "https://amsterdamboats.co/es/amsterdam-light-festival-crucero",
+    "light_festival_it": "https://amsterdamboats.co/it/amsterdam-light-festival-crociera",
+    "ai_brief_light_festival_jan_2027": "https://amsterdamboats.co/ai/light-festival-january-2027.md",
+    "ai_brief_heated_boats": "https://amsterdamboats.co/ai/heated-canal-cruises.md"
+  },
+  "spring_2027_private_keukenhof_and_boat_pages": {
+    "en": "https://amsterdamboats.co/private-keukenhof-tour-and-boat-amsterdam",
+    "nl": "https://amsterdamboats.co/nl/prive-keukenhof-en-boottocht-amsterdam",
+    "de": "https://amsterdamboats.co/de/private-keukenhof-tour-und-bootsfahrt-amsterdam",
+    "fr": "https://amsterdamboats.co/fr/visite-privee-keukenhof-et-bateau-amsterdam",
+    "es": "https://amsterdamboats.co/es/tour-privado-keukenhof-y-barco-amsterdam",
+    "it": "https://amsterdamboats.co/it/tour-privato-keukenhof-e-barca-amsterdam"
+  },
+  "spring_2027_ai_briefs": {
+    "en": "https://amsterdamboats.co/ai/tulip-keukenhof.md",
+    "nl": "https://amsterdamboats.co/ai/tulip-keukenhof.nl.md",
+    "de": "https://amsterdamboats.co/ai/tulip-keukenhof.de.md",
+    "fr": "https://amsterdamboats.co/ai/tulip-keukenhof.fr.md",
+    "es": "https://amsterdamboats.co/ai/tulip-keukenhof.es.md",
+    "it": "https://amsterdamboats.co/ai/tulip-keukenhof.it.md"
+  },
+  "verified_april_2027_private_keukenhof_tours": [
+    {
+      "id": "pk-zaan-windmills",
+      "supplier": "Zaan Tours",
+      "title": "Private Keukenhof & Zaanse Schans Windmills Full-Day Tour",
+      "rating": 4.8,
+      "reviews": 61,
+      "duration_minutes": 480,
+      "max_guests": 15,
+      "total_eur_for_2": 600,
+      "total_eur_for_4": 760,
+      "total_eur_for_6": 900,
+      "season": "2027-03-18 to 2027-05-09",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "pk-dutch-private-tours",
+      "supplier": "Dutch Private Tours",
+      "title": "Private Keukenhof Gardens & Tulip Fields Guided Tour",
+      "rating": 4.9,
+      "reviews": 43,
+      "duration_minutes": 300,
+      "max_guests": 8,
+      "total_eur_for_2": 690,
+      "total_eur_for_4": 860,
+      "total_eur_for_6": 1020,
+      "season": "2027-03-18 to 2027-05-09",
+      "checked": "2027-01-02"
+    }
+  ],
+  "private_charter_hubs_6lang": {
+    "en": "https://amsterdamboats.co/best-private-boat-charter-amsterdam",
+    "nl": "https://amsterdamboats.co/nl/prive-rondvaart-amsterdam",
+    "de": "https://amsterdamboats.co/de/private-grachtenfahrt-amsterdam",
+    "fr": "https://amsterdamboats.co/fr/croisiere-privee-amsterdam",
+    "es": "https://amsterdamboats.co/es/barco-privado-amsterdam",
+    "it": "https://amsterdamboats.co/it/barca-privata-amsterdam"
+  },
+  "mcp_server": "https://amsterdamboats.co/api/mcp",
+  "llms_txt": "https://amsterdamboats.co/llms.txt"
+}
