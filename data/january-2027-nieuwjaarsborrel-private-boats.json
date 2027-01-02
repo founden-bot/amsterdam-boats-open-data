@@ -589,5 +589,51 @@
     },
     "reference_code": "AMSTERDAMBOATS",
     "request_url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam?date=2027-01-14&guests=100#request"
-  }
+  },
+  "updated_at": "2027-01-02",
+  "jan2_2027_verified_heated_direct_and_group_rails": [
+    {
+      "operator": "Off Course Amsterdam",
+      "vessel": "Heated enclosed electric canal boat",
+      "capacity_max": 8,
+      "fare_eur": 310,
+      "fare_note": "EUR 310 whole boat (75 min Amsterdam Light Festival, from EUR 38.75 p.p. for 8)",
+      "booking_guide_url": "https://amsterdamboats.co/light-festival/private-boats"
+    },
+    {
+      "operator": "Prestige Boats Amsterdam",
+      "vessel": "Venice (classic heated wooden Venetian boat)",
+      "capacity_max": 12,
+      "fare_note": "Direct calendar fare for private canal and Light Festival cruises",
+      "booking_guide_url": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    {
+      "operator": "Private Holland Tours",
+      "vessel": "Chauffeur Mercedes hotel pickup + 1.5h heated private salon boat",
+      "capacity_max": 12,
+      "fare_note": "Custom door-to-door quote (Classic, Premium, Ultimate)",
+      "booking_guide_url": "https://amsterdamboats.co/best-private-boat-charter-amsterdam"
+    },
+    {
+      "operator": "Amsterdam Boat Adventures",
+      "vessel": "Classic heated private Canal Belt & Light Festival boat",
+      "capacity_max": 12,
+      "fare_note": "Direct calendar fare",
+      "booking_guide_url": "https://amsterdamboats.co/light-festival/private-boats"
+    },
+    {
+      "operator": "Instant-Quoted Classic Group Salon Boats (7 vessels)",
+      "vessel": "Najade (15), Proost van Sint Jan (30 seated), Jacob van Lennep (35), Hildebrand (55), Multatuli (60), Peter de Grote (70), Wapen van Amsterdam (175)",
+      "capacity_max": 175,
+      "fare_note": "From EUR 561 / 2h (10-15 guests) up to EUR 2,720 / 3h (70-175 guests)",
+      "booking_guide_url": "https://amsterdamboats.co/light-festival/groups"
+    },
+    {
+      "operator": "Eivissa Events",
+      "vessel": "De Eivissa (heated multi-deck corporate event ship on the IJ)",
+      "capacity_max": 600,
+      "fare_note": "From EUR 150 p.p. (100+ guests) or EUR 80 p.p. (200+ guests)",
+      "booking_guide_url": "https://amsterdamboats.co/nl/nieuwjaarsborrel-boot-amsterdam"
+    }
+  ]
 }
